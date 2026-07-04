@@ -1,0 +1,46 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "Biological examples mapped to robotics subfields." } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <title>{title}</title>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <header class="border-b border-moss-200 bg-white/70 backdrop-blur">
+      <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between gap-4">
+        <a href={base} class="font-semibold text-moss-700 hover:text-moss-900">
+          Biomimicry&nbsp;→&nbsp;Robotics
+        </a>
+        <nav class="text-sm text-moss-600 flex gap-4">
+          <a href={base} class="hover:text-moss-900">Home</a>
+          <a href={`${base}#subfields`} class="hover:text-moss-900">Subfields</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 mx-auto max-w-6xl w-full px-4 py-8">
+      <slot />
+    </main>
+
+    <footer class="border-t border-moss-200 text-xs text-moss-600">
+      <div class="mx-auto max-w-6xl px-4 py-6 flex flex-wrap gap-2 justify-between">
+        <span>An open database mapping biology to robotics engineering.</span>
+        <span>Entries are drafts until human-reviewed.</span>
+      </div>
+    </footer>
+  </body>
+</html>

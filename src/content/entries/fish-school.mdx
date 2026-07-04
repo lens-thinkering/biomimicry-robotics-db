@@ -1,0 +1,44 @@
+---
+slug: fish-school
+commonName: Schooling fish
+scientificName: e.g. Notemigonus crysoleucas, Danio rerio (shoaling/schooling species)
+organism: collective
+summary: Schooling fish avoid collisions and move as a coherent group using only local visual and flow cues from their nearest neighbors, with no leader.
+explanation: >
+  Fish in a school do not follow a leader or a shared plan. Each fish adjusts
+  its heading and speed based on a small number of nearby neighbors, roughly
+  balancing three tendencies: steer away if a neighbor is too close, align
+  heading with neighbors at medium range, and drift toward neighbors that are
+  far away. Fish also sense flow disturbances from neighboring bodies through
+  their lateral line, a row of flow-sensitive organs along the flank, which
+  helps them react within milliseconds. These purely local rules, repeated
+  across hundreds or thousands of individuals, produce collision-free,
+  predator-confusing, and hydrodynamically efficient group motion.
+subfields:
+  - swarm-collective
+mechanisms:
+  - flow-sensing
+insights:
+  - subfield: swarm-collective
+    principle: Local alignment, attraction, and repulsion rules among neighbors produce coherent, collision-free group motion without centralized control.
+    roboticApplication: Underwater or aerial robot swarms use neighbor-relative rules (via onboard sensing or local communication) to flock and avoid collisions without relying on a central coordinator or GPS.
+    maturity: lab-demo
+    exampleSystems:
+      - Blueswarm (bio-inspired underwater fish-robot swarm, Harvard)
+      - CoCoRo underwater swarm robots
+media: []
+references:
+  - title: "Novel Type of Phase Transition in a System of Self-Driven Particles"
+    authors: Vicsek, T., Czirók, A., Ben-Jacob, E., Cohen, I., Shochet, O.
+    year: 1995
+    doi: 10.1103/PhysRevLett.75.1226
+  - title: "Voronoi-based self-organized flocking, applied to underwater robots"
+    authors: Berlinger, F., Gauci, M., Nagpal, R.
+    year: 2021
+    doi: 10.1126/scirobotics.abd8668
+tags: [schooling, flocking, collective-motion, lateral-line]
+relatedSlugs:
+  - tuna
+  - ant-colony
+reviewed: false
+---

@@ -1,0 +1,44 @@
+---
+slug: pit-viper
+commonName: Pit viper
+scientificName: Crotalinae
+organism: animal
+summary: Pit vipers sense infrared radiation through a thin pit membrane, letting them "see" the body heat of prey as a thermal image even in total darkness.
+explanation: >
+  Pit vipers such as rattlesnakes have a small pit organ between the eye and
+  nostril on each side of the head, covered by a membrane only a few
+  micrometers thick and packed with heat-sensing nerve endings. The thin
+  membrane heats up almost instantly when infrared radiation (the invisible
+  heat glow every warm object gives off) hits it, and its pinhole-camera shape
+  lets the snake work out roughly where the heat is coming from. Signals from
+  both pits are combined with normal vision in the brain, so the snake
+  effectively overlays a coarse heat map on top of what it sees, helping it
+  strike accurately at warm-blooded prey even with its eyes covered.
+subfields:
+  - sensing
+mechanisms:
+  - thermoreception
+insights:
+  - subfield: sensing
+    principle: A thin, suspended membrane with low thermal mass acts as a fast, sensitive infrared detector without any lens, using a pinhole aperture for coarse spatial resolution.
+    roboticApplication: Lightweight, uncooled thermal sensing membranes for search-and-rescue or wildlife-monitoring robots that need to detect body heat without the cost and bulk of conventional microbolometer cameras.
+    maturity: lab-demo
+    exampleSystems:
+      - MEMS infrared pit-organ-inspired sensors (various university bio-inspired sensor labs)
+  - subfield: sensing
+    principle: Fusing a coarse thermal channel with a separate visual channel in the same neural pathway improves target localization beyond either sense alone.
+    roboticApplication: Sensor-fusion pipelines that combine low-resolution thermal input with RGB cameras for robust detection of animals or people in cluttered or dark environments.
+    maturity: concept
+media: []
+references:
+  - title: "Molecular basis of infrared detection by snakes"
+    authors: Gracheva, Ingolia, Kelly, Cordero-Morales, Hollopeter, Chesler, Sánchez, Perez, Weissman, Julius
+    year: 2010
+    doi: 10.1038/nature08943
+  - title: "Infrared sensory systems: pit vipers and their relatives"
+    authors: Newman & Hartline
+    year: 1982
+tags: [infrared, thermal-sensing, snake, pit-organ]
+relatedSlugs: []
+reviewed: false
+---

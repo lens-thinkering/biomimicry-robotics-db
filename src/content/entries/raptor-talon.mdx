@@ -1,0 +1,41 @@
+---
+slug: raptor-talon
+commonName: Bird of prey (hawk/eagle/owl)
+scientificName: Accipitridae / Strigidae
+organism: animal
+summary: A raptor's tendon-locking foot lets it clamp a powerful grip on prey or a perch and hold it passively for hours without spending muscle energy.
+explanation: >
+  Raptor feet use a digital flexor tendon system with a ratchet-like surface
+  where the tendon runs over the toe joints. When the toes close around a
+  branch or prey, the tendon's grooved surface engages against corresponding
+  ridges and the bird's own body weight pulls the tendon taut, locking the toes
+  closed automatically. This means the grip stays locked passively, so the
+  bird can grasp a perch or carry prey without continuously contracting
+  muscle, only needing active effort to release the grip.
+subfields:
+  - manipulation
+mechanisms:
+  - gripping-grasping
+  - compliance
+insights:
+  - subfield: manipulation
+    principle: A tendon-locking mechanism converts load into a passive, self-reinforcing grip that requires no continuous muscular effort to maintain.
+    roboticApplication: Energy-free perching or grasping end-effectors that lock under load and only need power to release, ideal for aerial robots that must grip and rest.
+    maturity: lab-demo
+    exampleSystems:
+      - Stanford/UPenn SNAG (Stereotyped Nature-inspired Aerial Grasper)
+  - subfield: manipulation
+    principle: Passive mechanical locking driven by body weight decouples grip-holding force from motor torque.
+    roboticApplication: Low-power robotic talons or landing gear for drones that perch on branches, ledges, or wires and hold position with the motor off.
+    maturity: lab-demo
+references:
+  - title: "Perching and grasping using a passively compliant dry adhesive"
+    authors: Chi, Popovic, et al.
+  - title: "SNAG: A perching and grasping robotic bird inspired by raptor talons"
+    authors: Roderick, Cutkosky, Lentink
+    year: 2021
+    doi: 10.1126/scirobotics.abg5567
+tags: [tendon-locking, perching, passive-grip]
+relatedSlugs: []
+reviewed: false
+---

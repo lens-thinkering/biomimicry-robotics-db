@@ -1,0 +1,36 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # Gate: schema + cross-references on every entry. Fails the PR on any
+      # hard error (see scripts/validate.ts).
+      - name: Validate entries
+        run: npm run validate
+
+      # Ensure the JSON Schema mirror is in sync with the Zod source of truth.
+      - name: Check entry.schema.json is up to date
+        run: |
+          npm run schema:json
+          git diff --exit-code schema/entry.schema.json \
+            || (echo "::error::schema/entry.schema.json is stale — run 'npm run schema:json' and commit." && exit 1)
+
+      # Full static build (also regenerates the search index).
+      - name: Build site
+        run: npm run build

@@ -1,0 +1,52 @@
+---
+slug: venus-flytrap
+commonName: Venus Flytrap
+scientificName: Dionaea muscipula
+organism: plant
+summary: The Venus flytrap snaps its trap lobes shut in under a second by releasing elastic energy stored in a pre-stressed, bistable curved leaf.
+explanation: >
+  Each trap lobe is a curved leaf held in a slightly convex, energetically
+  strained "cocked" shape. When trigger hairs detect prey brushing them twice
+  within about 20 seconds, cells at the leaf's midrib rapidly change turgor
+  pressure (internal water pressure), flipping the leaf's curvature from
+  convex to concave. Because the leaf is elastically bistable — like a
+  squeezed contact-lens case that pops between two stable shapes — this
+  releases stored elastic energy all at once rather than moving slowly with
+  muscle-like contraction, letting the trap close in roughly 100-300
+  milliseconds even though no muscle tissue is involved.
+subfields:
+  - actuation
+  - structures-materials
+mechanisms:
+  - snap-buckling
+  - elastic-energy-storage
+insights:
+  - subfield: actuation
+    principle: Slow biological energy input (turgor pressure change) can be stored in a bistable elastic structure and released instantaneously through snap-through buckling.
+    roboticApplication: Fast soft actuators that use slow pumps or chemical reactions to pre-charge a bistable shell, then trigger near-instant shape change for grasping or jumping without needing high-power-density motors.
+    maturity: lab-demo
+    exampleSystems:
+      - Harvard bistable soft snapping actuators
+      - Venus-flytrap-inspired soft robotic gripper (Kim et al.)
+  - subfield: structures-materials
+    principle: Pre-stressed curved shells with two stable equilibrium shapes ("bistability") allow a small local trigger to release a large, fast, global shape change.
+    roboticApplication: Snap-buckling composite shells and origami structures used as low-power triggers for traps, valves, and impulsive jumping mechanisms.
+    maturity: lab-demo
+media: []
+references:
+  - title: "How the Venus flytrap snaps"
+    authors: Forterre, Skotheim, Dumais, Mahadevan
+    year: 2005
+    doi: 10.1038/nature03185
+  - title: "A bioinspired flytrap utilizes structure-based deformation for prey capture"
+    authors: Kim, Guo, Zhu, Trivedi
+    year: 2014
+tags: [snap-buckling, bistable, fast-actuation, carnivorous-plant]
+relatedSlugs: []
+reviewed: false
+---
+
+The flytrap's closure is often cited alongside the mantis shrimp strike and
+other latch-mediated systems as an example of decoupling energy input rate
+from output power: slow charging, fast release, note the "snap-buckling"
+mechanism this DB does not yet have a controlled vocabulary term for.

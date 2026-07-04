@@ -1,0 +1,28 @@
+{
+  "name": "biomimicry-robotics-db",
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run index && astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "validate": "tsx scripts/validate.ts",
+    "index": "tsx scripts/build-index.ts",
+    "schema:json": "tsx scripts/gen-json-schema.ts",
+    "check": "npm run validate && npm run index"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^3.1.9",
+    "@astrojs/tailwind": "^5.1.4",
+    "astro": "^4.16.18",
+    "tailwindcss": "^3.4.17",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "gray-matter": "^4.0.3",
+    "pagefind": "^1.3.0",
+    "tsx": "^4.19.2",
+    "zod-to-json-schema": "^3.24.1"
+  }
+}

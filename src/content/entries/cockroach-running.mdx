@@ -1,0 +1,46 @@
+---
+slug: cockroach-running
+commonName: American Cockroach
+scientificName: Periplaneta americana
+organism: animal
+summary: Sprawled-posture running stays stable over rough ground with almost no neural feedback — the leg springs and body geometry reject disturbances mechanically.
+explanation: >
+  Fast-running cockroaches keep their footing on broken terrain faster than a
+  neural reflex loop could respond. Their sprawled legs and passively compliant
+  joints act like tuned springs, so a stumble is corrected by the mechanics of
+  the limb before the nervous system is even involved. Behaviour that looks
+  cleverly controlled is largely a property of the body's shape and materials.
+subfields:
+  - locomotion
+  - control
+mechanisms:
+  - compliance
+  - morphological-computation
+  - jumping
+insights:
+  - subfield: locomotion
+    principle: Passive limb compliance and a sprawled posture reject terrain disturbances without active control.
+    roboticApplication: Legged robots with tuned leg springs that run fast over rubble on simple, low-bandwidth controllers.
+    maturity: deployed
+    exampleSystems:
+      - RHex
+      - iSprawl / DASH (UC Berkeley)
+  - subfield: control
+    principle: Offloading stabilization to mechanics ("preflexes") shrinks the control problem the brain must solve.
+    roboticApplication: Control architectures that exploit body dynamics instead of fighting them, cutting sensing and compute needs.
+    maturity: lab-demo
+media: []
+references:
+  - title: "The role of the mechanical system in control: a hypothesis of self-stabilization"
+    authors: Kubow & Full
+    year: 1999
+    doi: 10.1098/rstb.1999.0479
+  - title: "Fast and robust: hexapedal robots via shape deposition manufacturing"
+    authors: Cham et al.
+    year: 2002
+    doi: 10.1177/027836402320556331
+tags: [legged, preflex, self-stabilization]
+relatedSlugs:
+  - gecko-adhesion
+reviewed: false
+---

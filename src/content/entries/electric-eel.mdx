@@ -1,0 +1,45 @@
+---
+slug: electric-eel
+commonName: Electric eel
+scientificName: Electrophorus electricus
+organism: animal
+summary: Stacked electrocyte cells wire thousands of tiny voltages in series and parallel to fire high-voltage pulses for sensing, hunting, and defense.
+explanation: >
+  The electric eel's tail holds three electric organs made of thousands of
+  flattened cells called electrocytes, stacked like discs in a battery.
+  Each electrocyte pumps ions across its membrane to build a small voltage;
+  because the cells are wired in long series stacks (for high voltage) and
+  parallel columns (for high current), the whole organ can discharge over
+  600 volts in a millisecond-scale pulse. Lower-voltage pulses are used
+  continuously for electrolocation, while high-voltage pulses are reserved
+  for stunning prey or deterring threats, showing a biological system that
+  trades off voltage, current, and energy cost depending on task.
+subfields:
+  - energy
+mechanisms:
+  - bioelectrogenesis
+insights:
+  - subfield: energy
+    principle: Serial and parallel stacking of many low-voltage electrochemical cells produces a scalable, high-voltage pulsed power source from biological materials.
+    roboticApplication: Informs design of soft, ion-gradient-driven power cells and pulsed power sources for untethered soft robots, particularly stacked hydrogel or membrane "electric organ" cells that avoid rigid batteries.
+    maturity: lab-demo
+    exampleSystems:
+      - Artificial electric organ (Schroeder et al., soft power source)
+  - subfield: energy
+    principle: The same organ architecture is reused at low power for continuous sensing and at high power for infrequent bursts, minimizing average metabolic cost.
+    roboticApplication: Suggests power-system architectures where a shared cell array is reconfigured between a low-power sensing mode and a high-power actuation burst mode instead of using separate components.
+    maturity: concept
+media: []
+references:
+  - title: "Powering an artificial organ with an electric-eel-inspired soft power source"
+    authors: Schroeder, Guo, Malloch, et al.
+    year: 2017
+    doi: 10.1038/s41467-017-01704-1
+  - title: "Electric eels concentrate their electric field to induce involuntary fatigue in struggling prey"
+    authors: Catania
+    year: 2015
+    doi: 10.1016/j.cub.2015.10.005
+tags: [bioelectrogenesis, pulsed-power, soft-power-source]
+relatedSlugs: []
+reviewed: false
+---

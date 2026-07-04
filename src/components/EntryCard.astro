@@ -1,0 +1,61 @@
+---
+import { SUBFIELD_META } from "../../schema/taxonomy";
+
+interface Props {
+  slug: string;
+  commonName: string;
+  scientificName?: string;
+  summary: string;
+  subfields: string[];
+  thumb?: string;
+  reviewed?: boolean;
+}
+
+const { slug, commonName, scientificName, summary, subfields, thumb, reviewed } =
+  Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<a
+  href={`${base}entry/${slug}`}
+  class="group flex flex-col rounded-xl border border-moss-200 bg-white overflow-hidden hover:border-moss-400 hover:shadow-sm transition"
+>
+  <div class="aspect-[16/9] bg-moss-100 overflow-hidden">
+    {thumb ? (
+      <img
+        src={thumb}
+        alt={commonName}
+        loading="lazy"
+        class="h-full w-full object-cover group-hover:scale-105 transition"
+      />
+    ) : (
+      <div class="h-full w-full grid place-items-center text-moss-400 text-sm">
+        no image
+      </div>
+    )}
+  </div>
+
+  <div class="flex flex-col gap-2 p-4">
+    <div class="flex items-start justify-between gap-2">
+      <div>
+        <h3 class="font-semibold text-moss-900 group-hover:text-moss-700">{commonName}</h3>
+        {scientificName && <p class="text-xs italic text-moss-600">{scientificName}</p>}
+      </div>
+      {reviewed === false && (
+        <span class="shrink-0 text-[10px] uppercase tracking-wide text-amber-700 bg-amber-100 rounded px-1.5 py-0.5">
+          draft
+        </span>
+      )}
+    </div>
+
+    <p class="text-sm text-moss-700 line-clamp-3">{summary}</p>
+
+    <div class="mt-auto flex flex-wrap gap-1.5 pt-1">
+      {subfields.map((s) => (
+        <span class="text-[11px] bg-moss-100 text-moss-700 rounded-full px-2 py-0.5">
+          {SUBFIELD_META[s as keyof typeof SUBFIELD_META]?.label ?? s}
+        </span>
+      ))}
+    </div>
+  </div>
+</a>

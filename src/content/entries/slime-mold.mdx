@@ -1,0 +1,48 @@
+---
+slug: slime-mold
+commonName: Slime mold
+scientificName: Physarum polycephalum
+organism: other
+summary: A brainless single-celled slime mold builds efficient, resilient nutrient-transport networks by reinforcing tubes with high flow and pruning ones with low flow.
+explanation: >
+  Physarum polycephalum is a single giant cell (a plasmodium) that spreads as a
+  network of tube-like veins between food sources. Protoplasm sloshes back and
+  forth through these tubes, and tubes carrying more flow widen while
+  low-flow tubes thin and disappear, a purely local feedback rule with no
+  central controller or nervous system. Iterating this rule causes the whole
+  network to reorganize into a graph that is short, efficient, and fault
+  tolerant, and it can approximate solutions to network-design and shortest-path
+  problems, famously reproducing a Tokyo-rail-like layout when fed at points
+  matching real city locations.
+subfields:
+  - swarm-collective
+  - control
+mechanisms:
+  - chemotaxis
+insights:
+  - subfield: swarm-collective
+    principle: Local flow-reinforcement and pruning rules let a decentralized network self-organize into an efficient, redundant transport topology.
+    roboticApplication: Modular or swarm robot networks (e.g. reconfigurable sensor meshes) adapt their connectivity graph over time using only local traffic/flow measurements, without central network planning.
+    maturity: concept
+    exampleSystems:
+      - Physarum-inspired network optimization algorithms (transport/routing planning tools)
+  - subfield: control
+    principle: A network with no central processor can still perform distributed computation and optimization through physical feedback alone.
+    roboticApplication: Morphological/physical computing approaches let unpowered or minimally-actuated material networks solve routing-like problems intrinsically, reducing onboard computation.
+    maturity: concept
+media: []
+references:
+  - title: "Rules for biologically inspired adaptive network design"
+    authors: Tero, A., Takagi, S., Saigusa, T., et al.
+    year: 2010
+    doi: 10.1126/science.1177894
+  - title: "Intelligence: Maze-solving by an amoeboid organism"
+    authors: Nakagaki, T., Yamada, H., Tóth, Á.
+    year: 2000
+    doi: 10.1038/35035159
+tags: [physarum, network-optimization, unicellular, self-organization]
+relatedSlugs:
+  - ant-colony
+  - flagellated-bacterium
+reviewed: false
+---

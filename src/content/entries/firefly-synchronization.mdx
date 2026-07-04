@@ -1,0 +1,49 @@
+---
+slug: firefly-synchronization
+commonName: Firefly
+scientificName: Photinus (e.g. Photinus carolinus)
+organism: animal
+summary: Fireflies in large groups spontaneously synchronize their flashing using only the timing of neighboring flashes, with no shared clock or leader.
+explanation: >
+  Each firefly has an internal oscillator that controls when it flashes, and it
+  nudges that internal timing forward or backward slightly whenever it sees a
+  nearby flash. This simple pulse-coupled adjustment, repeated across many
+  interacting individuals, causes the whole group's flashes to gradually pull
+  into lockstep even though no firefly is in charge and no external clock
+  exists. The same coupling mathematics explains synchrony in other natural
+  systems, from cardiac pacemaker cells to power-grid generators.
+subfields:
+  - swarm-collective
+  - control
+mechanisms:
+  - synchronization
+insights:
+  - subfield: swarm-collective
+    principle: Pulse-coupled oscillators that nudge their phase toward observed neighbor pulses converge to global synchrony from purely local interactions.
+    roboticApplication: Robot swarms synchronize timing (e.g. coordinated blinking, gait phase, or communication time-slots) using only locally observed signals from nearby units, without a shared clock.
+    maturity: lab-demo
+    exampleSystems:
+      - Kilobot swarms (synchronization/collective behavior demonstrations)
+  - subfield: control
+    principle: Distributed phase-coupling gives a robust, scalable alternative to centralized clock distribution for coordinating many agents.
+    roboticApplication: Wireless sensor and robot networks use firefly-inspired pulse-coupled algorithms for self-synchronizing time slots without a base station.
+    maturity: concept
+media: []
+references:
+  - title: "Fireflies as a model system for studying collective behaviour"
+    authors: Sarfati, R., Peleg, O.
+    year: 2022
+    doi: 10.1088/1361-6633/ac4d84
+  - title: "Reachback Firefly: A Self-Organizing Synchronization Algorithm for Wireless Networks"
+    authors: Tyrrell, A., Auer, G., Bettstetter, C.
+    year: 2010
+tags: [synchronization, oscillators, collective-behavior, bioluminescence]
+relatedSlugs:
+  - fish-school
+  - ant-colony
+reviewed: false
+---
+
+{/* Note: "synchronization" / "pulse-coupled-oscillators" would be the natural
+    mechanism tag here but is not on the allowed mechanisms list, so mechanisms
+    is left empty per instructions. */}

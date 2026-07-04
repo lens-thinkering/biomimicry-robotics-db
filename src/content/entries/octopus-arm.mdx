@@ -1,0 +1,50 @@
+---
+slug: octopus-arm
+commonName: Octopus
+scientificName: Octopus vulgaris
+organism: animal
+summary: A boneless, muscular-hydrostat arm bends, elongates, and stiffens anywhere along its length, offloading control to the body's mechanics.
+explanation: >
+  An octopus arm has no skeleton. Interlocking longitudinal, transverse, and
+  oblique muscle fibres form a muscular hydrostat: because muscle is nearly
+  incompressible, contracting one fibre set forces the arm to bend, stiffen, or
+  extend. The animal simplifies control by using stereotyped motions — a bend
+  that travels down the arm — so the brain need not command every point.
+subfields:
+  - manipulation
+  - actuation
+mechanisms:
+  - compliance
+  - morphological-computation
+  - gripping-grasping
+insights:
+  - subfield: manipulation
+    principle: A muscular hydrostat produces continuous, hyper-redundant bending without rigid joints.
+    roboticApplication: Soft continuum manipulators that conform around objects and work safely near people and in clutter.
+    maturity: lab-demo
+    exampleSystems:
+      - Festo OctopusGripper
+      - PneuNets soft actuators (Harvard)
+  - subfield: actuation
+    principle: Incompressible tissue converts local muscle contraction into predictable global shape change.
+    roboticApplication: Fluidic/tendon-driven actuators that trade rigid transmissions for distributed compliance.
+    maturity: lab-demo
+media: []
+references:
+  - title: "Control of Octopus Arm Extension by a Peripheral Motor Program"
+    authors: Sumbre et al.
+    year: 2001
+    doi: 10.1126/science.1060976
+  - title: "Soft robotics: a bioinspired evolution in robotics"
+    authors: Kim, Laschi, Trimmer
+    year: 2013
+    doi: 10.1016/j.tibtech.2013.03.002
+tags: [soft-robotics, continuum, hydrostat]
+relatedSlugs:
+  - gecko-adhesion
+reviewed: false
+---
+
+Muscular-hydrostat control is a canonical example of **morphological computation**:
+the arm's material properties do work the controller would otherwise have to,
+which is why octopus-inspired designs dominate soft manipulation research.

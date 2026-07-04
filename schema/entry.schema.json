@@ -1,0 +1,233 @@
+{
+  "$comment": "GENERATED from schema/entry.schema.ts via `npm run schema:json`. Do not edit by hand.",
+  "$ref": "#/definitions/BiomimicryEntry",
+  "definitions": {
+    "BiomimicryEntry": {
+      "type": "object",
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "commonName": {
+          "type": "string"
+        },
+        "scientificName": {
+          "type": "string"
+        },
+        "organism": {
+          "type": "string",
+          "enum": [
+            "animal",
+            "plant",
+            "fungus",
+            "microbe",
+            "collective",
+            "other"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 280
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "subfields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "manipulation",
+              "locomotion",
+              "sensing",
+              "control",
+              "structures-materials",
+              "actuation",
+              "energy",
+              "swarm-collective",
+              "human-robot-interaction"
+            ]
+          },
+          "minItems": 1
+        },
+        "mechanisms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "insights": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "subfield": {
+                "type": "string",
+                "enum": [
+                  "manipulation",
+                  "locomotion",
+                  "sensing",
+                  "control",
+                  "structures-materials",
+                  "actuation",
+                  "energy",
+                  "swarm-collective",
+                  "human-robot-interaction"
+                ]
+              },
+              "principle": {
+                "type": "string"
+              },
+              "roboticApplication": {
+                "type": "string"
+              },
+              "maturity": {
+                "type": "string",
+                "enum": [
+                  "concept",
+                  "lab-demo",
+                  "deployed"
+                ]
+              },
+              "exampleSystems": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "subfield",
+              "principle",
+              "roboticApplication",
+              "maturity"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "media": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string"
+              },
+              "alt": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "photo",
+                  "diagram",
+                  "micrograph",
+                  "video"
+                ]
+              },
+              "credit": {
+                "type": "string"
+              },
+              "license": {
+                "type": "string"
+              },
+              "sourceUrl": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "src",
+              "alt",
+              "kind",
+              "credit",
+              "license"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "authors": {
+                "type": "string"
+              },
+              "year": {
+                "type": "integer"
+              },
+              "doi": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "relatedSlugs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "newsletter": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "none",
+                "planned",
+                "published"
+              ],
+              "default": "none"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
+          "additionalProperties": false
+        },
+        "reviewed": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "slug",
+        "commonName",
+        "organism",
+        "summary",
+        "explanation",
+        "subfields",
+        "insights"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

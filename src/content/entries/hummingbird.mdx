@@ -1,0 +1,44 @@
+---
+slug: hummingbird
+commonName: Hummingbird
+scientificName: Trochilidae (family)
+organism: animal
+summary: Hummingbirds run the highest mass-specific metabolism of any vertebrate by day, then drop into overnight torpor to cut energy use by up to 95%.
+explanation: >
+  Hovering flight is extremely energy-expensive, so hummingbirds feed
+  constantly and burn through fuel (nectar sugars, then stored fat) fast
+  enough that they would starve overnight at normal body temperature. To
+  survive the fuel-free night, many species enter torpor: they lower body
+  temperature by up to 20+ degrees Celsius and slow heart rate and
+  metabolism dramatically, then rewarm and return to full activity by
+  morning. This is a controlled, reversible power-down state rather than
+  simple rest, letting the animal match energy expenditure to whether it is
+  actively foraging or waiting out a period with no fuel available.
+subfields:
+  - energy
+mechanisms:
+  - thermoregulation
+insights:
+  - subfield: energy
+    principle: A reversible, deep power-down state (torpor) can cut idle energy consumption far below normal resting levels while preserving fast return to full function.
+    roboticApplication: Motivates aggressive low-power "sleep" states for battery-limited field and micro-air-vehicle robots, with fast wake cycles timed to task demand rather than fixed duty cycles.
+    maturity: concept
+  - subfield: energy
+    principle: Matching metabolic rate closely to real-time task demand (high output while hovering/foraging, near-shutdown when idle) minimizes total energy budget over a day-night cycle.
+    roboticApplication: Informs adaptive power-management controllers for hovering micro-air-vehicles that throttle actuation and sensing power based on mission phase.
+    maturity: concept
+    exampleSystems:
+      - Purdue/KAIST hummingbird-inspired flapping-wing micro air vehicles
+media: []
+references:
+  - title: "Torpor: a review of studies on metabolic rate reduction in hummingbirds"
+    authors: Hiebert
+    year: 1990
+  - title: "Body temperature and the diel rhythm of torpor in a South American hummingbird"
+    authors: Wolf, Hainsworth
+    year: 1972
+    doi: 10.2307/1934665
+tags: [torpor, metabolic-efficiency, power-management]
+relatedSlugs: []
+reviewed: false
+---
