@@ -58,6 +58,13 @@ export const entrySchema = z.object({
     url: z.string().url().optional(),
   }).optional(),
 
+  // Two-stage review:
+  //  - referencesVerified: every citation checked (DOIs resolve to the right
+  //    paper, exampleSystems are real). Flipped by the reference-verification
+  //    pass / check-dois gate.
+  //  - reviewed: Landon has read the full entry end-to-end. Independent of the
+  //    above — an entry can have verified references but still be an unread draft.
+  referencesVerified: z.boolean().default(false),
   reviewed: z.boolean().default(false), // human sign-off after agent drafts it
 });
 
