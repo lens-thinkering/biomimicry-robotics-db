@@ -31,6 +31,14 @@ jobs:
           git diff --exit-code schema/entry.schema.json \
             || (echo "::error::schema/entry.schema.json is stale — run 'npm run schema:json' and commit." && exit 1)
 
+      # Resolve every DOI against Crossref/doi.org. Hits the network, so it can
+      # be flaky under rate limits — kept non-blocking (continue-on-error) so a
+      # transient API hiccup never fails an otherwise-good PR. Broken DOIs still
+      # show up clearly in the step log.
+      - name: Check DOIs
+        continue-on-error: true
+        run: npm run check:dois
+
       # Full static build (also regenerates the search index).
       - name: Build site
         run: npm run build

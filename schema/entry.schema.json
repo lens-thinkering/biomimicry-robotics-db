@@ -212,6 +212,10 @@
           },
           "additionalProperties": false
         },
+        "referencesVerified": {
+          "type": "boolean",
+          "default": false
+        },
         "reviewed": {
           "type": "boolean",
           "default": false
