@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "astro dev",
-    "build": "npm run index && astro build && pagefind --site dist",
+    "build": "npm run index && astro build",
     "preview": "astro preview",
     "validate": "tsx scripts/validate.ts",
     "check:dois": "tsx scripts/check-dois.ts",
@@ -22,7 +22,6 @@
   "devDependencies": {
     "@types/node": "^22.10.5",
     "gray-matter": "^4.0.3",
-    "pagefind": "^1.3.0",
     "tsx": "^4.19.2",
     "zod-to-json-schema": "^3.24.1"
   }

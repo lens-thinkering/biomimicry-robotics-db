@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import EntryCard from "../../components/EntryCard.astro";
 import { SUBFIELDS, SUBFIELD_META } from "../../../schema/taxonomy";
+import { url, heroMedia } from "../../lib/site";
 
 export async function getStaticPaths() {
   const all = await getCollection("entries");
@@ -19,11 +20,10 @@ export async function getStaticPaths() {
 
 const { subfield, entries } = Astro.props;
 const meta = SUBFIELD_META[subfield as keyof typeof SUBFIELD_META];
-const base = import.meta.env.BASE_URL;
 ---
 
 <Layout title={`${meta.label} — Biomimicry → Robotics`} description={meta.blurb}>
-  <a href={base} class="text-sm text-moss-600 hover:text-moss-900">&larr; All subfields</a>
+  <a href={url()} class="text-sm text-moss-600 hover:text-moss-900">&larr; All subfields</a>
 
   <header class="mt-2 mb-8">
     <h1 class="text-3xl font-bold text-moss-900">{meta.label}</h1>
@@ -44,7 +44,7 @@ const base = import.meta.env.BASE_URL;
           scientificName={e.data.scientificName}
           summary={e.data.summary}
           subfields={e.data.subfields}
-          thumb={e.data.media.find((m) => ["photo", "micrograph", "diagram"].includes(m.kind))?.src}
+          thumb={heroMedia(e.data.media)?.src}
           reviewed={e.data.reviewed}
         />
       ))}

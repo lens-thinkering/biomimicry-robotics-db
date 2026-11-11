@@ -7,10 +7,10 @@ A browsable, searchable site mapping biological examples to robotics subfields. 
 | Layer | Choice | Rationale |
 |---|---|---|
 | Framework | **Astro** (static site gen) | Content Collections give schema-validated Markdown/MDX with typed frontmatter — perfect for a curated DB; ships zero JS by default (fast, content-heavy friendly). Free on GitHub Pages/Netlify. |
-| Data format | **MDX-per-entry with Zod-validated frontmatter** (+ generated `entries.json`) | One file per entry = clean git diffs, easy PRs, agent-writable. Build emits a flat JSON index for client search. |
-| Search | **Pagefind** (or Fuse.js on the generated JSON) | Pagefind indexes static output, works offline, no backend. |
+| Data format | **MDX-per-entry with Zod-validated frontmatter** (+ generated `entries.json`) | One file per entry = clean git diffs, easy PRs, agent-writable. Build publishes a flat JSON data export at `/entries.json` (not consumed by the site). |
+| Search | **In-page filter** over server-rendered cards (`src/pages/index.astro`) | No dependency, no index to keep in sync; fine at hundreds of entries. Pagefind was scaffolded originally but never wired to a UI, so it was removed. Revisit only if full-text search over MDX bodies becomes necessary. |
 | Styling | Tailwind | Fast, agent-friendly. |
-| Images | Local `/public` + Astro `<Image>` optimization | Store thumbnails; hotlink source institutions where license requires. |
+| Images | Local `/public`, linked via `url()` (applies `base`) | Policy still open — see decision #5. Only one entry has media today. |
 
 **Static-vs-backend tradeoff (decided: static):** No backend needed — content is curated, low write frequency, read-heavy. A backend/CMS only pays off if you want non-technical web editing or user submissions. If that emerges later, migrate frontmatter → a headless CMS (Sanity/Directus); the Zod schema ports directly. Flagged as decision #2.
 
@@ -27,14 +27,19 @@ biomimicry-robotics-db/
 │   ├── entry.schema.json      # JSON Schema mirror (for non-TS tooling/agents)
 │   └── taxonomy.ts            # subfields, mechanisms, tags — editable controlled vocab
 ├── scripts/
+│   ├── _entries.ts            # shared frontmatter loader for the scripts below
 │   ├── validate.ts            # CI: validate every entry vs schema, check link/img refs
-│   └── build-index.ts         # emit public/entries.json for search
+│   ├── check-dois.ts          # resolve DOIs via Crossref/doi.org, flag title mismatches
+│   ├── gen-json-schema.ts     # regenerate entry.schema.json from the Zod schema
+│   └── build-index.ts         # emit public/entries.json (data export)
 └── src/
     ├── content/
     │   ├── config.ts          # Astro content collection -> imports Zod schema
     │   └── entries/
     │       ├── _TEMPLATE.mdx   # copy-to-create template w/ every field + inline docs
-    │       └── gecko-adhesion.mdx  # ONE worked example entry
+    │       └── *.mdx           # one file per entry (gecko-adhesion.mdx = reference example)
+    ├── lib/
+    │   └── site.ts            # url() base-path helper, heroMedia(), relatedEntries()
     ├── components/
     │   ├── EntryCard.astro    # grid card: thumb, name, subfield chips
     │   ├── SubfieldNav.astro  # taxonomy sidebar/filter
@@ -47,7 +52,7 @@ biomimicry-robotics-db/
 
 ## 3. Data model
 
-Full definition in `schema/entry.schema.ts`; taxonomy in `schema/taxonomy.ts`. Each entry has: identity (slug, common + scientific name, organism image), a short + long plain-language explanation, one or more **subfield classifications**, a list of **biological mechanisms**, structured **engineering insights** (the differentiating field — see below), media (images/diagrams with credit + license), and references (papers with DOI/URL). Search index is a flattened subset emitted to `entries.json`.
+Full definition in `schema/entry.schema.ts`; taxonomy in `schema/taxonomy.ts`. Each entry has: identity (slug, common + scientific name, organism image), a short + long plain-language explanation, one or more **subfield classifications**, a list of **biological mechanisms**, structured **engineering insights** (the differentiating field — see below), media (images/diagrams with credit + license), and references (papers with DOI/URL). A flattened subset is published as `entries.json` for external tools. "See also" links combine hand-picked `relatedSlugs` with entries auto-suggested from shared mechanisms/subfields (`relatedEntries()` in `src/lib/site.ts`).
 
 **Engineering-insight tagging (decided: structured, not freeform).** This is what makes the DB useful to roboticists rather than a nature blog. Each insight = `{ subfield, principle, roboticApplication, maturity }` where `maturity ∈ {concept, lab-demo, deployed}`. Marked as decision #1 for you to confirm the shape.
 
@@ -59,19 +64,33 @@ Subfields: `manipulation, locomotion, sensing, control, structures-materials, ac
 
 You have a `biomimicry-writeup` skill / newsletter. Two integration options scaffolded conceptually: (a) **loose** — newsletter posts link into relevant DB entries (recommended, low coupling); (b) **shared source** — DB entry MDX becomes the canonical source the newsletter draws from, with an `newsletterStatus` field. Scaffold includes an optional `newsletter` frontmatter block; left unused until you decide.
 
-## 6. Build order
+## 6. Build order & status
 
-1. **M1 — Schema lock**: finalize `entry.schema.ts` + `taxonomy.ts` + `_TEMPLATE.mdx`; you approve. *Everything downstream depends on this.*
-2. **M2 — Validator + one entry**: `validate.ts` green on the gecko example; content collection wired.
-3. **M3 — Pages**: index, subfield, entry views rendering the one example.
-4. **M4 — Search**: `build-index.ts` + Pagefind.
-5. **M5 — Bulk population**: hand `AUTHORING_GUIDE.md` + schema to the cheap agent; batch entries by subfield, validator gates each.
-6. **M6 — Polish**: image optimization, credits/license page, deploy.
+1. **M1 — Schema lock** — ✅ done (v1 schema in use).
+2. **M2 — Validator + one entry** — ✅ done; plus `check-dois.ts` reference gate.
+3. **M3 — Pages** — ✅ index, subfield, entry views.
+4. **M4 — Search** — ✅ in-page filter (Pagefind dropped, see §1).
+5. **M5 — Bulk population** — ⏸ paused at 41 entries (0 human-reviewed, 39 with verified references). Resume after review catches up and schema v2 lands (§8).
+6. **M6 — Polish** — not started: image policy/media, credits/license page, `site`/`base` + deploy workflow.
 
-## 7. Open decisions (see chat summary)
+## 7. Decisions log
 
-1. Confirm the structured engineering-insight shape `{subfield, principle, roboticApplication, maturity}` vs simpler freeform tags.
-2. Static MDX now vs CMS (only matters if non-technical/multi-editor or user submissions wanted).
-3. Newsletter integration: loose links, shared source, or none for now.
-4. Approve/edit the proposed subfield + mechanism vocab before bulk population.
-5. Image policy: host thumbnails locally (license risk) vs hotlink/credit-only.
+| # | Decision | Status |
+|---|---|---|
+| 1 | Structured insight shape `{subfield, principle, roboticApplication, maturity, exampleSystems}` | In effect as implemented; refinements proposed in §8. |
+| 2 | Static MDX vs CMS | In effect: static. Revisit only for multi-editor / user submissions. |
+| 3 | Newsletter integration (loose links vs shared source) | **Open.** Optional `newsletter` frontmatter block exists but is unused. |
+| 4 | Subfield + mechanism vocab | Subfields unchanged. Mechanisms grew from 14 to 31 during v1 population (15 used by one entry only) — needs a consolidation pass (§8). |
+| 5 | Image policy: local thumbnails vs hotlink/credit-only | **Open.** Blocking M6; currently only `gecko-adhesion` has media. |
+
+## 8. Proposed next: schema v2 (not yet implemented)
+
+Changes worth making *before* resuming bulk population, so the 41 existing entries are migrated and reviewed once:
+
+- **Insight-level evidence:** `exampleSystems` become objects `{ name, org?, year?, ref }` so robotics claims are cited, not just the biology.
+- **Split `maturity`:** keep the robot-tech readiness scale, and add `lineage ∈ {direct, inspired, analogous}` — whether the robot tech actually descends from the biology or is a convergent/after-the-fact analogy. Require a citation for `deployed`.
+- **`transferGap`** per insight: why the principle hasn't (fully) transferred yet — the most actionable thing for a roboticist and the main differentiator vs general biomimicry catalogs.
+- **Derive entry `subfields`** from its insights instead of storing both.
+- **Entry granularity rule:** an entry = one organism × one strategy (e.g. `gecko-adhesion`, not `dog`).
+- **Mechanism vocab:** consolidate into a small two-level hierarchy; add mechanism pages so the chips link somewhere. Add `protist` to `organism`.
+- **Review workflow:** `reviewedBy`/`reviewedAt` (and per-insight sign-off), plus a `/review` queue page.
