@@ -71,7 +71,7 @@ You have a `biomimicry-writeup` skill / newsletter. Two integration options scaf
 3. **M3 — Pages** — ✅ index, subfield, entry views.
 4. **M4 — Search** — ✅ in-page filter (Pagefind dropped, see §1).
 5. **M5 — Bulk population** — ⏸ paused at 41 entries (0 human-reviewed, 39 with verified references). Schema v2 has landed (§8); resume once the existing entries are migrated and reviewed.
-6. **M6 — Polish** — not started: image policy/media, credits/license page, `site`/`base` + deploy workflow.
+6. **M6 — Polish** — in progress: GitHub Pages config and deploy workflow added; image policy/media and credits/license page not started.
 
 ## 7. Decisions log
 
