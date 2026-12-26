@@ -16,9 +16,11 @@ interface IndexRow {
   subfields: string[];
   mechanisms: string[];
   maturity: string[]; // distinct maturities across insights
+  lineage: string[]; // distinct lineages across insights (v2 entries only)
   thumb?: string;
   insightPrinciples: string[];
   tags: string[];
+  schemaVersion: number;
   reviewed: boolean;
 }
 
@@ -42,9 +44,11 @@ for (const entry of readAllEntries()) {
     subfields: d.subfields,
     mechanisms: d.mechanisms,
     maturity: [...new Set(d.insights.map((i) => i.maturity))],
+    lineage: [...new Set(d.insights.flatMap((i) => (i.lineage ? [i.lineage] : [])))],
     thumb,
     insightPrinciples: d.insights.map((i) => i.principle),
     tags: d.tags,
+    schemaVersion: d.schemaVersion,
     reviewed: d.reviewed,
   });
 }

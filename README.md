@@ -33,9 +33,14 @@ Crossref so DOI checks use its faster "polite pool".
 - **Source of truth:** [`schema/entry.schema.ts`](schema/entry.schema.ts) (Zod).
   [`entry.schema.json`](schema/entry.schema.json) is a generated mirror for
   non-TS tooling.
-- **Controlled vocab:** [`schema/taxonomy.ts`](schema/taxonomy.ts). `subfields`
-  and `maturity` are strict enums; `mechanisms` is soft — unknown terms *warn*
-  (not fail) so the populating agent can propose additions.
+- **Schema versions:** entries with `schemaVersion: 2` get stricter rules
+  (lineage, transfer gap, cited robot systems, derived subfields). v1 entries
+  are still accepted while the migration runs — see
+  [MIGRATION_V2.md](MIGRATION_V2.md).
+- **Controlled vocab:** [`schema/taxonomy.ts`](schema/taxonomy.ts). `subfields`,
+  `maturity`, `lineage` and `organism` are strict enums. `mechanisms` is soft
+  and grouped into categories (`MECHANISM_GROUPS`). Unknown terms *warn* (they
+  don't fail) so the populating agent can propose additions.
 - **One entry = one file:** `src/content/entries/<slug>.mdx`. Copy
   [`_TEMPLATE.mdx`](src/content/entries/_TEMPLATE.mdx) to start.
 - **Data export:** the build publishes `/entries.json`, a flattened subset of

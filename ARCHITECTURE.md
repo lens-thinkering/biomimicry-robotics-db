@@ -70,7 +70,7 @@ You have a `biomimicry-writeup` skill / newsletter. Two integration options scaf
 2. **M2 — Validator + one entry** — ✅ done; plus `check-dois.ts` reference gate.
 3. **M3 — Pages** — ✅ index, subfield, entry views.
 4. **M4 — Search** — ✅ in-page filter (Pagefind dropped, see §1).
-5. **M5 — Bulk population** — ⏸ paused at 41 entries (0 human-reviewed, 39 with verified references). Resume after review catches up and schema v2 lands (§8).
+5. **M5 — Bulk population** — ⏸ paused at 41 entries (0 human-reviewed, 39 with verified references). Schema v2 has landed (§8); resume once the existing entries are migrated and reviewed.
 6. **M6 — Polish** — not started: image policy/media, credits/license page, `site`/`base` + deploy workflow.
 
 ## 7. Decisions log
@@ -83,14 +83,16 @@ You have a `biomimicry-writeup` skill / newsletter. Two integration options scaf
 | 4 | Subfield + mechanism vocab | Subfields unchanged. Mechanisms grew from 14 to 31 during v1 population (15 used by one entry only) — needs a consolidation pass (§8). |
 | 5 | Image policy: local thumbnails vs hotlink/credit-only | **Open.** Blocking M6; currently only `gecko-adhesion` has media. |
 
-## 8. Proposed next: schema v2 (not yet implemented)
+## 8. Schema v2 (expand phase implemented — migration pending)
 
-Changes worth making *before* resuming bulk population, so the 41 existing entries are migrated and reviewed once:
+Implemented in `schema/entry.schema.ts` / `taxonomy.ts` as a backward-compatible "expand" step: entries opt in with `schemaVersion: 2` and get the stricter rules; v1 entries still validate. `gecko-adhesion` is migrated. Rename table, re-check list, batching and the final "contract" step are in [MIGRATION_V2.md](MIGRATION_V2.md). Not yet done: the review queue page and per-insight sign-off.
+
+Changes made *before* resuming bulk population, so the 41 existing entries are migrated and reviewed once:
 
 - **Insight-level evidence:** `exampleSystems` become objects `{ name, org?, year?, ref }` so robotics claims are cited, not just the biology.
 - **Split `maturity`:** keep the robot-tech readiness scale, and add `lineage ∈ {direct, inspired, analogous}` — whether the robot tech actually descends from the biology or is a convergent/after-the-fact analogy. Require a citation for `deployed`.
 - **`transferGap`** per insight: why the principle hasn't (fully) transferred yet — the most actionable thing for a roboticist and the main differentiator vs general biomimicry catalogs.
 - **Derive entry `subfields`** from its insights instead of storing both.
 - **Entry granularity rule:** an entry = one organism × one strategy (e.g. `gecko-adhesion`, not `dog`).
-- **Mechanism vocab:** consolidate into a small two-level hierarchy; add mechanism pages so the chips link somewhere. Add `protist` to `organism`.
-- **Review workflow:** `reviewedBy`/`reviewedAt` (and per-insight sign-off), plus a `/review` queue page.
+- **Mechanism vocab:** grouped into 8 parent categories (`MECHANISM_GROUPS`); term consolidation happens during migration. Mechanism pages still to do. `protist` added to `organism`.
+- **Review workflow:** `reviewedBy`/`reviewedAt` required when `reviewed: true` (v2). Still to do: per-insight sign-off, `/review` queue page.

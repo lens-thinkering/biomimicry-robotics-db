@@ -3,10 +3,13 @@
 // - Validate against entrySchema (hard fail)
 // - Check slug matches filename, relatedSlugs resolve, local media.src exist
 // - Warn (not fail) on mechanism terms outside taxonomy.ts
+// - v2 entries: schema enforces lineage/transferGap/cited systems (see
+//   entry.schema.ts versionRules); here we add soft warnings on top
+// - Report v1 → v2 migration progress
 // Exits non-zero on any hard failure.
 import { existsSync } from "node:fs";
 import { join } from "node:path";
-import { entrySchema } from "../schema/entry.schema";
+import { entrySchema, CURRENT_SCHEMA_VERSION, systemsOf } from "../schema/entry.schema";
 import { MECHANISMS } from "../schema/taxonomy";
 import { readAllEntries, PUBLIC_DIR, type RawEntry } from "./_entries";
 
@@ -84,10 +87,29 @@ for (const { entry, data } of parsed) {
   if (data.references.length === 0) {
     warn(entry.fileName, "no references");
   }
+
+  if (data.schemaVersion >= 2) {
+    // Granularity rule: an entry is one organism × one strategy, so the slug
+    // should name both (e.g. "gecko-adhesion", not "gecko").
+    if (!data.slug.includes("-")) {
+      warn(entry.fileName, `slug "${data.slug}" names only the organism — use <organism>-<strategy>`);
+    }
+    data.insights.forEach((ins, i) => {
+      for (const s of systemsOf(ins)) {
+        if (!s.ref) {
+          warn(entry.fileName, `insights.${i}: exampleSystem "${s.name}" has no ref (required before review)`);
+        }
+      }
+    });
+  }
 }
+
+// Migration progress (v1 entries are still accepted — see entry.schema.ts).
+const migrated = parsed.filter((p) => p.data.schemaVersion >= CURRENT_SCHEMA_VERSION).length;
 
 // Report
 console.log(`\nValidated ${raw.length} entr${raw.length === 1 ? "y" : "ies"}.`);
+console.log(`Schema v${CURRENT_SCHEMA_VERSION}: ${migrated}/${parsed.length} migrated.`);
 if (warnings.length) {
   console.log(`\nWarnings (${warnings.length}):`);
   console.log(warnings.join("\n"));
