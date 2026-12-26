@@ -1,42 +1,64 @@
 ---
+schemaVersion: 2
 slug: seahorse-tail
 commonName: Seahorse
 scientificName: Hippocampus
 organism: animal
-summary: A seahorse's square, plated prehensile tail grips seagrass tightly and resists crushing far better than a cylindrical tail would.
+summary: A seahorse's square, plated prehensile tail grips seagrass tightly and resists crushing better than a cylindrical tail would.
 explanation: >
-  Unlike most prehensile-tailed animals, seahorses have tails made of bony
-  plates arranged in a square cross-section rather than round, wrapped around
-  a flexible central spine. The square-prism structure lets adjoining plates
-  slide and grind against each other under load, absorbing and redistributing
-  impact and crushing forces while still allowing the tail to bend, twist, and
-  coil tightly around thin structures like seagrass stems. This combination of
-  gripping flexibility and structural toughness lets the tail curl into a
-  strong anchor without breaking under predator bites or crushing pressure.
-subfields:
-  - manipulation
-  - structures-materials
+  Unlike most animal tails, which are round, a seahorse's tail is a square
+  prism of bony plates wrapped around a flexible central spine. The plates
+  can slide past one another under load, so the tail withstands crushing while
+  still bending, twisting, and coiling tightly around thin structures like
+  seagrass stems. In tests on 3D-printed models, the square design was more
+  resilient when crushed than a cylindrical version, and it kept its joints
+  better aligned when bent and twisted.
 mechanisms:
   - interlocking-armor
   - gripping-grasping
   - compliance
 insights:
   - subfield: manipulation
-    principle: A segmented, square-prism plated tail allows tight coiling and grasp around thin, irregular objects while distributing crushing loads across sliding plates.
-    roboticApplication: Prehensile robotic tails and grippers that wrap around variable-diameter objects and survive impact or compressive loads better than smooth cylindrical designs.
+    principle: A tapered chain of articulated segments coils around objects of many sizes while its rigid plates carry the load.
+    roboticApplication: Cable-driven continuum grippers that wrap around objects of varying curvature and carry heavier loads than fully soft arms.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Prototypes are lab-scale: the high-load version lifts at most 3.5 kg and
+      grasps objects 60-250 mm across. Cables need motors and routing at the
+      base, and more tail-like twisting or sensing would add to both.
     exampleSystems:
-      - Clemson/UC San Diego seahorse-tail-inspired robotic tail
+      - name: Seahorse-inspired high-load continuum robot
+        org: Harbin Institute of Technology
+        year: 2024
+        ref:
+          title: A Seahorse-Inspired Continuum Robot With High Load Capacity
+          authors: Chen, Zhang, Yan, Huang, Li
+          year: 2024
+          doi: 10.1109/lra.2024.3349813
+      - name: Tapered tensegrity continuum robot
+        org: Sun Yat-sen University
+        year: 2022
+        ref:
+          title: "Versatile Like a Seahorse Tail: A Bio-Inspired Programmable Continuum Robot For Conformal Grasping"
+          authors: Zhang, Hu, Li, Ma, Wei, Yang, Wu, Rajabi, Peng, Wu
+          year: 2022
+          doi: 10.1002/aisy.202200263
   - subfield: structures-materials
     principle: Square cross-sections with overlapping, articulated plates outperform round ones in crush resistance while retaining bending compliance.
     roboticApplication: Armor-like segmented robot casings or manipulator links that need both flexibility and resistance to compressive damage.
     maturity: concept
+    lineage: direct
+    transferGap: >
+      The evidence comes from 3D-printed models rather than a working robot.
+      Sliding plates add friction, wear and many small parts, and fitting
+      actuators and wiring inside the armor has not been addressed.
 references:
   - title: "Why the seahorse tail is square"
     authors: Porter, Adriaens, Hatton, Meyers, McKittrick
     year: 2015
     doi: 10.1126/science.aaa6683
-tags: [prehensile-tail, crush-resistance, segmented-armor]
+tags: [prehensile-tail, crush-resistance, segmented-armor, continuum-robot]
 relatedSlugs: []
 referencesVerified: true
 reviewed: false

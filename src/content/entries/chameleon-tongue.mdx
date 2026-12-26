@@ -1,35 +1,69 @@
 ---
+schemaVersion: 2
 slug: chameleon-tongue
 commonName: Chameleon
 scientificName: Chamaeleonidae
 organism: animal
-summary: A chameleon fires its tongue farther than its own body length in milliseconds using elastic energy storage, then grips prey with a suction-and-muscle tip.
+summary: A chameleon fires its tongue farther than its own body length in milliseconds using elastic energy storage, then holds prey with a wet, muscular tongue tip.
 explanation: >
   Chameleons store energy by stretching elastic collagen sheaths around an
   accelerator muscle at the base of the tongue, then release it almost
   instantly, like a slingshot, to launch the tongue at high acceleration over a
-  long distance. Once contact is made, the tongue tip forms a wet, muscular
-  pocket around the prey and the tongue retracts, reeling the prey back into
-  the mouth. This decouples the slow muscle contraction that loads the tongue
-  from the fast catapult-like launch that fires it.
-subfields:
-  - manipulation
+  long distance. This decouples the slow muscle contraction that loads the
+  tongue from the fast catapult-like launch that fires it. The tongue tip then
+  deforms around the prey and holds it while the tongue retracts. How it holds
+  on is debated: one study found that muscles pull the tongue pad inwards to
+  create suction, while a later one attributes the grip to very viscous mucus.
 mechanisms:
   - elastic-energy-storage
   - suction
+  - adhesion
   - gripping-grasping
   - compliance
 insights:
   - subfield: manipulation
     principle: Elastic energy is stored slowly in stretched tissue and released rapidly, decoupling actuator speed from output speed.
-    roboticApplication: Catapult-style soft grippers and projectile capture mechanisms that extend rapidly to grasp distant or moving objects without a fast motor.
+    roboticApplication: Shooting manipulators that load a spring slowly, launch a light end-effector at a distant target, then reel it back, without needing a fast, heavy motor.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Demonstrated payloads are small (the Snatcher retrieves 30 g from 0.8 m).
+      The shot is ballistic, so aim cannot be corrected in flight, and the
+      device must be re-loaded or wound between uses.
     exampleSystems:
-      - EPFL chameleon-tongue-inspired soft catapult gripper
+      - name: Snatcher
+        org: Seoul National University of Science and Technology
+        year: 2020
+        ref:
+          title: "Snatcher: A Highly Mobile Chameleon-Inspired Shooting and Rapidly Retracting Manipulator"
+          authors: Lee, Jung
+          year: 2020
+          doi: 10.1109/lra.2020.3010744
+      - name: Chameleon-tongue manipulators
+        org: Canon
+        year: 2011
+        ref:
+          title: Manipulators inspired by the tongue of the chameleon
+          authors: Debray
+          year: 2011
+          doi: 10.1088/1748-3182/6/2/026002
   - subfield: manipulation
-    principle: The tongue tip forms a compliant, muscular pocket that conforms around prey to hold it during rapid deceleration.
-    roboticApplication: Soft, deformable end-effectors for capturing fast-moving or irregularly shaped objects, such as in pick-and-place of delicate items.
-    maturity: concept
+    principle: The soft tongue tip folds around prey of almost any shape, so the grip comes from conforming to the object rather than from precise finger placement.
+    roboticApplication: Shape-adaptive grippers whose elastic cap inverts over an object, picking up varied or delicate parts without changing tools or adjusting for shape.
+    maturity: deployed
+    lineage: direct
+    transferGap: >
+      The commercial gripper copies how the tongue tip conforms, not its speed or
+      wet adhesion. It needs a compressed-air supply and enough clearance for the
+      cap to fold around the part, and the soft cap is a wear item.
+    exampleSystems:
+      - name: DHEF adaptive shape gripper (FlexShapeGripper prototype)
+        org: Festo
+        ref:
+          title: The automated chameleon tongue
+          authors: Festo
+          year: 2020
+          url: https://press.festo.com/en/node/2923
 references:
   - title: "Evidence for an elastic projection mechanism in the chameleon tongue"
     authors: de Groot, van Leeuwen
@@ -39,7 +73,15 @@ references:
     authors: Anderson, Deban
     year: 2010
     doi: 10.1073/pnas.0910778107
-tags: [ballistic-motion, elastic-energy-storage, fast-capture]
+  - title: The Mechanics of Prey Prehension in Chameleons
+    authors: Herrel, Meyers, Aerts, Nishikawa
+    year: 2000
+    doi: 10.1242/jeb.203.21.3255
+  - title: Dynamics of prey prehension by chameleons through viscous adhesion
+    authors: Brau, Lanterbecq, Zghikh, Bels, Damman
+    year: 2016
+    doi: 10.1038/nphys3795
+tags: [ballistic-motion, fast-capture, shooting-manipulator, shape-adaptive-gripper]
 relatedSlugs: []
 referencesVerified: true
 reviewed: false

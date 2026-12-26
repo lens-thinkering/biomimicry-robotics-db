@@ -1,4 +1,5 @@
 ---
+schemaVersion: 2
 slug: octopus-arm
 commonName: Octopus
 scientificName: Octopus vulgaris
@@ -10,25 +11,48 @@ explanation: >
   incompressible, contracting one fibre set forces the arm to bend, stiffen, or
   extend. The animal simplifies control by using stereotyped motions — a bend
   that travels down the arm — so the brain need not command every point.
-subfields:
-  - manipulation
-  - actuation
 mechanisms:
   - compliance
   - morphological-computation
   - gripping-grasping
+  - suction
 insights:
   - subfield: manipulation
-    principle: A muscular hydrostat produces continuous, hyper-redundant bending without rigid joints.
-    roboticApplication: Soft continuum manipulators that conform around objects and work safely near people and in clutter.
+    principle: A tapered, boneless arm wraps around objects of many shapes, and suckers along it add holding force.
+    roboticApplication: Tapered soft grippers with vacuum suckers that wrap and hold flat, curved, smooth or rough objects, and reach through narrow openings.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Robotic versions mostly curl in one preset way, whereas the animal can bend
+      its arm at any point. Suckers need vacuum lines, and few prototypes
+      have the dense sensing that lets an octopus control each sucker.
     exampleSystems:
-      - Festo OctopusGripper
-      - PneuNets soft actuators (Harvard)
+      - name: Tapered soft gripper with suckers
+        org: Beihang University / Harvard University / Festo
+        year: 2020
+        ref:
+          title: Octopus Arm-Inspired Tapered Soft Actuators with Suckers for Improved Grasping
+          authors: Xie, Domel, An, Green, Gong, Wang, Knubben, Weaver, Bertoldi, Wen
+          year: 2020
+          doi: 10.1089/soro.2019.0082
   - subfield: actuation
-    principle: Incompressible tissue converts local muscle contraction into predictable global shape change.
-    roboticApplication: Fluidic/tendon-driven actuators that trade rigid transmissions for distributed compliance.
+    principle: In a constant-volume arm, squeezing the cross-section lengthens it and shortening one side bends it, so antagonistic muscle sets need no skeleton.
+    roboticApplication: Soft arms that pair lengthwise cables with transverse actuators to bend, elongate and stiffen without rigid transmissions.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      No artificial muscle matches octopus muscle for force, strain and speed
+      together at that packing density. The shape-memory springs used for
+      transverse contraction are slow to cool and inefficient.
+    exampleSystems:
+      - name: Octopus-inspired soft robot arm
+        org: Scuola Superiore Sant'Anna
+        year: 2012
+        ref:
+          title: Soft Robot Arm Inspired by the Octopus
+          authors: Laschi, Cianchetti, Mazzolai, Margheri, Follador, Dario
+          year: 2012
+          doi: 10.1163/156855312x626343
 media: []
 references:
   - title: "Control of Octopus Arm Extension by a Peripheral Motor Program"
@@ -41,11 +65,11 @@ references:
     doi: 10.1016/j.tibtech.2013.03.002
 tags: [soft-robotics, continuum, hydrostat]
 relatedSlugs:
-  - gecko-adhesion
+  - elephant-trunk
 referencesVerified: true
 reviewed: false
 ---
 
 Muscular-hydrostat control is a canonical example of **morphological computation**:
 the arm's material properties do work the controller would otherwise have to,
-which is why octopus-inspired designs dominate soft manipulation research.
+which is why octopus-inspired designs are so common in soft manipulation research.

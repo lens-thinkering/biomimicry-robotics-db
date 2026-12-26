@@ -1,0 +1,70 @@
+---
+schemaVersion: 2
+slug: tree-frog-wet-adhesion
+commonName: Tree frog
+scientificName: Hylidae / Rhacophoridae
+organism: animal
+summary: Tree frog toe pads use a thin film of mucus between hexagonal micro-columns to grip smooth wet leaves without suction cups.
+explanation: >
+  Tree frog toe pads are covered in a close-packed array of flat-topped,
+  hexagonal epithelial cells separated by channels that drain and spread a thin
+  layer of mucus. The film helps the pad stick, while the cell tops come close
+  enough to the surface to produce real friction, so the pads
+  grip even on rain-soaked leaves. The soft pads mold to curved
+  surfaces and release easily when the frog peels its toe away.
+mechanisms:
+  - adhesion
+  - compliance
+insights:
+  - subfield: manipulation
+    principle: A soft, patterned pad with a thin liquid film grips wet surfaces through wet adhesion and friction rather than vacuum or dry contact.
+    roboticApplication: Soft fingertips that hold wet, slippery and fragile objects, such as contact lenses, with less squeezing force.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The frog keeps its film topped up with mucus, while robotic pads depend on
+      whatever liquid is present, so grip changes as surfaces dry out or flood.
+      Tests so far cover a few objects in controlled lab conditions.
+    exampleSystems:
+      - name: Micropatterned soft fingers for contact lens handling
+        org: Japan Advanced Institute of Science and Technology
+        year: 2019
+        ref:
+          title: "Grasping Interface With Wet Adhesion and Patterned Morphology: Case of Thin Shell"
+          authors: Nguyen, Ho
+          year: 2019
+          doi: 10.1109/lra.2019.2893401
+  - subfield: manipulation
+    principle: Channels between the raised cells drain excess fluid, so the pad tops can get close to the surface instead of skidding on a thick film.
+    roboticApplication: Micropatterned gripper pads for wet, deformable items such as food, where a flat pad would slip or have to squeeze harder.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      Robotic pads use simpler patterns than the frog, such as square cells
+      tens of micrometres wide. Fine channels are likely to clog with food residue or dirt, and
+      soft micropatterns wear, with no equivalent of the frog's skin renewal.
+    exampleSystems:
+      - name: Micropatterned soft gripper for tofu
+        org: Japan Advanced Institute of Science and Technology
+        year: 2020
+        ref:
+          title: Wet Adhesion of Micro-patterned Interfaces for Stable Grasping of Deformable Objects
+          authors: Nguyen, Luu, Takamura, Ho
+          year: 2020
+          doi: 10.1109/iros45743.2020.9341095
+references:
+  - title: "Wet but not slippery: boundary friction in tree frog adhesive toe pads"
+    authors: Federle, Barnes, Baumgartner, Drechsler, Smith
+    year: 2006
+    doi: 10.1098/rsif.2006.0135
+  - title: "Tree frog attachment: mechanisms, challenges, and perspectives"
+    authors: Langowski, Dodou, Kamperman, van Leeuwen
+    year: 2018
+    doi: 10.1186/s12983-018-0273-x
+tags: [wet-adhesion, toe-pads, micropattern, food-handling]
+relatedSlugs:
+  - gecko-adhesion
+  - mussel-wet-adhesion
+referencesVerified: true
+reviewed: false
+---

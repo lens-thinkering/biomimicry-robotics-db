@@ -1,4 +1,5 @@
 ---
+schemaVersion: 2
 slug: elephant-trunk
 commonName: African elephant
 scientificName: Loxodonta africana
@@ -11,36 +12,54 @@ explanation: >
   bend at any point, and twist, while the fingerlike tip adds fine precision for
   picking up small objects. This gives the animal both massive lifting force
   and delicate, dexterous grasping from the same organ.
-subfields:
-  - manipulation
 mechanisms:
   - compliance
   - morphological-computation
   - gripping-grasping
 insights:
   - subfield: manipulation
-    principle: A muscular hydrostat achieves continuous, infinite-degree-of-freedom bending and grasping without rigid links or joints.
-    roboticApplication: Continuum-arm manipulators that wrap around irregular objects and vary stiffness along their length for both power grasps and precision pinches.
+    principle: A muscular hydrostat achieves continuous, many-degree-of-freedom bending and grasping without rigid links or joints.
+    roboticApplication: Continuum-arm manipulators that wrap along the length of irregular objects and can be stiffened to carry load.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Robots have only a handful of independently driven sections, against tens
+      of thousands of muscle fascicles. Compliant arms sag under load and are
+      hard to model and position accurately, and combining heavy lifting with
+      fingertip-level precision in one arm remains unsolved.
     exampleSystems:
-      - Festo Bionic Handling Assistant
-      - Festo BionicSoftArm
+      - name: Power soft robotic arm
+        org: Institute of Science Tokyo
+        year: 2026
+        ref:
+          title: Elephant-Trunk-Inspired Power Soft Robotic Arm
+          authors: Kodama, Iwahara, Ide, Feng, Nabae, Endo, Suzumori
+          year: 2026
+          doi: 10.1109/lra.2026.3701119
+      - name: Bionic Handling Assistant
+        org: Festo / Fraunhofer IPA
+        year: 2011
+        ref:
+          title: "The Bionic Handling Assistant: a success story of additive manufacturing"
+          authors: Grzesiak, Becker, Verl
+          year: 2011
+          doi: 10.1108/01445151111172907
+      - name: Elephant trunk manipulator
+        org: Clemson University
+        year: 2003
+        ref:
+          title: "Kinematics and the Implementation of an Elephant's Trunk Manipulator and Other Continuum Style Robots"
+          authors: Hannan, Walker
+          year: 2003
+          doi: 10.1002/rob.10070
 references:
   - title: "Tongues, tentacles and trunks: the biomechanics of movement in muscular-hydrostats"
     authors: Kier, Smith
     year: 1985
     doi: 10.1111/j.1096-3642.1985.tb01178.x
-  - title: "Kinematics and the Implementation of an Elephant's Trunk Manipulator and Other Continuum Style Robots"
-    authors: Hannan, Walker
-    year: 2003
-    doi: 10.1002/rob.10070
 tags: [continuum-manipulator, muscular-hydrostat, soft-grasping]
 relatedSlugs:
   - octopus-arm
-reviewed: false
 referencesVerified: true
+reviewed: false
 ---
-
-{/* The trunk's tip is functionally analogous to a fingertip; several soft-robotics
-    groups (Festo, EPFL) explicitly cite it alongside the octopus arm as a
-    dual precision/power-grasp model. */}
