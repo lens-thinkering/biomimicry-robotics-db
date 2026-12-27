@@ -72,8 +72,9 @@ short text version of the entry and the list. Write your choices to
 fills in size, credit, license and source, so don't type those by hand.
 
 ## Videos
-Optional. Add one when movement is the point and a picture can't show it: the
-animal doing the thing, or the named robot working. One per place is usually
+Aim for at least one on every entry: the
+organism itself, ideally doing the thing, or the named robot working. A good talk
+or explainer is fine if that is all there is. One per place is usually
 enough.
 
 - **Source:** YouTube, posted by the people who made it (a lab, university,

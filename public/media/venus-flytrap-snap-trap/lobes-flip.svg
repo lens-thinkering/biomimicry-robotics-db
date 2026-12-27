@@ -27,5 +27,5 @@
 <path class="l" d="M507 102L486 82"/>
 <ellipse class="fill" cx="480" cy="166" rx="16" ry="9"/>
 <text class="t" x="480" y="258" text-anchor="middle">lobes flip to bulge outward</text>
-<text class="t" x="24" y="312">Two touches start the change. Water moving inside the leaf</text><text class="t" x="24" y="335">pushes the lobes past their tipping point.</text>
+<text class="t" x="24" y="312">Two touches make the outside of the leaf soften, which lets</text><text class="t" x="24" y="335">the strained lobes go past their tipping point.</text>
 </svg>
