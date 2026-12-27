@@ -1,38 +1,33 @@
 ---
+import { getCollection } from "astro:content";
 import { SUBFIELDS, SUBFIELD_META } from "../../schema/taxonomy";
 import { url } from "../lib/site";
 
 interface Props {
-  active?: string; // currently selected subfield slug
-  counts?: Record<string, number>; // entries per subfield
+  current?: string; // subfield slug, or "all" on the index
 }
 
-const { active, counts = {} } = Astro.props;
+const { current } = Astro.props;
+const entries = await getCollection("entries");
+
+const items = [
+  { slug: "all", label: "All entries", href: url(), count: entries.length },
+  ...SUBFIELDS.map((s) => ({
+    slug: s as string,
+    label: SUBFIELD_META[s].label,
+    href: url(`subfield/${s}`),
+    count: entries.filter((e) => e.data.subfields.includes(s)).length,
+  })),
+];
 ---
 
-<nav aria-label="Subfields" class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-  {SUBFIELDS.map((s) => {
-    const meta = SUBFIELD_META[s];
-    const isActive = active === s;
-    return (
-      <a
-        href={url(`subfield/${s}`)}
-        class={`block rounded-lg border p-3 transition ${
-          isActive
-            ? "border-moss-600 bg-moss-100"
-            : "border-moss-200 bg-white hover:border-moss-400"
-        }`}
-      >
-        <div class="flex items-center justify-between gap-2">
-          <span class="font-medium text-moss-900">{meta.label}</span>
-          {counts[s] !== undefined && (
-            <span class="text-xs text-moss-600 bg-moss-100 rounded-full px-2 py-0.5">
-              {counts[s]}
-            </span>
-          )}
-        </div>
-        <p class="mt-1 text-xs text-moss-600">{meta.blurb}</p>
+<ul class="navlist">
+  {items.map((i) => (
+    <li>
+      <a href={i.href} aria-current={i.slug === current ? "page" : undefined}>
+        <span class="navlist__label">{i.label}</span>
+        <span class="navlist__count">{i.count}</span>
       </a>
-    );
-  })}
-</nav>
+    </li>
+  ))}
+</ul>

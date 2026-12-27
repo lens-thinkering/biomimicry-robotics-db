@@ -10,8 +10,9 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design and current status, and
 ## Stack
 
 Astro (static) · Content Collections with a Zod schema as the source of truth ·
-Tailwind. Search is a zero-dependency in-page filter over the server-rendered
-entry cards; there is no separate search index.
+plain CSS. Search is a zero-dependency in-page filter over the server-rendered
+entry rows; there is no separate search index. The look is described in
+[DESIGN.md](DESIGN.md).
 
 ## Commands
 

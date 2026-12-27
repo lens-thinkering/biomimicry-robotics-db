@@ -1,22 +1,16 @@
 ---
-import { getCollection } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
 import Layout from "../layouts/Layout.astro";
-import EntryCard from "../components/EntryCard.astro";
-import SubfieldNav from "../components/SubfieldNav.astro";
-import { SUBFIELDS } from "../../schema/taxonomy";
-import { heroMedia } from "../lib/site";
+import EntryRow from "../components/EntryRow.astro";
+import { url } from "../lib/site";
 
 const entries = (await getCollection("entries")).sort((a, b) =>
   a.data.commonName.localeCompare(b.data.commonName)
 );
-
-const counts: Record<string, number> = Object.fromEntries(SUBFIELDS.map((s) => [s, 0]));
-for (const e of entries) {
-  for (const s of e.data.subfields) counts[s] = (counts[s] ?? 0) + 1;
-}
+const reviewed = entries.filter((e) => e.data.reviewed).length;
 
 // Precompute the searchable string per entry for client filtering.
-function searchText(d: (typeof entries)[number]["data"]): string {
+function searchText({ data: d }: CollectionEntry<"entries">): string {
   return [
     d.commonName,
     d.scientificName ?? "",
@@ -31,75 +25,58 @@ function searchText(d: (typeof entries)[number]["data"]): string {
 }
 ---
 
-<Layout title="Biomimicry → Robotics Database">
-  <section class="mb-10">
-    <h1 class="text-3xl font-bold text-moss-900">Biology, mapped to robotics.</h1>
-    <p class="mt-2 max-w-2xl text-moss-700">
-      A browsable database linking biological examples to robotics subfields — each
-      entry carries structured, roboticist-facing engineering insights, not just
-      nature trivia.
+<Layout current="all">
+  <h1>All entries</h1>
+  <p class="lede">
+    How animals, plants and microbes solve problems that robots have too, and
+    which robots have borrowed the idea.
+  </p>
+
+  <div class="search">
+    <label for="search">Search</label>
+    <input id="search" type="search" placeholder="gecko, adhesion, swimming" autocomplete="off" />
+    <p class="small quiet" id="count" role="status">{entries.length} entries</p>
+  </div>
+
+  <ul class="rows" id="rows">
+    {entries.map((e) => <EntryRow entry={e} search={searchText(e)} />)}
+  </ul>
+
+  <Fragment slot="facts">
+    <p class="note">
+      This is a working draft. {reviewed} of {entries.length} entries have been
+      reviewed by a person, so check the sources before you rely on one.
     </p>
-  </section>
-
-  <section id="subfields" class="mb-10">
-    <h2 class="text-sm font-semibold uppercase tracking-wide text-moss-600 mb-3">
-      Browse by subfield
-    </h2>
-    <SubfieldNav counts={counts} />
-  </section>
-
-  <section>
-    <div class="flex items-center justify-between gap-4 mb-4">
-      <h2 class="text-sm font-semibold uppercase tracking-wide text-moss-600">
-        All entries (<span id="count">{entries.length}</span>)
-      </h2>
-      <input
-        id="search"
-        type="search"
-        placeholder="Search organisms, mechanisms, insights…"
-        class="w-64 max-w-full rounded-lg border border-moss-200 bg-white px-3 py-1.5 text-sm outline-none focus:border-moss-400"
-      />
+    <div class="fact">
+      <h2>Use the data</h2>
+      <ul>
+        <li><a href={url("entries.json")}>Download entries.json</a></li>
+        <li><a href="https://github.com/lens-thinkering/biomimicry-robotics-db">Source on GitHub</a></li>
+      </ul>
     </div>
-
-    <div id="grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {entries.map((e) => (
-        <div data-search={searchText(e.data)}>
-          <EntryCard
-            slug={e.slug}
-            commonName={e.data.commonName}
-            scientificName={e.data.scientificName}
-            summary={e.data.summary}
-            subfields={e.data.subfields}
-            thumb={heroMedia(e.data.media)?.src}
-            reviewed={e.data.reviewed}
-          />
-        </div>
-      ))}
-    </div>
-
-    <p id="empty" class="hidden text-moss-600 text-sm py-8 text-center">
-      No entries match your search.
-    </p>
-  </section>
+  </Fragment>
 </Layout>
 
 <script>
-  const input = document.getElementById("search") as HTMLInputElement | null;
-  const cards = Array.from(document.querySelectorAll<HTMLElement>("#grid [data-search]"));
-  const count = document.getElementById("count");
-  const empty = document.getElementById("empty");
+  const input = document.querySelector<HTMLInputElement>("#search");
+  const rows = Array.from(document.querySelectorAll<HTMLElement>("#rows [data-search]"));
+  const count = document.querySelector("#count");
 
   function apply() {
     const q = (input?.value ?? "").trim().toLowerCase();
     let shown = 0;
-    for (const card of cards) {
-      const match = q === "" || (card.dataset.search ?? "").includes(q);
-      card.classList.toggle("hidden", !match);
+    for (const row of rows) {
+      const match = (row.dataset.search ?? "").includes(q);
+      row.hidden = !match;
       if (match) shown++;
     }
-    if (count) count.textContent = String(shown);
-    if (empty) empty.classList.toggle("hidden", shown !== 0);
+    if (!count) return;
+    if (shown === 0) count.textContent = "Nothing matches. Try an animal or a mechanism.";
+    else if (q) count.textContent = `${shown} of ${rows.length} entries`;
+    else count.textContent = `${rows.length} entries`;
   }
 
   input?.addEventListener("input", apply);
+  // Browsers can restore the typed query when you come back to the page.
+  window.addEventListener("pageshow", apply);
 </script>
