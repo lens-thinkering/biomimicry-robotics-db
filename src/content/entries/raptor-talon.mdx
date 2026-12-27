@@ -1,42 +1,84 @@
 ---
+schemaVersion: 2
 slug: raptor-talon
 commonName: Bird of prey (hawk/eagle/owl)
 scientificName: Accipitridae / Strigidae
 organism: animal
-summary: A raptor's tendon-locking foot lets it clamp a powerful grip on prey or a perch and hold it passively for hours without spending muscle energy.
+summary: A raptor's toes close around prey, then ridged tendons lock against their sheaths, so the grip can be held with less muscular effort.
 explanation: >
-  Raptor feet use a digital flexor tendon system with a ratchet-like surface
-  where the tendon runs over the toe joints. When the toes close around a
-  branch or prey, the tendon's grooved surface engages against corresponding
-  ridges and the bird's own body weight pulls the tendon taut, locking the toes
-  closed automatically. This means the grip stays locked passively, so the
-  bird can grasp a perch or carry prey without continuously contracting
-  muscle, only needing active effort to release the grip.
-subfields:
-  - manipulation
+  In a raptor's foot, the tendons that curl the toes carry a patch of tiny
+  bumps, and the sheath around each tendon has matching ridges. When the toes
+  close and press against prey or a perch, the two surfaces mesh like a ratchet
+  and resist slipping, so less muscle force is needed to keep holding. This
+  tendon locking mechanism occurs in many birds, but in raptors it is
+  especially robust. It is often said that a bird's weight locks its toes
+  automatically when it perches, but tests on starlings found that bending the
+  legs did not curl the toes, so that part of the story is doubtful.
 mechanisms:
   - gripping-grasping
   - compliance
 insights:
   - subfield: manipulation
-    principle: A tendon-locking mechanism converts load into a passive, self-reinforcing grip that requires no continuous muscular effort to maintain.
-    roboticApplication: Energy-free perching or grasping end-effectors that lock under load and only need power to release, ideal for aerial robots that must grip and rest.
+    principle: Ridged tendons mesh with their sheaths under load, so a closed grip is held by a mechanical lock rather than by continuous muscle force.
+    roboticApplication: Grippers and perching feet that close quickly, then lock, so a drone can hold a branch or payload without spending motor power on grip.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Robots typically lock a whole foot or joint at once, whereas each of a
+      bird's toes can lock on its own. Releasing a loaded lock cleanly, and doing
+      so on demand, still needs an actuator. Demonstrations depend on a
+      well-aimed approach to a suitable perch.
     exampleSystems:
-      - Stanford/UPenn SNAG (Stereotyped Nature-inspired Aerial Grasper)
+      - name: SNAG (Stereotyped Nature-inspired Aerial Grasper)
+        org: Stanford University / University of Groningen
+        year: 2021
+        ref:
+          title: "Bird-inspired dynamic grasping and perching in arboreal environments"
+          authors: Roderick, Cutkosky, Lentink
+          year: 2021
+          doi: 10.1126/scirobotics.abj7562
   - subfield: manipulation
-    principle: Passive mechanical locking driven by body weight decouples grip-holding force from motor torque.
-    roboticApplication: Low-power robotic talons or landing gear for drones that perch on branches, ledges, or wires and hold position with the motor off.
+    principle: Tendons routed past the leg joints can couple leg folding to toe closing, turning body weight or landing impact into grip force.
+    roboticApplication: Low-power landing gear that uses a drone's own weight to wrap its feet around a perch and hold on with the rotors off.
     maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The biology is contested as an automatic reflex in live birds, so these
+      designs borrow the idea more than a proven mechanism. The added leg mass
+      cuts flight time, and grip depends on perch size, texture and
+      landing angle.
+    exampleSystems:
+      - name: Avian-inspired claws for perching or walking
+        org: EPFL
+        year: 2023
+        ref:
+          title: Avian-Inspired Claws Enable Robot Perching or Walking
+          authors: Askari, Shin, Lenherr, Stewart, Floreano
+          year: 2023
+          doi: 10.1109/tmech.2023.3331357
+      - name: Passive perching mechanism for quadrotors
+        org: University of Utah
+        year: 2013
+        ref:
+          title: An Avian-Inspired Passive Mechanism for Quadrotor Perching
+          authors: Doyle, Bird, Isom, Kallman, Bareiss, Dunlop, King, Abbott, Minor
+          year: 2013
+          doi: 10.1109/tmech.2012.2211081
 references:
-  - title: "Perching and grasping using a passively compliant dry adhesive"
-    authors: Chi, Popovic, et al.
-  - title: "Bird-inspired dynamic grasping and perching in arboreal environments"
-    authors: Roderick, Cutkosky, Lentink
-    year: 2021
-    doi: 10.1126/scirobotics.abj7562
-tags: [tendon-locking, perching, passive-grip]
+  - title: An ecomorphological study of the raptorial digital tendon locking mechanism
+    authors: Einoder, Richardson
+    year: 2006
+    doi: 10.1111/j.1474-919x.2006.00541.x
+  - title: The digital tendon locking mechanism of the avian foot (Aves)
+    authors: Quinn, Baumel
+    year: 1990
+    doi: 10.1007/bf00312195
+  - title: "Experimental Analysis of Perching in the European Starling (Sturnus vulgaris: Passeriformes; Passeres), and the Automatic Perching Mechanism of Birds"
+    authors: Galton, Shepherd
+    year: 2012
+    doi: 10.1002/jez.1714
+tags: [tendon-locking, perching, passive-grip, aerial-robots]
 relatedSlugs: []
-referencesVerified: false
+referencesVerified: true
 reviewed: false
 ---

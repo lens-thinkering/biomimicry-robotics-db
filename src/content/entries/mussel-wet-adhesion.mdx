@@ -1,5 +1,6 @@
 ---
-slug: mussel
+schemaVersion: 2
+slug: mussel-wet-adhesion
 commonName: Blue mussel
 scientificName: Mytilus edulis
 organism: animal
@@ -12,22 +13,37 @@ explanation: >
   also cross-linking with neighboring proteins to cure into a tough solid. This
   lets the glue set and hold firmly underwater, where most synthetic adhesives
   fail because water blocks normal bonding.
-subfields:
-  - manipulation
 mechanisms:
   - adhesion
-  - self-healing
 insights:
   - subfield: manipulation
     principle: Catechol-bearing proteins displace surface water to bond directly to wet substrates and cross-link into a durable cured adhesive.
-    roboticApplication: Wet-cure adhesives and reversible attachment pads for underwater robots, surgical grippers, and manipulators handling submerged or moist objects.
+    roboticApplication: Switchable adhesive pads that let underwater robots grip surfaces, or pick up and release submerged objects, where dry adhesives and most glues fail.
     maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The mussel's glue is permanent, while a robot needs to let go. Current
+      designs add a separate release trigger, such as heating the pad with a
+      near-infrared laser, which adds hardware and limits speed. Performance on
+      fouled, rough real-world surfaces over many cycles is largely unproven.
     exampleSystems:
-      - MIT mussel-inspired underwater adhesive coatings
+      - name: Tracked underwater device with thermoresponsive adhesive
+        org: Lanzhou Institute of Chemical Physics
+        year: 2018
+        ref:
+          title: Remote Control over Underwater Dynamic Attachment/Detachment and Locomotion
+          authors: Ma, Ma, Wu, Pei, Gorb, Wang, Liu, Zhou
+          year: 2018
+          doi: 10.1002/adma.201801595
   - subfield: manipulation
     principle: Combining hard, cross-linked plaque regions with soft, extensible thread collagen gives the attachment both strength and damage tolerance.
     roboticApplication: Composite gripper pads that pair a rigid bonding layer with a compliant backing to resist peel and impact forces.
     maturity: concept
+    lineage: inspired
+    transferGap: >
+      The mussel grades stiffness smoothly from plaque to thread. Bonding a hard
+      layer to a soft one in a manufactured pad instead creates an abrupt
+      interface where stress concentrates and peeling starts.
 references:
   - title: "Mussel-inspired adhesives and coatings"
     authors: Lee, Scherer, Messersmith
@@ -40,6 +56,7 @@ references:
 tags: [wet-adhesive, catechol, underwater-attachment]
 relatedSlugs:
   - gecko-adhesion
+  - tree-frog-wet-adhesion
 referencesVerified: true
 reviewed: false
 ---

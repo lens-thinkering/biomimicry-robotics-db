@@ -1,8 +1,16 @@
 # Schema v2 migration plan
 
-**Status:** the v2 schema is in place (expand phase). v1 entries are still
-accepted. `gecko-adhesion` is migrated as the worked example. The other 40
-entries are waiting on sign-off of this plan. `npm run validate` prints progress.
+**Status:** plan approved 2026-12-26. v1 entries are still accepted while the
+migration runs. `npm run validate` prints progress.
+
+- [x] Manipulation: `chameleon-tongue`, `elephant-trunk`, `gecko-adhesion`,
+  `mussel-wet-adhesion`, `octopus-arm`, `raptor-talon`, `seahorse-tail`,
+  `tree-frog-wet-adhesion` (migrated; Landon's review pending)
+- [ ] Locomotion
+- [ ] Sensing
+- [ ] Control / swarm
+- [ ] Structures / actuation / energy
+- [ ] HRI
 
 Delete this file once the contract step (last section) is done.
 
