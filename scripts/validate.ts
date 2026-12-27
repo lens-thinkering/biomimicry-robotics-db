@@ -65,7 +65,7 @@ for (const { entry, data } of parsed) {
   }
 
   const pictures = allMedia(data);
-  if (pictures.length === 0) warn(entry.fileName, "no pictures");
+  if (pictures.length === 0) err(entry.fileName, "no pictures: every entry needs at least one");
   for (const m of pictures) {
     const local = join(PUBLIC_DIR, m.src);
     if (!m.src.startsWith(`/media/${data.slug}/`)) {
