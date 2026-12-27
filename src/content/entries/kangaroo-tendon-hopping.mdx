@@ -1,0 +1,91 @@
+---
+schemaVersion: 2
+slug: kangaroo-tendon-hopping
+commonName: Red kangaroo
+scientificName: Osphranter rufus
+organism: animal
+summary: A red kangaroo uses energy at almost the same rate whether it hops slowly or fast on level ground, largely because stretchy leg tendons store and return energy at each landing.
+explanation: >
+  Most running animals burn energy faster as they speed up. Red kangaroos
+  hopping on level ground hardly do. A leading explanation is their long ankle
+  tendons, which stretch on landing and spring back at take-off, so the muscles
+  have less work to do. A 2025 study adds a possible piece: as kangaroos speed
+  up they change the posture of the ankle and foot, which loads the tendons more
+  and lets them store more energy. The saving has limits. Uphill hopping costs
+  much more, and highly stretched tendons may be at risk of tearing in large
+  animals.
+mechanisms:
+  - elastic-energy-storage
+  - compliance
+  - jumping
+insights:
+  - subfield: locomotion
+    principle: Tendons stretched by the landing return energy at take-off, so each hop reuses part of the last one.
+    roboticApplication: Hopping robots with an elastic tendon in the leg that is loaded on landing and helps drive the next jump.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The example is a company demonstrator that jumps with compressed air as well
+      as its elastic tendon. We found no published measurement of how much energy
+      its tendon returns. Landing at the right angle and releasing the energy at
+      the right moment are the hard parts.
+    exampleSystems:
+      - name: BionicKangaroo
+        org: Festo
+        year: 2014
+        ref:
+          title: Festo's Newest Robot Is a Hopping Bionic Kangaroo
+          authors: IEEE Spectrum
+          year: 2014
+          url: https://spectrum.ieee.org/festo-newest-robot-is-a-hopping-bionic-kangaroo
+  - subfield: energy
+    principle: When a springy leg bounces at its natural rhythm, the motors only need to replace what is lost in each stride.
+    roboticApplication: One-legged and running robots whose controller works with the natural bounce of the machine instead of forcing every movement.
+    maturity: lab-demo
+    lineage: analogous
+    transferGap: >
+      The energy saving depends on staying close to the natural bounce, which ties
+      it to steady running on even ground. Starting, stopping, turning and rough
+      ground all break the rhythm.
+    exampleSystems:
+      - name: ARL-Monopod II
+        org: McGill University
+        year: 2006
+        ref:
+          title: Controlled passive dynamic running experiments with the ARL-monopod II
+          authors: Ahmadi, Buehler
+          year: 2006
+          doi: 10.1109/tro.2006.878935
+  - subfield: locomotion
+    principle: Changing ankle and foot posture with speed appears to load the tendons more, storing more energy without extra muscle work at the ankle.
+    roboticApplication: A robot could change its leg posture as it speeds up, so that one fixed spring stores more energy at higher speed. This is our suggestion, not a tested design.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The kangaroo evidence comes from a computer model built on motion and force
+      recordings, and the authors describe the link to energy saving as possible
+      rather than proven. Higher spring loads would also bring a robot's leg closer
+      to breaking.
+references:
+  - title: The mechanics of hopping by kangaroos (Macropodidae)
+    authors: Alexander, Vernon
+    year: 1975
+    doi: 10.1111/j.1469-7998.1975.tb05983.x
+  - title: Energetic Cost of Locomotion in Kangaroos
+    authors: Dawson, Taylor
+    year: 1973
+    doi: 10.1038/246313a0
+  - title: Energetics and biomechanics of locomotion by red kangaroos (Macropus rufus)
+    authors: Kram, Dawson
+    year: 1998
+    doi: 10.1016/s0305-0491(98)00022-4
+  - title: Postural adaptations may contribute to the unique locomotor energetics seen in hopping kangaroos
+    authors: Thornton, Dick, Hutchinson, Lichtwark, McGowan, Rubenson, Wiktorowicz-Conroy, Clemente
+    year: 2025
+    doi: 10.7554/elife.96437
+tags: [hopping, tendon, energy-storage, legged-robot]
+relatedSlugs:
+  - bird-leg-clutch
+referencesVerified: true
+reviewed: false
+---

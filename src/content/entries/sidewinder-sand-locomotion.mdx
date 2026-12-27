@@ -1,0 +1,72 @@
+---
+schemaVersion: 2
+slug: sidewinder-sand-locomotion
+commonName: Sidewinder rattlesnake
+scientificName: Crotalus cerastes
+organism: animal
+summary: On steeper sand, a sidewinder rattlesnake keeps more of its body in contact with the ground. That stops the sand giving way, and it taught a robot snake to climb.
+explanation: >
+  Loose sand gives way when it is pushed too hard, and it gives way more easily
+  on a slope. A sidewinder lifts parts of its body clear of the ground and sets
+  the rest down with little slipping, touching the sand in about two places at a
+  time. As the slope gets steeper, it lays a greater length of its body on the
+  sand, which spreads the load. When related snakes were tried on a gentle sandy
+  slope, nearly all of them failed to climb it. The whole motion can be described
+  as two waves, one side to side and one up and down, and the snake turns by
+  adjusting each one separately.
+mechanisms:
+  - undulation
+insights:
+  - subfield: locomotion
+    principle: Laying down more body length as the slope steepens spreads the load, so the sand holds instead of flowing.
+    roboticApplication: Snake robots that lengthen their ground contact on steeper sand, which let one climb slopes it had previously slipped or rolled down.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      On steep slopes the safe range is narrow: too little contact and the robot
+      tips over, too much and it slips. In the tests the contact length was set for
+      each slope, so a robot outdoors would still need to sense the slope and sand
+      and adjust by itself.
+    exampleSystems:
+      - name: CMU modular snake robot climbing sand
+        org: Carnegie Mellon University / Georgia Tech / Zoo Atlanta
+        year: 2014
+        ref:
+          title: "Sidewinding with minimal slip: Snake and robot ascent of sandy slopes"
+          authors: Marvi, Gong, Gravish, Astley, Travers, Hatton, Mendelson, Choset, Hu, Goldman
+          year: 2014
+          doi: 10.1126/science.1255718
+  - subfield: control
+    principle: Two body waves, one horizontal and one vertical, can be adjusted separately to steer a body with many joints.
+    roboticApplication: Steer a many-jointed snake robot by changing two simple waves instead of planning every joint. The robot matched the snake's two kinds of turn and added a third that turns it on the spot.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The two waves describe the overall pattern, not how to react to a rock, a
+      hole or a change in the ground. A robot would need sensing on top of them to
+      cope with cluttered terrain.
+    exampleSystems:
+      - name: Multi-module snake robot with two-wave steering
+        org: Georgia Tech / Carnegie Mellon University / Zoo Atlanta
+        year: 2015
+        ref:
+          title: Modulation of orthogonal body waves enables high maneuverability in sidewinding locomotion
+          authors: Astley, Gong, Dai, Travers, Serrano, Vela, Choset, Mendelson, Hu, Goldman
+          year: 2015
+          doi: 10.1073/pnas.1418965112
+references:
+  - title: "Sidewinding with minimal slip: Snake and robot ascent of sandy slopes"
+    authors: Marvi, Gong, Gravish, Astley, Travers, Hatton, Mendelson, Choset, Hu, Goldman
+    year: 2014
+    doi: 10.1126/science.1255718
+  - title: Modulation of orthogonal body waves enables high maneuverability in sidewinding locomotion
+    authors: Astley, Gong, Dai, Travers, Serrano, Vela, Choset, Mendelson, Hu, Goldman
+    year: 2015
+    doi: 10.1073/pnas.1418965112
+tags: [snake-robot, granular-media, sand, gait]
+relatedSlugs:
+  - brown-treesnake-lasso-climb
+  - mudskipper-tail-push
+referencesVerified: true
+reviewed: false
+---

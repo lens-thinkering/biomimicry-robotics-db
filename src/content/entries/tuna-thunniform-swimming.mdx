@@ -1,0 +1,97 @@
+---
+schemaVersion: 2
+slug: tuna-thunniform-swimming
+commonName: Yellowfin tuna
+scientificName: Thunnus albacares
+organism: animal
+summary: Tuna send the power of muscles in the middle of the body back to a crescent-shaped tail, so most of the movement happens there. Robots show that some flexibility still helps.
+explanation: >
+  Many fish swim by bending much of the body. Tuna keep most of the movement
+  near the tail, a style called thunniform swimming. In yellowfin tuna, the red
+  muscle used for steady cruising sits deep inside the body, and its pull is
+  passed back through tendons to the tail instead of bending the body beside it.
+  Mako sharks and their relatives evolved a strikingly similar design on their
+  own. Tuna are often described as nearly rigid, but robot tests show that extra
+  bending in the tail region makes swimming both faster and cheaper.
+mechanisms:
+  - hydrofoil-propulsion
+  - undulation
+  - compliance
+insights:
+  - subfield: locomotion
+    principle: Sending muscle power to a stiff, crescent-shaped tail produces thrust while most of the body stays streamlined.
+    roboticApplication: Underwater vehicles with a streamlined hull and a beating tail in place of a propeller, for quieter movement and work in shallow or cluttered water.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Robots remain slower and less efficient than live tuna. GhostSwimmer has been
+      tested by the US Navy at a base, but we found no report that it entered
+      regular service. A swimming hull also leaves less room for payload than a
+      rigid one.
+    exampleSystems:
+      - name: RoboTuna
+        org: Massachusetts Institute of Technology
+        year: 1999
+        ref:
+          title: Drag reduction in fish-like locomotion
+          authors: Barrett, Triantafyllou, Yue, Grosenbaugh, Wolfgang
+          year: 1999
+          doi: 10.1017/s0022112099005455
+      - name: Tunabot
+        org: University of Virginia / Harvard University
+        year: 2019
+        ref:
+          title: "Tuna robotics: A high-frequency experimental platform exploring the performance space of swimming fishes"
+          authors: Zhu, White, Wainwright, Di Santo, Lauder, Bart-Smith
+          year: 2019
+          doi: 10.1126/scirobotics.aax4615
+      - name: GhostSwimmer
+        org: Boston Engineering / US Navy
+        year: 2014
+        ref:
+          title: Navy Tests New Unmanned Underwater Vehicle at JEBLC-FS
+          authors: Guttierrez (US Navy)
+          year: 2014
+          url: https://www.pacom.mil/Media/News/News-Articles/Article/564923/navy-tests-new-unmanned-underwater-vehicle-at-jeblc-fs/
+  - subfield: locomotion
+    principle: The right amount of tail flexibility depends on speed, and fish can use their muscles to stiffen the tail as they go faster.
+    roboticApplication: Fish-like robots with extra tail joints, or a tail whose stiffness is adjusted to match swimming speed.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Extra joints cut Tunabot Flex's lowest energy cost by 53 percent, but it
+      still used more energy than a real tuna. Adjusting stiffness while swimming
+      needs an extra actuator inside an already crowded tail.
+    exampleSystems:
+      - name: Tunabot Flex
+        org: University of Virginia / Harvard University
+        year: 2021
+        ref:
+          title: "Tunabot Flex: a tuna-inspired robot with body flexibility improves high-performance swimming"
+          authors: White, Lauder, Bart-Smith
+          year: 2021
+          doi: 10.1088/1748-3190/abb86d
+      - name: Fish-like robot with a tunable-stiffness tail
+        org: University of Virginia
+        year: 2021
+        ref:
+          title: Tunable stiffness enables fast and efficient swimming in fish-like robots
+          authors: Zhong, Zhu, Fish, Kerr, Downs, Bart-Smith, Quinn
+          year: 2021
+          doi: 10.1126/scirobotics.abe4088
+references:
+  - title: "Thunniform swimming: muscle dynamics and mechanical power production of aerobic fibres in yellowfin tuna (Thunnus albacares)"
+    authors: Shadwick, Syme
+    year: 2008
+    doi: 10.1242/jeb.013250
+  - title: Convergent evolution in mechanical design of lamnid sharks and tunas
+    authors: Donley, Sepulveda, Konstantinidis, Gemballa, Shadwick
+    year: 2004
+    doi: 10.1038/nature02435
+tags: [swimming, hydrodynamics, fish-robot, tail-fin, tunable-stiffness]
+relatedSlugs:
+  - trout-vortex-slalom
+  - salp-chain-jet-swimming
+referencesVerified: true
+reviewed: false
+---
