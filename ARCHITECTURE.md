@@ -54,7 +54,7 @@ biomimicry-robotics-db/
 
 Full definition in `schema/entry.schema.ts`; taxonomy in `schema/taxonomy.ts`. Each entry has: identity (slug, common + scientific name, organism image), a short + long plain-language explanation, one or more **subfield classifications**, a list of **biological mechanisms**, structured **engineering insights** (the differentiating field — see below), media (images/diagrams with credit + license), and references (papers with DOI/URL). A flattened subset is published as `entries.json` for external tools. "See also" links combine hand-picked `relatedSlugs` with entries auto-suggested from shared mechanisms/subfields (`relatedEntries()` in `src/lib/site.ts`).
 
-**Engineering-insight tagging (decided: structured, not freeform).** This is what makes the DB useful to roboticists rather than a nature blog. Each insight = `{ subfield, principle, roboticApplication, maturity }` where `maturity ∈ {concept, lab-demo, deployed}`. Marked as decision #1 for you to confirm the shape.
+**Engineering-insight tagging (decided: structured, not freeform).** This is what makes the DB useful to roboticists rather than a nature blog. Each insight = `{ subfield, principle, roboticApplication, maturity, lineage, transferGap, exampleSystems }` where `maturity ∈ {concept, lab-demo, deployed}` and `lineage ∈ {direct, inspired, analogous}`.
 
 ## 4. Taxonomy (proposed — editable)
 
@@ -66,33 +66,40 @@ You have a `biomimicry-writeup` skill / newsletter. Two integration options scaf
 
 ## 6. Build order & status
 
-1. **M1 — Schema lock** — ✅ done (v1 schema in use).
+1. **M1 — Schema lock** — ✅ done (schema v2, see §8).
 2. **M2 — Validator + one entry** — ✅ done; plus `check-dois.ts` reference gate.
 3. **M3 — Pages** — ✅ index, subfield, entry views.
 4. **M4 — Search** — ✅ in-page filter (Pagefind dropped, see §1).
-5. **M5 — Bulk population** — ⏸ paused at 41 entries (0 human-reviewed, 39 with verified references). Schema v2 has landed (§8); resume once the existing entries are migrated and reviewed.
+5. **M5 — Bulk population** — 124 entries, 123 with verified references, 0 human-reviewed. Next: Landon's review.
 6. **M6 — Polish** — in progress: GitHub Pages config and deploy workflow added; image policy/media and credits/license page not started.
 
 ## 7. Decisions log
 
 | # | Decision | Status |
 |---|---|---|
-| 1 | Structured insight shape `{subfield, principle, roboticApplication, maturity, exampleSystems}` | In effect as implemented; refinements proposed in §8. |
+| 1 | Structured insight shape `{subfield, principle, roboticApplication, maturity, lineage, transferGap, exampleSystems}` | In effect (schema v2, §8). |
 | 2 | Static MDX vs CMS | In effect: static. Revisit only for multi-editor / user submissions. |
 | 3 | Newsletter integration (loose links vs shared source) | **Open.** Optional `newsletter` frontmatter block exists but is unused. |
-| 4 | Subfield + mechanism vocab | Subfields unchanged. Mechanisms grew from 14 to 31 during v1 population (15 used by one entry only) — needs a consolidation pass (§8). |
+| 4 | Subfield + mechanism vocab | Subfields unchanged. Mechanisms are 35 terms in 8 groups; possible changes are listed in §8. |
 | 5 | Image policy: local thumbnails vs hotlink/credit-only | **Open.** Blocking M6; currently only `gecko-adhesion` has media. |
 
-## 8. Schema v2 (expand phase implemented — migration pending)
+## 8. Schema v2
 
-Implemented in `schema/entry.schema.ts` / `taxonomy.ts` as a backward-compatible "expand" step: entries opt in with `schemaVersion: 2` and get the stricter rules; v1 entries still validate. `gecko-adhesion` is migrated. Rename table, re-check list, batching and the final "contract" step are in [MIGRATION_V2.md](MIGRATION_V2.md). Not yet done: the review queue page and per-insight sign-off.
+Implemented in `schema/entry.schema.ts` / `taxonomy.ts`. All entries use it, and v1 is no longer accepted. Renamed entries keep working through `renamedEntries` in `astro.config.mjs`; add a line there whenever a slug changes.
 
-Changes made *before* resuming bulk population, so the 41 existing entries are migrated and reviewed once:
+What v2 brought in:
 
 - **Insight-level evidence:** `exampleSystems` become objects `{ name, org?, year?, ref }` so robotics claims are cited, not just the biology.
 - **Split `maturity`:** keep the robot-tech readiness scale, and add `lineage ∈ {direct, inspired, analogous}` — whether the robot tech actually descends from the biology or is a convergent/after-the-fact analogy. Require a citation for `deployed`.
 - **`transferGap`** per insight: why the principle hasn't (fully) transferred yet — the most actionable thing for a roboticist and the main differentiator vs general biomimicry catalogs.
 - **Derive entry `subfields`** from its insights instead of storing both.
 - **Entry granularity rule:** an entry = one organism × one strategy (e.g. `gecko-adhesion`, not `dog`).
-- **Mechanism vocab:** grouped into 8 parent categories (`MECHANISM_GROUPS`); term consolidation happens during migration. Mechanism pages still to do. `protist` added to `organism`.
-- **Review workflow:** `reviewedBy`/`reviewedAt` required when `reviewed: true` (v2). Still to do: per-insight sign-off, `/review` queue page.
+- **Mechanism vocab:** grouped into 8 parent categories (`MECHANISM_GROUPS`); `protist` added to `organism`.
+- **Review workflow:** `reviewedBy`/`reviewedAt` and a `ref` on every system are required when `reviewed: true`.
+
+Still to do:
+
+- Per-insight sign-off and a `/review` queue page.
+- Mechanism pages.
+- Mechanism vocab: consider `adaptive-network` (slime mold) and a broader `mechanosensing` term (halteres, which sense rotation, not touch).
+- The mantis shrimp's club strike could be its own entry.

@@ -21,7 +21,7 @@ export const ORGANISMS = [
   "animal",
   "plant",
   "fungus",
-  "protist", // v2: slime molds, amoebae, algae — previously forced into "other"
+  "protist", // slime molds, amoebae, algae
   "microbe", // bacteria / archaea
   "collective", // the behaviour belongs to a group, not an individual
   "other",
@@ -107,7 +107,7 @@ export const MECHANISM_GROUP_OF: Record<string, MechanismGroup> = Object.fromEnt
 export const MATURITY = ["concept", "lab-demo", "deployed"] as const;
 
 /**
- * v2: how directly the robot technology descends from the biology.
+ * How directly the robot technology descends from the biology.
  * Keeps "deployed" honest — e.g. vibratory MEMS gyros are deployed, but are an
  * *analogy* to fly halteres rather than derived from them.
  */

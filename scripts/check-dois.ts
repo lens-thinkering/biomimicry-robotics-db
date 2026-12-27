@@ -7,7 +7,7 @@
 //      CROSSREF_MAILTO=you@example.com npm run check:dois   (recommended)
 // Exit non-zero if any DOI is BROKEN (does not resolve anywhere).
 // Title MISMATCHes are reported as warnings (heuristic, may be false positives).
-import { entrySchema, systemsOf } from "../schema/entry.schema";
+import { entrySchema } from "../schema/entry.schema";
 import { readAllEntries } from "./_entries";
 
 // Crossref routes requests that carry a contact address to its faster "polite
@@ -107,7 +107,7 @@ for (const entry of readAllEntries()) {
   // Entry-level references plus the citations behind each insight's robot systems.
   const refs = [
     ...parsed.data.references,
-    ...parsed.data.insights.flatMap((ins) => systemsOf(ins).flatMap((s) => (s.ref ? [s.ref] : []))),
+    ...parsed.data.insights.flatMap((ins) => ins.exampleSystems.flatMap((s) => (s.ref ? [s.ref] : []))),
   ];
   for (const ref of refs) {
     if (!ref.doi) continue;

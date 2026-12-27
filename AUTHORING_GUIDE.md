@@ -1,8 +1,8 @@
 # Authoring Guide — for the population agent
 
 Goal: create validated, **reviewable** entries. ONE entry = ONE file in
-`src/content/entries/<slug>.mdx`. New entries are always schema v2
-(`schemaVersion: 2`); see [`gecko-adhesion.mdx`](src/content/entries/gecko-adhesion.mdx)
+`src/content/entries/<slug>.mdx`. Every entry sets
+`schemaVersion: 2`; see [`gecko-adhesion.mdx`](src/content/entries/gecko-adhesion.mdx)
 for a complete worked example.
 
 ## What an entry is
@@ -14,7 +14,8 @@ entries. Slug = `<organism>-<strategy or specialised structure>`:
 ## Process per entry
 1. Copy `_TEMPLATE.mdx` to `<slug>.mdx`.
 2. Fill every required frontmatter field (see `schema/entry.schema.ts`).
-   Do **not** set `subfields` — it is derived from the insights.
+   Do **not** set `subfields` — it is derived from the insights, and
+   the validator rejects it.
 3. `mechanisms` must use terms from `MECHANISM_GROUPS` in `schema/taxonomy.ts`.
    Prefer an existing broad term; put specifics in `tags`. A genuinely new
    mechanism goes into the group it belongs to, in the same PR, with a note why.
