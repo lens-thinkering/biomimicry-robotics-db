@@ -59,12 +59,14 @@ only if it helps explain the idea.
   the picture shows or a source says. Name the real species if it is a relative.
 - **Alt text:** what is visible, for someone who can't see it.
 - **Paper figures:** only from CC BY papers, and never a figure its caption says
-  was reproduced from elsewhere. Avoid graphs and dense multi-panel figures.
+  was reproduced, adapted or modified from elsewhere. Avoid graphs and dense
+  multi-panel figures.
 - **Our diagrams:** SVG in `public/media/<slug>/`, in the style set out in
   [DESIGN.md](DESIGN.md). Draw one when a photo can't show how something works.
 
 To find pictures: `npx tsx scripts/media/find.ts <work folder> <slug>` lays out
-candidates on a numbered contact sheet. Write your choices to
+candidates on a numbered contact sheet, and `brief.ts` (same arguments) writes a
+short text version of the entry and the list. Write your choices to
 `<work folder>/picks/<slug>.json` (format in `scripts/media/_work.ts`), then run
 `npx tsx scripts/media/apply.ts <work folder> <slug>`. It saves the files and
 fills in size, credit, license and source, so don't type those by hand.

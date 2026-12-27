@@ -33,7 +33,7 @@ biomimicry-robotics-db/
 │   ├── check-dois.ts          # resolve DOIs via Crossref/doi.org, flag title mismatches
 │   ├── gen-json-schema.ts     # regenerate entry.schema.json from the Zod schema
 │   ├── build-index.ts         # emit public/entries.json (data export)
-│   └── media/                 # find.ts: search for open pictures; apply.ts: save the chosen ones
+│   └── media/                 # find.ts: search; brief.ts: short entry notes for whoever picks; apply.ts: save picks
 └── src/
     ├── content/
     │   ├── config.ts          # Astro content collection -> imports Zod schema
@@ -76,7 +76,7 @@ You have a `biomimicry-writeup` skill / newsletter. Two integration options scaf
 3. **M3 — Pages** — ✅ index, subfield, entry views.
 4. **M4 — Search** — ✅ in-page filter (Pagefind dropped, see §1).
 5. **M5 — Bulk population** — 124 entries, 123 with verified references, 0 human-reviewed. Next: Landon's review.
-6. **M6 — Polish** — in progress: GitHub Pages config and deploy workflow added; image policy/media and credits/license page not started.
+6. **M6 — Polish** — in progress: GitHub Pages config and deploy workflow added; every entry has pictures, and `/credits/` lists them all.
 
 ## 7. Decisions log
 
