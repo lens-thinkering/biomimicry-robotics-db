@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" role="img" aria-label="A worm curls into a loop held by a water film, the loop kinks, then snaps open and throws the worm">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="256" fill="#fff"/>
+<path class="l" d="M24 206L616 206"/>
+<path class="l" d="M36 196C45 195 72.3 196.3 90 190C107.7 183.7 132 171.7 142 158C152 144.3 155.3 120.7 150 108C144.7 95.3 123 82 110 82C97 82 76.7 95.3 72 108C67.3 120.7 71.7 144.3 82 158C92.3 171.7 116.7 183.7 134 190C151.3 196.3 177.3 195 186 196" style="stroke-width:15"/>
+<path class="l" d="M36 196C45 195 72.3 196.3 90 190C107.7 183.7 132 171.7 142 158C152 144.3 155.3 120.7 150 108C144.7 95.3 123 82 110 82C97 82 76.7 95.3 72 108C67.3 120.7 71.7 144.3 82 158C92.3 171.7 116.7 183.7 134 190C151.3 196.3 177.3 195 186 196" style="stroke-width:11;stroke:#ddd"/>
+<ellipse class="mid" cx="111" cy="178" rx="13" ry="9"/>
+<text class="t" x="24" y="40">water film holds</text><text class="t" x="24" y="63">the crossing shut</text>
+<path class="g" d="M66 72L106 168"/>
+<path class="l" d="M246 196L300 188Q346 168 352 126L322 78L292 126Q298 168 344 188L398 196" style="stroke-width:15"/>
+<path class="l" d="M246 196L300 188Q346 168 352 126L322 78L292 126Q298 168 344 188L398 196" style="stroke-width:11;stroke:#ddd"/>
+<ellipse class="mid" cx="322" cy="178" rx="13" ry="9"/>
+<text class="t" x="364" y="66">body kinks like</text><text class="t" x="364" y="89">a bent straw</text>
+<path class="g" d="M360 68L330 76"/>
+<path class="l" d="M500 132C505 128.7 519 116.7 530 112C541 107.3 553.3 106 566 104C578.7 102 599.3 100.7 606 100" style="stroke-width:15"/>
+<path class="l" d="M500 132C505 128.7 519 116.7 530 112C541 107.3 553.3 106 566 104C578.7 102 599.3 100.7 606 100" style="stroke-width:11;stroke:#ddd"/>
+<path class="l b a" d="M540 174L570 132"/>
+<text class="t" x="111" y="236" text-anchor="middle">1. Curls into a loop</text>
+<text class="t" x="322" y="236" text-anchor="middle">2. Loop tightens</text>
+<text class="t" x="540" y="236" text-anchor="middle">3. Snaps open</text>
+</svg>
