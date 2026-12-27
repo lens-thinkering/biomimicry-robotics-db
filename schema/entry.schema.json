@@ -128,10 +128,77 @@
                         "title"
                       ],
                       "additionalProperties": false
+                    },
+                    "photoUrl": {
+                      "type": "string",
+                      "format": "uri"
                     }
                   },
                   "required": [
                     "name"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              },
+              "media": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "src": {
+                      "type": "string",
+                      "pattern": "^\\/media\\/[a-z0-9-]+\\/[a-z0-9-]+\\.(webp|svg)$"
+                    },
+                    "alt": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "caption": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "kind": {
+                      "type": "string",
+                      "enum": [
+                        "photo",
+                        "diagram",
+                        "micrograph"
+                      ]
+                    },
+                    "width": {
+                      "type": "integer",
+                      "exclusiveMinimum": 0
+                    },
+                    "height": {
+                      "type": "integer",
+                      "exclusiveMinimum": 0
+                    },
+                    "credit": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "license": {
+                      "type": "string",
+                      "pattern": "^(Public domain|CC0-1\\.0|CC-BY(-SA)?-(1\\.0|2\\.0|2\\.1|2\\.5|3\\.0|4\\.0)(-[A-Z]{2,4})?)$"
+                    },
+                    "changes": {
+                      "type": "string"
+                    },
+                    "sourceUrl": {
+                      "type": "string",
+                      "format": "uri"
+                    }
+                  },
+                  "required": [
+                    "src",
+                    "alt",
+                    "caption",
+                    "kind",
+                    "width",
+                    "height",
+                    "credit",
+                    "license"
                   ],
                   "additionalProperties": false
                 },
@@ -156,24 +223,42 @@
             "type": "object",
             "properties": {
               "src": {
-                "type": "string"
+                "type": "string",
+                "pattern": "^\\/media\\/[a-z0-9-]+\\/[a-z0-9-]+\\.(webp|svg)$"
               },
               "alt": {
-                "type": "string"
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "caption": {
+                "type": "string",
+                "pattern": "\\S"
               },
               "kind": {
                 "type": "string",
                 "enum": [
                   "photo",
                   "diagram",
-                  "micrograph",
-                  "video"
+                  "micrograph"
                 ]
               },
+              "width": {
+                "type": "integer",
+                "exclusiveMinimum": 0
+              },
+              "height": {
+                "type": "integer",
+                "exclusiveMinimum": 0
+              },
               "credit": {
-                "type": "string"
+                "type": "string",
+                "pattern": "\\S"
               },
               "license": {
+                "type": "string",
+                "pattern": "^(Public domain|CC0-1\\.0|CC-BY(-SA)?-(1\\.0|2\\.0|2\\.1|2\\.5|3\\.0|4\\.0)(-[A-Z]{2,4})?)$"
+              },
+              "changes": {
                 "type": "string"
               },
               "sourceUrl": {
@@ -184,7 +269,10 @@
             "required": [
               "src",
               "alt",
+              "caption",
               "kind",
+              "width",
+              "height",
               "credit",
               "license"
             ],

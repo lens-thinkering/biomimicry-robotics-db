@@ -1,0 +1,12 @@
+---
+import type { Media } from "../../schema/entry.schema";
+import { licenseLabel, licenseUrl } from "../../schema/licenses";
+
+const { media: m } = Astro.props as { media: Media };
+const license = licenseUrl(m.license);
+---
+
+<span class="credit">
+  {m.sourceUrl ? <a href={m.sourceUrl}>{m.credit}</a> : m.credit},{" "}
+  {license ? <a href={license}>{licenseLabel(m.license)}</a> : licenseLabel(m.license)}{m.changes && `, ${m.changes}`}
+</span>

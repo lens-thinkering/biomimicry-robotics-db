@@ -1,0 +1,28 @@
+---
+import type { Media } from "../../schema/entry.schema";
+import { url } from "../lib/site";
+import Credit from "./Credit.astro";
+
+interface Props {
+  media: Media;
+  /** The lead picture loads straight away; the rest wait until scrolled to. */
+  lead?: boolean;
+}
+
+const { media: m, lead = false } = Astro.props;
+---
+
+<figure>
+  <img
+    src={url(m.src)}
+    alt={m.alt}
+    width={m.width}
+    height={m.height}
+    class:list={{ tall: m.height > m.width }}
+    loading={lead ? "eager" : "lazy"}
+  />
+  <figcaption>
+    {m.caption}
+    <Credit media={m} />
+  </figcaption>
+</figure>

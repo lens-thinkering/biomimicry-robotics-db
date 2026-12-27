@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 374" role="img" aria-label="A plain jigsaw joint snaps at the neck; a layered one separates between layers">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="374" fill="#fff"/>
+<text class="t k" x="24" y="34">Simple jigsaw joint</text>
+<text class="t k" x="344" y="34">Beetle's layered joint</text>
+<path class="h" d="M320 20L320 372"/>
+<rect class="p" x="40" y="84" width="240" height="220"/>
+<path class="w" d="M193 84L192.9 147.4L201.4 153.8L208.7 161.6L214.5 170.5L218.8 180.3L221.3 190.7L222 201.3L220.8 211.9L217.9 222.2L213.3 231.7L207 240.4L199.4 247.9L190.6 253.9L180.9 258.4L170.6 261.1L160 262L149.4 261.1L139.1 258.4L129.4 253.9L120.6 247.9L113 240.4L106.7 231.7L102.1 222.2L99.2 211.9L98 201.3L98.7 190.7L101.2 180.3L105.5 170.5L111.3 161.6L118.6 153.8L127.1 147.4L127 84Z"/>
+<rect class="w" x="127" y="62" width="66" height="24"/>
+<path class="l" d="M129 86L191 86" style="stroke:#fff"/>
+<path class="l b" d="M125 140L138 146L146 137L156 148L166 138L177 147L195 140"/>
+<path class="l a" d="M160 74L160 50"/>
+<path class="l" d="M196 140L232 122"/>
+<text class="t" x="214" y="112">snaps</text>
+<rect class="p" x="360" y="84" width="240" height="220"/>
+<path class="w" d="M513 84L512.9 147.4L521.4 153.8L528.7 161.6L534.5 170.5L538.8 180.3L541.3 190.7L542 201.3L540.8 211.9L537.9 222.2L533.3 231.7L527 240.4L519.4 247.9L510.6 253.9L500.9 258.4L490.6 261.1L480 262L469.4 261.1L459.1 258.4L449.4 253.9L440.6 247.9L433 240.4L426.7 231.7L422.1 222.2L419.2 211.9L418 201.3L418.7 190.7L421.2 180.3L425.5 170.5L431.3 161.6L438.6 153.8L447.1 147.4L447 84Z"/>
+<rect class="w" x="447" y="62" width="66" height="24"/>
+<path class="l" d="M449 86L511 86" style="stroke:#fff"/>
+<path class="l a" d="M480 74L480 50"/>
+<path class="g" d="M507.1 84L506.9 156.9L513.9 162.1L519.9 168.5L524.7 175.8L528.2 183.8L530.3 192.3L530.8 201.1L529.9 209.8L527.5 218.2L523.7 226L518.6 233.1L512.3 239.2L505.1 244.2L497.2 247.9L488.7 250.1L480 250.8L471.3 250.1L462.8 247.9L454.9 244.2L447.7 239.2L441.4 233.1L436.3 226L432.5 218.2L430.1 209.8L429.2 201.1L429.7 192.3L431.8 183.8L435.3 175.8L440.1 168.5L446.1 162.1L453.1 156.9L452.9 84"/>
+<path class="l" d="M501.1 84L501 166.3L506.5 170.5L511.2 175.4L514.9 181.1L517.6 187.4L519.2 194L519.7 200.8L518.9 207.6L517.1 214.2L514.1 220.3L510.1 225.9L505.2 230.6L499.6 234.5L493.4 237.3L486.8 239.1L480 239.7L473.2 239.1L466.6 237.3L460.4 234.5L454.8 230.6L449.9 225.9L445.9 220.3L442.9 214.2L441.1 207.6L440.3 200.8L440.8 194L442.4 187.4L445.1 181.1L448.8 175.4L453.5 170.5L459 166.3L458.9 84"/>
+<path class="g" d="M495.2 84L495.1 175.8L499 178.8L502.4 182.3L505.1 186.4L507 190.9L508.2 195.7L508.5 200.6L508 205.5L506.6 210.2L504.5 214.6L501.6 218.6L498.1 222L494.1 224.8L489.6 226.8L484.9 228.1L480 228.5L475.1 228.1L470.4 226.8L465.9 224.8L461.9 222L458.4 218.6L455.5 214.6L453.4 210.2L452 205.5L451.5 200.6L451.8 195.7L453 190.9L454.9 186.4L457.6 182.3L461 178.8L464.9 175.8L464.8 84"/>
+<path class="l" d="M489.2 84L489.2 185.3L491.6 187.1L493.6 189.2L495.3 191.7L496.5 194.5L497.2 197.4L497.4 200.4L497 203.3L496.2 206.2L494.9 208.9L493.2 211.3L491 213.4L488.6 215.1L485.9 216.3L483 217.1L480 217.4L477 217.1L474.1 216.3L471.4 215.1L469 213.4L466.8 211.3L465.1 208.9L463.8 206.2L463 203.3L462.6 200.4L462.8 197.4L463.5 194.5L464.7 191.7L466.4 189.2L468.4 187.1L470.8 185.3L470.8 84"/>
+<path class="fill" d="M522.3 184.6L525.2 188.7L527.5 193.3L529 198.3L529.6 203.5L529.2 208.7L527.8 213.7L525.5 218.4L522.3 222.5L518.6 226L514.5 228.9L514.5 228.9L516 224.3L517.1 219.7L518 215.3L518.7 211.1L519.4 206.9L520.1 202.8L520.9 198.6L521.7 194.1L522.2 189.5L522.3 184.6Z"/>
+<path class="fill" d="M463 229.4L458.6 228.4L454.3 226.6L450.4 223.9L447.1 220.5L444.7 216.5L443.1 212L442.7 207.3L443.2 202.6L444.5 198.1L446.5 194.1L446.5 194.1L447.6 198.3L449 202.2L450.6 205.7L452.2 209L453.7 212.3L455.2 215.5L456.7 218.9L458.4 222.3L460.5 225.9L463 229.4Z"/>
+<path class="fill" d="M491.5 219.9L490 222.4L488 224.7L485.6 226.5L482.9 227.6L480 228L477.1 227.6L474.4 226.5L472 224.7L470 222.4L468.5 219.9L468.5 219.9L471.3 219.6L473.8 219.1L476.1 218.5L478.1 218.1L480 218L481.9 218.1L483.9 218.5L486.2 219.1L488.7 219.6L491.5 219.9Z"/>
+<text class="t" x="24" y="334">Breaks suddenly at</text><text class="t" x="24" y="357">its narrow neck.</text>
+<text class="t" x="344" y="334">Layers peel apart (black gaps)</text><text class="t" x="344" y="357">and soak up energy first.</text>
+</svg>

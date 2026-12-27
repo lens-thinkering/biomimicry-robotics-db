@@ -1,0 +1,31 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../layouts/Layout.astro";
+import Credit from "../components/Credit.astro";
+import { allMedia } from "../../schema/entry.schema";
+import { url } from "../lib/site";
+
+const entries = (await getCollection("entries"))
+  .map((e) => ({ slug: e.slug, name: e.data.commonName, media: allMedia(e.data) }))
+  .filter((e) => e.media.length > 0)
+  .sort((a, b) => a.name.localeCompare(b.name));
+---
+
+<Layout title="Image credits" description="Who made each picture on this site, and its license.">
+  <h1>Image credits</h1>
+  <p class="lede">
+    Who made each picture, and the license it is shared under. All were resized
+    for the web. Other changes are noted.
+  </p>
+
+  <ul class="rows credits">
+    {entries.map((e) => (
+      <li>
+        <a href={url(`entry/${e.slug}`)}>{e.name}</a>
+        <ul>
+          {e.media.map((m) => <li>{m.caption} <Credit media={m} /></li>)}
+        </ul>
+      </li>
+    ))}
+  </ul>
+</Layout>

@@ -4,7 +4,7 @@
 // server-rendered cards in place (see src/pages/index.astro).
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
-import { entrySchema } from "../schema/entry.schema";
+import { entrySchema, allMedia } from "../schema/entry.schema";
 import { readAllEntries, PUBLIC_DIR } from "./_entries";
 
 interface IndexRow {
@@ -33,7 +33,7 @@ for (const entry of readAllEntries()) {
     continue;
   }
   const d = result.data;
-  const thumb = d.media.find((m) => ["photo", "micrograph", "diagram"].includes(m.kind))?.src;
+  const thumb = allMedia(d)[0]?.src;
 
   rows.push({
     slug: d.slug,

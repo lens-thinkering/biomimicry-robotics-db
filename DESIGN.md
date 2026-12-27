@@ -20,6 +20,11 @@ Tokens are the custom properties at the top of
   the content; below 760px the subfields fold into a menu.
 - **Lists over grids:** entries are rows, so summaries can be read in one pass.
   Never show a placeholder for a missing image.
+- **Pictures:** full column width with a 1px black border, caption
+  below, then credit in grey. Pictures appear on entry pages, not in lists.
+- **Diagrams:** 640 wide on white. Black 2px lines, two greys for secondary
+  parts, 19px labels so they survive a phone. Few words, no decoration. Say so if
+  it isn't to scale.
 - **Words:** say what a thing is. No slogans, no "not just X", no tooltips
   hiding information a reader needs. Be plain about what is unreviewed.
 

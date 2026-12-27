@@ -10,7 +10,7 @@ A browsable, searchable site mapping biological examples to robotics subfields. 
 | Data format | **MDX-per-entry with Zod-validated frontmatter** (+ generated `entries.json`) | One file per entry = clean git diffs, easy PRs, agent-writable. Build publishes a flat JSON data export at `/entries.json` (not consumed by the site). |
 | Search | **In-page filter** over server-rendered cards (`src/pages/index.astro`) | No dependency, no index to keep in sync; fine at hundreds of entries. Pagefind was scaffolded originally but never wired to a UI, so it was removed. Revisit only if full-text search over MDX bodies becomes necessary. |
 | Styling | Plain CSS | One small stylesheet with its own tokens; rules in DESIGN.md. |
-| Images | Local `/public`, linked via `url()` (applies `base`) | Policy still open — see decision #5. Only one entry has media today. |
+| Images | Local `public/media/<slug>/`, linked via `url()` (applies `base`) | Open licenses only, max 1280px WebP or our own SVG. See decision #5 and AUTHORING_GUIDE.md. |
 
 **Static-vs-backend tradeoff (decided: static):** No backend needed — content is curated, low write frequency, read-heavy. A backend/CMS only pays off if you want non-technical web editing or user submissions. If that emerges later, migrate frontmatter → a headless CMS (Sanity/Directus); the Zod schema ports directly. Flagged as decision #2.
 
@@ -25,13 +25,15 @@ biomimicry-robotics-db/
 ├── schema/
 │   ├── entry.schema.ts        # Zod schema (build-time validation) — SOURCE OF TRUTH
 │   ├── entry.schema.json      # JSON Schema mirror (for non-TS tooling/agents)
+│   ├── licenses.ts            # which image licenses are accepted, and links to them
 │   └── taxonomy.ts            # subfields, mechanisms, tags — editable controlled vocab
 ├── scripts/
 │   ├── _entries.ts            # shared frontmatter loader for the scripts below
 │   ├── validate.ts            # CI: validate every entry vs schema, check link/img refs
 │   ├── check-dois.ts          # resolve DOIs via Crossref/doi.org, flag title mismatches
 │   ├── gen-json-schema.ts     # regenerate entry.schema.json from the Zod schema
-│   └── build-index.ts         # emit public/entries.json (data export)
+│   ├── build-index.ts         # emit public/entries.json (data export)
+│   └── media/                 # find.ts: search for open pictures; apply.ts: save the chosen ones
 └── src/
     ├── content/
     │   ├── config.ts          # Astro content collection -> imports Zod schema
@@ -39,13 +41,16 @@ biomimicry-robotics-db/
     │       ├── _TEMPLATE.mdx   # copy-to-create template w/ every field + inline docs
     │       └── *.mdx           # one file per entry (gecko-adhesion.mdx = reference example)
     ├── lib/
-    │   └── site.ts            # url() base-path helper, heroMedia(), relatedEntries()
+    │   └── site.ts            # url() base-path helper, relatedEntries()
     ├── components/
     │   ├── EntryRow.astro     # index row: name, summary, subfields
     │   ├── SubfieldNav.astro  # subfield list with counts
-    │   └── InsightTag.astro   # one engineering insight
+    │   ├── InsightTag.astro   # one engineering insight
+    │   ├── Figure.astro       # one picture with its caption
+    │   └── Credit.astro       # who made it and its license
     └── pages/
         ├── index.astro        # landing: subfield grid + search
+        ├── credits.astro      # every picture's maker and license
         ├── subfield/[slug].astro   # entries in a subfield
         └── entry/[slug].astro      # full entry view
 ```
@@ -81,7 +86,7 @@ You have a `biomimicry-writeup` skill / newsletter. Two integration options scaf
 | 2 | Static MDX vs CMS | In effect: static. Revisit only for multi-editor / user submissions. |
 | 3 | Newsletter integration (loose links vs shared source) | **Open.** Optional `newsletter` frontmatter block exists but is unused. |
 | 4 | Subfield + mechanism vocab | Subfields unchanged. Mechanisms are 35 terms in 8 groups; possible changes are listed in §8. |
-| 5 | Image policy: local thumbnails vs hotlink/credit-only | **Open.** Blocking M6; currently only `gecko-adhesion` has media. |
+| 5 | Image policy | In effect: public domain, CC0, CC BY and CC BY-SA only, stored in the repo with credit. No NC or ND. A robot with no open photo gets a text link (`photoUrl`) to a page that has one. |
 
 ## 8. Schema v2
 
