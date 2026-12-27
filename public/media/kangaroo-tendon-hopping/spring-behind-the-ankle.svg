@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 344" role="img" aria-label="A leg landing with its ankle tendon stretched, and pushing off as the tendon springs back">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="344" fill="#fff"/>
+<path class="h" d="M320 20L320 278"/>
+<text class="t k" x="24" y="34">Landing</text>
+<text class="t k" x="344" y="34">Take-off</text>
+<path class="l" d="M24 270L300 270"/>
+<path class="l" d="M340 270L616 270"/>
+<path class="l" d="M140 110L200 156L130 228L206 266" style="stroke-width:9;stroke:#bbb"/>
+<path class="l" d="M140 110L200 156L130 228L206 266" style="stroke-width:1"/>
+<circle class="w" cx="200" cy="156" r="6"/>
+<circle class="w" cx="130" cy="228" r="6"/>
+<path class="l b" d="M130 228L117 232"/>
+<path class="l b" d="M169 181.6L117 232"/>
+<text class="t" x="24" y="200">tendon</text><text class="t" x="24" y="223">stretches</text>
+<path class="l a" d="M150 64L150 92"/>
+<path class="l" d="M460 70L494 140L458 220L510 266" style="stroke-width:9;stroke:#bbb"/>
+<path class="l" d="M460 70L494 140L458 220L510 266" style="stroke-width:1"/>
+<circle class="w" cx="494" cy="140" r="6"/>
+<circle class="w" cx="458" cy="220" r="6"/>
+<path class="l b" d="M458 220L445 224"/>
+<path class="l b" d="M473.2 168L445 224"/>
+<text class="t" x="344" y="168">tendon</text><text class="t" x="344" y="191">springs back</text>
+<path class="l b a" d="M500 92L530 56"/>
+<text class="t" x="530" y="190">ankle</text>
+<path class="g" d="M524 184L468 218"/>
+<text class="t" x="24" y="304">The tendon behind the ankle acts as a spring, so the</text><text class="t" x="24" y="327">muscles have less work to do.</text>
+</svg>

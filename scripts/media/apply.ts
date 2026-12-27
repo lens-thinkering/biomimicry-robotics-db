@@ -49,6 +49,10 @@ async function savePicture(slug: string, pick: Pick, cands: Candidate[]): Promis
   for (let quality = 74; out.data.length > TARGET_KB * 1024 && quality >= 50; quality -= 8) {
     out = await sharp(sized).webp({ quality }).toBuffer({ resolveWithObject: true });
   }
+  // Very busy photos (leaf litter, gravel) stay large at any quality, so make those smaller.
+  if (out.data.length > 380 * 1024) {
+    out = await sharp(sized).resize(960, 960, { fit: "inside" }).webp({ quality: 58 }).toBuffer({ resolveWithObject: true });
+  }
   writeFileSync(join(PUBLIC_DIR, "media", slug, file), out.data);
   return {
     src: `/media/${slug}/${file}`, ...common, width: out.info.width, height: out.info.height,

@@ -139,7 +139,7 @@ const figures = (paper: any) => attempt(`Paper ${paper.doi}`, async (): Promise<
     const label = text(fig.match(/<label>([\s\S]*?)<\/label>/)?.[1]);
     const caption = text(fig.match(/<caption[^>]*>([\s\S]*?)<\/caption>/)?.[1]);
     // The paper's license may not cover pictures it borrowed from elsewhere.
-    if (!key || /permission|reproduced|adapted from|reprinted|courtesy|copyright|©|credit:/i.test(fig)) return [];
+    if (!key || /permission|reproduced|adapted (from|after)|modified (from|after)|redrawn|taken from|reprinted|courtesy|copyright|©|credit:/i.test(fig)) return [];
     return [{
       id: `paper:${key}`, source: "paper" as const, about: paper.title, title: `${label} ${caption}`.slice(0, 700),
       credit: `${by}, ${paper.pubYear} (${label || "figure"})`, license,

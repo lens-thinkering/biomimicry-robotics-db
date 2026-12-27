@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 358" role="img" aria-label="A fish surrounded by its own electric field, which a nearby stone bends">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="358" fill="#fff"/>
+<path class="g" d="M520 184C519 181.2 534 172.9 514 166.9C494 160.9 437.3 151.3 400 148C362.7 144.7 325 145.8 290 147.2C255 148.6 220.3 152.1 190 156.4C159.7 160.7 122.3 168.6 108 173.2C93.7 177.8 104.7 182.2 104 184"/>
+<path class="g" d="M520 196C519 198.8 534 207.1 514 213.1C494 219.1 437.3 228.7 400 232C362.7 235.3 325 234.2 290 232.8C255 231.4 220.3 227.9 190 223.6C159.7 219.3 122.3 211.4 108 206.8C93.7 202.2 104.7 197.8 104 196"/>
+<path class="g" d="M520 184C520.6 178.5 543.8 161.6 523.8 150.7C503.8 139.8 437.3 121.3 400 118.6C362.7 115.9 335 131.9 300 134.3C265 136.7 223.2 128.4 190 132.9C156.8 137.4 115.3 152.9 101 161.4C86.7 170 103.5 180.2 104 184"/>
+<path class="g" d="M520 196C520.6 201.5 543.8 218.4 523.8 229.3C503.8 240.2 439 255.8 400 261.4C361 267 325 265.2 290 262.8C255 260.4 221.5 254.5 190 247.1C158.5 239.7 115.3 227.1 101 218.6C86.7 210 103.5 199.8 104 196"/>
+<path class="g" d="M520 184C522.5 175.4 555 148.8 535 132.3C515 115.8 439.2 98.1 400 85C360.8 71.9 335 50 300 53.5C265 57 224.5 90.3 190 106C155.5 121.8 107.3 135 93 148C78.7 161 102.2 178 104 184"/>
+<path class="g" d="M520 196C522.5 204.6 555 231.3 535 247.8C515 264.3 440.8 286.8 400 295C359.2 303.2 325 300.6 290 297.1C255 293.6 222.8 284.9 190 274C157.2 263.1 107.3 245 93 232C78.7 219 102.2 202 104 196"/>
+<path class="g" d="M520 184C524.6 171.9 567.6 134.3 547.6 111.5C527.6 88.7 442.9 58.4 400 47.2C357.1 36 325 39.6 290 44.3C255 49.1 224.3 61 190 75.8C155.7 90.5 98.3 114.8 84 132.9C69.7 150.9 100.7 175.5 104 184"/>
+<path class="g" d="M520 196C524.6 208.1 567.6 245.7 547.6 268.5C527.6 291.3 442.9 321.6 400 332.8C357.1 344 325 340.4 290 335.7C255 330.9 224.3 319 190 304.2C155.7 289.5 98.3 265.2 84 247.1C69.7 229.1 100.7 204.5 104 196"/>
+<path class="p" d="M104 190C120 144 230 132 330 156C400 172 440 182 500 183L548 156L536 190L548 224L500 197C440 198 400 208 330 224C230 248 120 236 104 190Z"/>
+<path class="l b" d="M106 194Q88 204 84 224"/>
+<circle class="fill" cx="140" cy="180" r="5"/>
+<rect class="fill" x="452" y="183" width="44" height="14"/>
+<circle class="w" cx="296" cy="88" r="22"/>
+<text class="t o" x="214" y="94">stone</text>
+<path class="l" d="M252 141Q296 142 336 156" style="stroke-width:9"/>
+<path class="l" d="M338 160L404 112"/>
+<text class="t o" x="410" y="104">electric shadow</text><text class="t o" x="410" y="127">on the skin</text>
+<path class="l" d="M474 200L474 318"/>
+<text class="t o" x="474" y="338" text-anchor="middle">organ sends weak pulses</text>
+<text class="t q" x="24" y="338">grey: electric field</text>
+</svg>

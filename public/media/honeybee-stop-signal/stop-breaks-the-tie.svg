@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 366" role="img" aria-label="Without stop signals two sites can stay tied; with them one site wins">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="366" fill="#fff"/>
+<text class="t k" x="24" y="34">Dancing only</text>
+<text class="t k" x="344" y="34">Dancing and stop signals</text>
+<path class="h" d="M320 20L320 350"/>
+<text class="t" x="90" y="76" text-anchor="middle">site A</text>
+<text class="t" x="230" y="76" text-anchor="middle">site B</text>
+<ellipse class="fill" cx="54" cy="100" rx="9" ry="6"/>
+<ellipse class="fill" cx="78" cy="100" rx="9" ry="6"/>
+<ellipse class="fill" cx="102" cy="100" rx="9" ry="6"/>
+<ellipse class="fill" cx="126" cy="100" rx="9" ry="6"/>
+<ellipse class="fill" cx="54" cy="120" rx="9" ry="6"/>
+<ellipse class="fill" cx="78" cy="120" rx="9" ry="6"/>
+<ellipse class="fill" cx="102" cy="120" rx="9" ry="6"/>
+<ellipse class="fill" cx="126" cy="120" rx="9" ry="6"/>
+<ellipse class="p" cx="194" cy="100" rx="9" ry="6"/>
+<ellipse class="p" cx="218" cy="100" rx="9" ry="6"/>
+<ellipse class="p" cx="242" cy="100" rx="9" ry="6"/>
+<ellipse class="p" cx="266" cy="100" rx="9" ry="6"/>
+<ellipse class="p" cx="194" cy="120" rx="9" ry="6"/>
+<ellipse class="p" cx="218" cy="120" rx="9" ry="6"/>
+<ellipse class="p" cx="242" cy="120" rx="9" ry="6"/>
+<ellipse class="p" cx="266" cy="120" rx="9" ry="6"/>
+<path class="g a" d="M160 160L160 206"/>
+<ellipse class="fill" cx="54" cy="230" rx="9" ry="6"/>
+<ellipse class="fill" cx="78" cy="230" rx="9" ry="6"/>
+<ellipse class="fill" cx="102" cy="230" rx="9" ry="6"/>
+<ellipse class="fill" cx="126" cy="230" rx="9" ry="6"/>
+<ellipse class="fill" cx="54" cy="250" rx="9" ry="6"/>
+<ellipse class="fill" cx="78" cy="250" rx="9" ry="6"/>
+<ellipse class="fill" cx="102" cy="250" rx="9" ry="6"/>
+<ellipse class="fill" cx="126" cy="250" rx="9" ry="6"/>
+<ellipse class="p" cx="194" cy="230" rx="9" ry="6"/>
+<ellipse class="p" cx="218" cy="230" rx="9" ry="6"/>
+<ellipse class="p" cx="242" cy="230" rx="9" ry="6"/>
+<ellipse class="p" cx="266" cy="230" rx="9" ry="6"/>
+<ellipse class="p" cx="194" cy="250" rx="9" ry="6"/>
+<ellipse class="p" cx="218" cy="250" rx="9" ry="6"/>
+<ellipse class="p" cx="242" cy="250" rx="9" ry="6"/>
+<ellipse class="p" cx="266" cy="250" rx="9" ry="6"/>
+<text class="t" x="160" y="306" text-anchor="middle">an even split can last</text>
+<text class="t" x="410" y="76" text-anchor="middle">site A</text>
+<text class="t" x="550" y="76" text-anchor="middle">site B</text>
+<ellipse class="fill" cx="374" cy="100" rx="9" ry="6"/>
+<ellipse class="fill" cx="398" cy="100" rx="9" ry="6"/>
+<ellipse class="fill" cx="422" cy="100" rx="9" ry="6"/>
+<ellipse class="fill" cx="446" cy="100" rx="9" ry="6"/>
+<ellipse class="fill" cx="374" cy="120" rx="9" ry="6"/>
+<ellipse class="fill" cx="398" cy="120" rx="9" ry="6"/>
+<ellipse class="fill" cx="422" cy="120" rx="9" ry="6"/>
+<ellipse class="fill" cx="446" cy="120" rx="9" ry="6"/>
+<ellipse class="p" cx="514" cy="100" rx="9" ry="6"/>
+<ellipse class="p" cx="538" cy="100" rx="9" ry="6"/>
+<ellipse class="p" cx="562" cy="100" rx="9" ry="6"/>
+<ellipse class="p" cx="586" cy="100" rx="9" ry="6"/>
+<ellipse class="p" cx="514" cy="120" rx="9" ry="6"/>
+<ellipse class="p" cx="538" cy="120" rx="9" ry="6"/>
+<ellipse class="p" cx="562" cy="120" rx="9" ry="6"/>
+<ellipse class="p" cx="586" cy="120" rx="9" ry="6"/>
+<path class="l a" d="M460 104L502 104"/>
+<path class="l a" d="M502 122L460 122"/>
+<text class="t k" x="481" y="94" text-anchor="middle">stop</text>
+<path class="g a" d="M480 160L480 206"/>
+<ellipse class="fill" cx="374" cy="230" rx="9" ry="6"/>
+<ellipse class="fill" cx="398" cy="230" rx="9" ry="6"/>
+<ellipse class="fill" cx="422" cy="230" rx="9" ry="6"/>
+<ellipse class="fill" cx="446" cy="230" rx="9" ry="6"/>
+<ellipse class="fill" cx="374" cy="250" rx="9" ry="6"/>
+<ellipse class="fill" cx="398" cy="250" rx="9" ry="6"/>
+<ellipse class="fill" cx="422" cy="250" rx="9" ry="6"/>
+<ellipse class="fill" cx="446" cy="250" rx="9" ry="6"/>
+<ellipse class="fill" cx="374" cy="270" rx="9" ry="6"/>
+<ellipse class="fill" cx="398" cy="270" rx="9" ry="6"/>
+<ellipse class="fill" cx="422" cy="270" rx="9" ry="6"/>
+<ellipse class="fill" cx="446" cy="270" rx="9" ry="6"/>
+<ellipse class="fill" cx="374" cy="290" rx="9" ry="6"/>
+<ellipse class="fill" cx="398" cy="290" rx="9" ry="6"/>
+<ellipse class="p" cx="514" cy="230" rx="9" ry="6"/>
+<ellipse class="p" cx="538" cy="230" rx="9" ry="6"/>
+<text class="t" x="480" y="328" text-anchor="middle">one side wins</text>
+</svg>

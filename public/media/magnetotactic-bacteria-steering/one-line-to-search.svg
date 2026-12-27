@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 346" role="img" aria-label="A cell with a chain of magnetic crystals lies along the magnetic field and swims down to low oxygen">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="346" fill="#fff"/>
+<text class="t q" x="24" y="34">Magnetic field lines</text>
+<path class="h d a" d="M150 50L96 290"/>
+<path class="h d a" d="M212 50L158 290"/>
+<path class="h d a" d="M274 50L220 290"/>
+<path class="h d a" d="M336 50L282 290"/>
+<path class="h d a" d="M398 50L344 290"/>
+<path class="h d a" d="M460 50L406 290"/>
+<path class="h d a" d="M522 50L468 290"/>
+<g transform="translate(258 150) rotate(102.7) scale(1)"><ellipse class="p" cx="0" cy="0" rx="46" ry="18"/><rect class="fill" x="-28" y="-4" width="8" height="8"/><rect class="fill" x="-16" y="-4" width="8" height="8"/><rect class="fill" x="-4" y="-4" width="8" height="8"/><rect class="fill" x="8" y="-4" width="8" height="8"/><rect class="fill" x="20" y="-4" width="8" height="8"/><path class="l" d="M-46 0C-47 0.3 -50 1.2 -52 1.8C-54 2.3 -56 3.7 -58 3.2C-60 2.8 -62 0.5 -64 -0.9C-66 -2.4 -68 -5.2 -70 -5.7C-72 -6.3 -74 -5.5 -76 -4.2C-78 -3 -80 0.2 -82 1.9C-84 3.6 -86 5.7 -88 5.9C-90 6.2 -92 5 -94 3.5C-96 2.1 -98 -1.2 -100 -2.7C-102 -4.3 -104 -6 -106 -6C-108 -6 -111 -3.2 -112 -2.7"/></g>
+<path class="l b a" d="M244 212L230 272"/>
+<text class="t o" x="340" y="128">magnetic crystals line</text><text class="t o" x="340" y="151">the cell up</text>
+<path class="l" d="M334 130L274 146"/>
+<text class="t o" x="340" y="226">oxygen sense picks</text><text class="t o" x="340" y="249">up or down</text>
+<text class="t q" x="616" y="46" text-anchor="end">more oxygen</text>
+<text class="t q" x="616" y="292" text-anchor="end">less oxygen</text>
+<text class="t" x="24" y="326">The magnet sets the line. The tail does the swimming.</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 364" role="img" aria-label="An ant wanders out along a winding path and returns in a straight line">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="364" fill="#fff"/>
+<path class="g" d="M110 300C116.7 290 148.3 260 150 240C151.7 220 113.3 195 120 180C126.7 165 171.7 145 190 150C208.3 155 211.7 203.3 230 210C248.3 216.7 290 206.7 300 190C310 173.3 278.3 128.3 290 110C301.7 91.7 346.7 75 370 80C393.3 85 425 120 430 140C435 160 393.3 185 400 200C406.7 215 446.7 235 470 230C493.3 225 525.7 192.3 540 170C554.3 147.7 553.3 108.3 556 96"/>
+<path class="l b a" d="M548 104L128 296"/>
+<g transform="translate(560 84) rotate(-20) scale(0.9)"><path class="l" d="M4 -1L12 -17"/><path class="l" d="M4 1L12 17"/><path class="l" d="M0 -1L0 -19"/><path class="l" d="M0 1L0 19"/><path class="l" d="M-4 -1L-12 -17"/><path class="l" d="M-4 1L-12 17"/><path class="l" d="M20 -3L32 -10"/><path class="l" d="M20 3L32 10"/><ellipse class="fill" cx="-17" cy="0" rx="12" ry="8"/><ellipse class="fill" cx="0" cy="0" rx="8" ry="4.5"/><ellipse class="fill" cx="15" cy="0" rx="7" ry="6"/></g>
+<circle class="fill" cx="110" cy="306" r="15"/>
+<text class="t" x="110" y="346" text-anchor="middle">nest</text>
+<text class="t" x="480" y="56">food</text>
+<text class="t" x="150" y="110">winding search</text>
+<path class="g" d="M208 118L212 150"/>
+<text class="t" x="330" y="318">straight home, across ground</text><text class="t" x="330" y="341">it has never walked</text>
+<path class="l" d="M400 300L372 196"/>
+<text class="t k" x="24" y="34">Seen from above</text>
+</svg>
