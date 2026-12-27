@@ -1,39 +1,75 @@
 ---
+schemaVersion: 2
 slug: bat-echolocation
 commonName: Bat
-scientificName: Microchiroptera
+scientificName: Chiroptera (echolocating species)
 organism: animal
-summary: Bats build a 3-D picture of the dark from returning echoes, using timing, Doppler shift, and spectral cues from a single acoustic pulse.
+summary: Echolocating bats find their way in the dark by listening to the echoes of their own calls. Two ears and one sound source are enough to map a place and judge what is in it.
 explanation: >
-  Echolocating bats emit ultrasonic calls and time the returning echoes to judge
-  distance, while frequency shifts encode a target's motion and the spectral
-  colouring of the echo hints at size and texture. Two ears and elaborately
-  shaped outer ears give direction. Some bats sweep call frequency (FM) for fine
-  ranging; others hold a constant frequency (CF) to read Doppler shifts from
-  fluttering prey.
-subfields:
-  - sensing
+  An echolocating bat calls, then listens. The delay before an echo returns
+  gives distance. The shape of the outer ears changes how a sound is heard
+  depending on where it came from, which helps the bat judge direction. Changes
+  in pitch can reveal movement, such as an insect's beating wings. Bats also
+  adjust their calls as they go, much as we move our eyes to look more closely
+  at something.
 mechanisms:
   - echolocation
 insights:
   - subfield: sensing
-    principle: Active acoustic sensing extracts range, bearing, and motion from the echo of a self-generated pulse.
-    roboticApplication: Biosonar for robots in dust, smoke, or darkness where cameras fail; cheap ultrasonic arrays for obstacle mapping.
+    principle: One sound source and two ears can give enough information to find open paths, map a place and tell some objects apart.
+    roboticApplication: Mobile robots that navigate and build maps using sound alone, for places where cameras struggle, such as darkness, dust or smoke.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Echoes carry much less detail than a camera image or laser scan, and
+      smooth surfaces can reflect sound away so that they seem to vanish. These
+      robots drove on the ground. A flying robot would also have to hear over
+      its own rotors.
     exampleSystems:
-      - CIRCUS / biomimetic sonar heads (Antwerp)
-      - Robotic pinnae for direction finding
-media: []
+      - name: Robat
+        org: Tel Aviv University
+        year: 2018
+        ref:
+          title: A fully autonomous terrestrial bat-like acoustic robot
+          authors: Eliakim, Cohen, Kosa, Yovel
+          year: 2018
+          doi: 10.1371/journal.pcbi.1006406
+      - name: BatSLAM robot
+        org: University of Antwerp
+        year: 2013
+        ref:
+          title: "BatSLAM: Simultaneous Localization and Mapping Using Biomimetic Sonar"
+          authors: Steckel, Peremans
+          year: 2013
+          doi: 10.1371/journal.pone.0054076
+  - subfield: sensing
+    principle: The shape of the outer ear changes the tone of an echo according to its direction, so shape does part of the computing.
+    roboticApplication: Sonar heads with ear-shaped plastic parts that locate an object in three dimensions from a single call, without a large array of microphones.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Each ear shape has to be measured carefully before it can be used, and the
+      direction cues get mixed up with the object's own effect on the echo. Real
+      bats also move their ears while listening, which fixed plastic ears do
+      not.
+    exampleSystems:
+      - name: Sonar head with artificial bat ears
+        org: University of Antwerp
+        year: 2011
+        ref:
+          title: "Biomimetic Sonar: Binaural 3D Localization using Artificial Bat Pinnae"
+          authors: Schillebeeckx, De Mey, Vanderelst, Peremans
+          year: 2011
+          doi: 10.1177/0278364910380474
 references:
-  - title: "Echolocation in Bats and Dolphins"
-    authors: Thomas, Moss, Vater (eds.)
-    year: 2004
-  - title: "Probing the natural scene by echolocation in bats"
-    authors: Moss & Surlykke
+  - title: Probing the natural scene by echolocation in bats
+    authors: Moss, Surlykke
     year: 2010
     doi: 10.3389/fnbeh.2010.00033
-tags: [biosonar, ultrasound, active-sensing]
-relatedSlugs: []
+tags: [biosonar, ultrasound, active-sensing, mapping]
+relatedSlugs:
+  - electric-fish-jamming-avoidance
+  - ormia-coupled-ears
 referencesVerified: true
 reviewed: false
 ---

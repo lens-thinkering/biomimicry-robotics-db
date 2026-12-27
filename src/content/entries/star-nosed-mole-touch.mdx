@@ -1,0 +1,61 @@
+---
+schemaVersion: 2
+slug: star-nosed-mole-touch
+commonName: Star-nosed mole
+scientificName: Condylura cristata
+organism: animal
+summary: The star-nosed mole feels its way with 22 fleshy rays around its nose. It scans with most of them, checks with the most sensitive, and can eat small prey in 120 milliseconds.
+explanation: >
+  The mole's star is a touch organ, not a hand or a smell organ. Its 22 rays are
+  covered with thousands of tiny domes that detect small shapes and textures.
+  The rays work a little like an eye. Most of the star scans broadly, and when
+  something interesting turns up the mole shifts it to the centre of the star, a
+  sharp-touch zone that gets extra space in the brain. The fastest recorded time
+  to identify and eat a small item was 120 milliseconds, with an average of 227.
+mechanisms:
+  - tactile-sensing
+insights:
+  - subfield: sensing
+    principle: Dense touch sensing, combined with smell, can identify objects quickly where nothing can be seen.
+    roboticApplication: Robot hands with touch and odour sensors that recognise objects in the dark. One system told 11 kinds of object apart, with 96.9 percent accuracy, in a simulated rescue at a fire department test site.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The test used 11 known types of object, so real rubble would bring many
+      the system has never met. Touch and gas sensors also wear out, get dirty
+      and may be confused by smoke or water.
+    exampleSystems:
+      - name: Star-nose-like touch and smell array
+        org: Shanghai Institute of Microsystem and Information Technology
+        year: 2022
+        ref:
+          title: A star-nose-like tactile-olfactory bionic sensing array for robust object recognition in non-visual environments
+          authors: Liu, Zhang, Wang, Qin, Yang, Sun, Hao, Shu, Liu, Chen, Zhang, Tao
+          year: 2022
+          doi: 10.1038/s41467-021-27672-z
+  - subfield: sensing
+    principle: Search with a wide, coarse sense of touch, then move the find to a small, sharp one.
+    roboticApplication: A robot hand could have cheap, sparse touch sensors over most of its surface and one very sensitive fingertip, and turn to that fingertip when the rest feels something. This is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The mole can shift its star in a fraction of a second, while moving a
+      robot finger to a new contact is slower and may push the object away. The
+      coarse sensors must also be good enough to know what deserves a closer
+      feel.
+references:
+  - title: "The sense of touch in the star-nosed mole: from mechanoreceptors to the brain"
+    authors: Catania
+    year: 2011
+    doi: 10.1098/rstb.2011.0128
+  - title: Asymptotic prey profitability drives star-nosed moles to the foraging speed limit
+    authors: Catania, Remple
+    year: 2005
+    doi: 10.1038/nature03250
+tags: [touch-sensing, tactile-fovea, active-sensing, search-and-rescue]
+relatedSlugs:
+  - crocodile-skin-pressure-domes
+  - sea-robin-tasting-legs
+referencesVerified: true
+reviewed: false
+---

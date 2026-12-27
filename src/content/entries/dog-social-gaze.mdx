@@ -1,0 +1,85 @@
+---
+schemaVersion: 2
+slug: dog-social-gaze
+commonName: Dog
+scientificName: Canis familiaris
+organism: animal
+summary: Dogs read human pointing and glances, and look back at a person's face when they are stuck. Robots that borrow dog signals can be understood without any training.
+explanation: >
+  Dogs are unusually good at communicating with people. Puppies only a few weeks
+  old can use a human's cues to find hidden food, while wolves raised by people
+  do poorly on the same tasks. When a problem cannot be solved, a dog tends to
+  look at the person's face, and a wolf does not. Dogs also follow a person's
+  gaze more readily when that person has first made eye contact. Hearing dogs,
+  trained to help deaf people, use this kind of behaviour to lead their owner to
+  a sound.
+mechanisms:
+  - social-signaling
+insights:
+  - subfield: human-robot-interaction
+    principle: Looking back and forth between a person and a target tells the person where to go or what to notice.
+    roboticApplication: Home robots that lead someone to a ringing doorbell or a finished microwave using head turns, gaze and movement. Untrained people understood a robot that copied hearing dogs.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      In the study a hidden person controlled the robot, so it did not yet
+      decide for itself when to signal or whether it had been understood. The
+      signals also have to work for people who are not looking at the robot.
+    exampleSystems:
+      - name: Hearing robot with dog-like signals
+        org: University of Hertfordshire / Eötvös Loránd University
+        year: 2013
+        ref:
+          title: Hey! There is someone at your door. A hearing robot using visual communication signals of hearing dogs to communicate intent
+          authors: Koay, Lakatos, Syrdal, Gacsi, Bereczky, Dautenhahn, Miklosi, Walters
+          year: 2013
+          doi: 10.1109/alife.2013.6602436
+  - subfield: human-robot-interaction
+    principle: A tail gives a constant, easily seen sign of an animal's state, without interrupting what it is doing.
+    roboticApplication: A simple moving tail on a working robot, such as a cleaning robot, to show at a glance how things are going.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      A tail gives an impression of mood, not exact information such as a low
+      battery or a blocked wheel. People may also read more feeling into the
+      robot than is really there, and those who do not know dogs may read it
+      differently.
+    exampleSystems:
+      - name: Utility robot with a dog tail
+        org: University of Manitoba
+        year: 2013
+        ref:
+          title: "A Dog Tail for Utility Robots: Exploring Affective Properties of Tail Movement"
+          authors: Singh, Young
+          year: 2013
+          doi: 10.1007/978-3-642-40480-1_27
+  - subfield: human-robot-interaction
+    principle: Looking to a person when stuck is a simple, natural way to ask for help.
+    roboticApplication: A robot that cannot finish a job could stop, look at the nearest person, then look at the problem, before using words or an alarm. This is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The robot must know that it is stuck, which is often the hard part, and
+      choose the right person and moment. Asking too often would soon be
+      annoying.
+references:
+  - title: The Domestication of Social Cognition in Dogs
+    authors: Hare, Brown, Williamson, Tomasello
+    year: 2002
+    doi: 10.1126/science.1072702
+  - title: A Simple Reason for a Big Difference
+    authors: Miklósi, Kubinyi, Topál, Gácsi, Virányi, Csányi
+    year: 2003
+    doi: 10.1016/s0960-9822(03)00263-x
+  - title: Dogs' Gaze Following Is Tuned to Human Communicative Signals
+    authors: Téglás, Gergely, Kupán, Miklósi, Topál
+    year: 2012
+    doi: 10.1016/j.cub.2011.12.018
+tags: [gaze, legibility, assistive-robot, asking-for-help]
+relatedSlugs:
+  - guide-dog-safe-refusal
+  - dog-clicker-training
+  - honeyguide-human-guiding
+referencesVerified: true
+reviewed: false
+---

@@ -1,0 +1,77 @@
+---
+schemaVersion: 2
+slug: fish-schooling
+commonName: Schooling fish
+scientificName: Notemigonus crysoleucas (golden shiner) and others
+organism: collective
+summary: Fish in a school stay together by speeding up, slowing down and turning in response to near neighbours. Swimming in a group can also save a lot of energy.
+explanation: >
+  Many computer models of schools assume that each fish tries to match the
+  direction of its neighbours. When researchers measured real golden shiners,
+  they found no evidence for that rule. The fish mainly changed speed, moving
+  towards neighbours that were far away and backing off from those that were
+  close, and the lined-up look emerged by itself. Schooling has another benefit.
+  In giant danio, swimming in a group cut the total energy cost of travel by up
+  to 53 percent at high speed.
+mechanisms:
+  - decentralized-control
+  - synchronization
+insights:
+  - subfield: swarm-collective
+    principle: Reacting only to nearby neighbours is enough to hold a group together, circle, spread out or gather.
+    roboticApplication: Underwater robot groups that coordinate by seeing one another's lights, without radio, positioning signals or a central computer.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The robots worked in a clear indoor tank and spotted each other by blue
+      lights. Murky water, currents, sunlight and larger distances would all
+      make neighbours harder to see.
+    exampleSystems:
+      - name: Blueswarm
+        org: Harvard University
+        year: 2021
+        ref:
+          title: Implicit coordination for 3D underwater collective behaviors in a fish-inspired robot swarm
+          authors: Berlinger, Gauci, Nagpal
+          year: 2021
+          doi: 10.1126/scirobotics.abd8668
+  - subfield: energy
+    principle: A follower can save energy from a leader's swirls if it times its tail beat to suit the distance between them.
+    roboticApplication: Pairs or lines of fish-like robots that adjust their tail timing to the robot in front, to travel further on the same battery.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The robots showed the benefit in a controlled flow tank with fixed
+      positions. Using it at sea would mean measuring the distance to the leader
+      and the timing of its tail continuously, while waves and currents break up
+      the swirls.
+    exampleSystems:
+      - name: Paired fish-like robots
+        org: Max Planck Institute of Animal Behavior / Peking University
+        year: 2020
+        ref:
+          title: Vortex phase matching as a strategy for schooling in robots and in fish
+          authors: Li, Nagy, Graving, Bak-Coleman, Xie, Couzin
+          year: 2020
+          doi: 10.1038/s41467-020-19086-0
+references:
+  - title: Inferring the structure and dynamics of interactions in schooling fish
+    authors: Katz, Tunstrøm, Ioannou, Huepe, Couzin
+    year: 2011
+    doi: 10.1073/pnas.1107583108
+  - title: Energy conservation by collective movement in schooling fish
+    authors: Zhang, Lauder
+    year: 2024
+    doi: 10.7554/elife.90352
+  - title: Vortex phase matching as a strategy for schooling in robots and in fish
+    authors: Li, Nagy, Graving, Bak-Coleman, Xie, Couzin
+    year: 2020
+    doi: 10.1038/s41467-020-19086-0
+tags: [schooling, collective-motion, underwater-swarm, energy-saving]
+relatedSlugs:
+  - tuna-thunniform-swimming
+  - salp-chain-jet-swimming
+  - sheepdog-herding
+referencesVerified: true
+reviewed: false
+---

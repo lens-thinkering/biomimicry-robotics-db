@@ -1,51 +1,67 @@
 ---
+schemaVersion: 2
 slug: firefly-synchronization
-commonName: Firefly
-scientificName: Photinus (e.g. Photinus carolinus)
-organism: animal
-summary: Fireflies in large groups spontaneously synchronize their flashing using only the timing of neighboring flashes, with no shared clock or leader.
+commonName: Synchronous firefly
+scientificName: Photinus carolinus
+organism: collective
+summary: Alone, these fireflies flash in bursts with no regular beat. In a big enough crowd they flash together in a steady rhythm, with no leader.
 explanation: >
-  Each firefly has an internal oscillator that controls when it flashes, and it
-  nudges that internal timing forward or backward slightly whenever it sees a
-  nearby flash. This simple pulse-coupled adjustment, repeated across many
-  interacting individuals, causes the whole group's flashes to gradually pull
-  into lockstep even though no firefly is in charge and no external clock
-  exists. The same coupling mathematics explains synchrony in other natural
-  systems, from cardiac pacemaker cells to power-grid generators.
-subfields:
-  - swarm-collective
-  - control
+  It is easy to imagine that each firefly has a steady inner clock and that the
+  clocks gradually fall into step. Photinus carolinus does something stranger. A
+  single male has no fixed rhythm between its bursts of flashes. When many
+  gather, a shared, regular rhythm appears. A leading explanation is that
+  whichever firefly happens to flash first sets off its neighbours, and with
+  more fireflies the wait for the first flash becomes shorter and more regular.
+  In the wild the bursts spread through the swarm like a relay, between insects
+  that can see each other.
 mechanisms:
   - synchronization
+  - decentralized-control
 insights:
   - subfield: swarm-collective
-    principle: Pulse-coupled oscillators that nudge their phase toward observed neighbor pulses converge to global synchrony from purely local interactions.
-    roboticApplication: Robot swarms synchronize timing (e.g. coordinated blinking, gait phase, or communication time-slots) using only locally observed signals from nearby units, without a shared clock.
+    principle: If everyone in a group flashes in time, one that stops flashing stands out at once.
+    roboticApplication: Robot teams that blink together and spot broken members by their missing flashes, with no central computer checking on them.
     maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The method finds robots that have failed completely, not those that still
+      blink but work badly. Robots must also be able to see each other's lights,
+      which is difficult in sunlight or behind obstacles.
     exampleSystems:
-      - Kilobot swarms (synchronization/collective behavior demonstrations)
+      - name: Self-checking robot swarm
+        org: Université libre de Bruxelles
+        year: 2009
+        ref:
+          title: From Fireflies to Fault-Tolerant Swarms of Robots
+          authors: Christensen, O'Grady, Dorigo
+          year: 2009
+          doi: 10.1109/tevc.2009.2017516
   - subfield: control
-    principle: Distributed phase-coupling gives a robust, scalable alternative to centralized clock distribution for coordinating many agents.
-    roboticApplication: Wireless sensor and robot networks use firefly-inspired pulse-coupled algorithms for self-synchronizing time slots without a base station.
+    principle: A regular group rhythm can come from irregular members if the first to act triggers the rest.
+    roboticApplication: Very cheap robots without accurate clocks could keep a shared beat by letting the first signal trigger everyone else. This is our suggestion. A related firefly method, based on nudging regular clocks, has been tested on wireless sensors.
     maturity: concept
-media: []
+    lineage: direct
+    transferGap: >
+      The beat depends on the size of the group, so a small team would be slow
+      and uneven. One faulty robot that signals too early could also trigger the
+      whole group, so some protection against false starts would be needed.
 references:
-  - title: "A new chapter in the physics of firefly swarms"
-    authors: Peleg, O.
+  - title: Emergent periodicity in the collective synchronous flashing of fireflies
+    authors: Sarfati, Joshi, Martin, Hayes, Iyer-Biswas, Peleg
     year: 2023
-    doi: 10.1038/s42254-023-00675-z
-  - title: "Emergent Slot Synchronization in Wireless Networks"
-    authors: Tyrrell, A., Auer, G., Bettstetter, C.
-    year: 2010
-    doi: 10.1109/TMC.2009.173
-tags: [synchronization, oscillators, collective-behavior, bioluminescence]
+    doi: 10.7554/elife.78908
+  - title: Self-organization in natural swarms of Photinus carolinus synchronous fireflies
+    authors: Sarfati, Hayes, Peleg
+    year: 2021
+    doi: 10.1126/sciadv.abg9259
+  - title: Firefly-inspired sensor network synchronicity with realistic radio effects
+    authors: Werner-Allen, Tewari, Patel, Welsh, Nagpal
+    year: 2005
+    doi: 10.1145/1098918.1098934
+tags: [oscillators, fault-detection, collective-behavior, bioluminescence]
 relatedSlugs:
-  - fish-school
-  - ant-colony
-reviewed: false
+  - tree-frog-chorus-turns
+  - fish-schooling
 referencesVerified: true
+reviewed: false
 ---
-
-{/* Note: "synchronization" / "pulse-coupled-oscillators" would be the natural
-    mechanism tag here but is not on the allowed mechanisms list, so mechanisms
-    is left empty per instructions. */}

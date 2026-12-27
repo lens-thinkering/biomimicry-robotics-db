@@ -1,41 +1,86 @@
 ---
+schemaVersion: 2
 slug: spider-silk
-commonName: Spider Silk (dragline)
-scientificName: Araneidae (e.g. Nephila, Araneus)
+commonName: Spider (dragline silk)
+scientificName: Araneae (e.g. Nephila, Araneus)
 organism: animal
-summary: Spider dragline silk combines high strength and high stretch, absorbing enormous amounts of energy per gram thanks to its nanoscale protein structure.
+summary: Spiders trail a strong, stretchy safety line wherever they go. It can catch a fall, may help steer a jump, and twists by itself when the air gets damp.
 explanation: >
-  Dragline silk is a protein fiber spun from liquid crystal precursor inside
-  the spider's silk gland. It contains small, tightly packed crystalline
-  regions (stiff, ordered protein segments) embedded in a disordered,
-  stretchy amorphous matrix. The crystals resist pulling apart while the
-  amorphous regions let the fiber elongate 20-40% before breaking, so the
-  fiber absorbs energy from an impact — such as a flying insect — by
-  stretching and yielding rather than snapping instantly. Gram for gram,
-  dragline silk absorbs more energy before failure than steel or Kevlar.
-subfields:
-  - structures-materials
+  Dragline silk is a protein fibre. Stiff, tightly packed crystals hold together
+  long, loose strands, so the thread is both strong and able to stretch, and it
+  soaks up a lot of energy before it breaks. Spiders use it as a safety line.
+  Modelling of jumping spiders suggests that pulling on the line in mid-air
+  could also tip the body the right way up and slow it before landing. The silk
+  has another surprising trait. In air above about 70 percent humidity, it
+  starts to twist strongly.
 mechanisms:
-  - self-healing
+  - compliance
+  - hygromorphic-actuation
 insights:
-  - subfield: structures-materials
-    principle: Nanoscale crystalline domains embedded in a compliant amorphous protein matrix combine high stiffness with high extensibility, maximizing toughness (energy absorbed before failure) rather than just strength.
-    roboticApplication: Synthetic fiber composites and tethers for robots that must absorb shock loads (e.g., tether-based descent, net capture, or impact-resistant cabling) without fracturing.
+  - subfield: control
+    principle: Tugging on a line behind the body can turn a jumping animal in mid-air.
+    roboticApplication: Small jumping robots that pull on a trailing line to level themselves before landing, which may be lighter than carrying a swinging tail.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The line must be fixed to something at the start and can snag or limit how
+      far the robot goes. It controls forward and backward tipping, not every
+      kind of spin.
     exampleSystems:
-      - Bolt Threads/AMSilk recombinant spider-silk fibers
-      - Silk-based tissue-engineering scaffolds
+      - name: Robot with a spider-like dragline
+        org: University of Cape Town
+        year: 2015
+        ref:
+          title: A spider-inspired dragline enables aerial pitch righting in a mobile robot
+          authors: Shield, Fisher, Patel
+          year: 2015
+          doi: 10.1109/iros.2015.7353392
+  - subfield: structures-materials
+    principle: A few tight lines fixed to nearby surfaces can hold a body steady with very little effort.
+    roboticApplication: Drones that shoot out anchors on lines and hang between structures, to stay still and save battery while they work.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The prototype did not use silk. It needs suitable surfaces in range,
+      carries only a few shots, and has to release its anchors to leave. A
+      thread as tough as silk would help, but spinning silk of natural quality
+      in quantity remains difficult.
+    exampleSystems:
+      - name: SpiderMAV
+        org: Imperial College London
+        year: 2017
+        ref:
+          title: "SpiderMAV: Perching and stabilizing micro aerial vehicles with bio-inspired tensile anchoring systems"
+          authors: Zhang, Chermprayong, Alhinai, Siddall, Kovac
+          year: 2017
+          doi: 10.1109/iros.2017.8206606
+  - subfield: actuation
+    principle: Silk twists strongly when humidity passes a threshold, turning a change in the air into rotation.
+    roboticApplication: A silk-like fibre could turn a small part, such as a vent or sensor cover, when the air becomes damp, with no motor or battery. This is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The twist was measured on single, very fine threads, which can turn only
+      tiny loads. It would act whenever the weather changed, whether or not that
+      was wanted, and would have to repeat reliably over many cycles.
 references:
-  - title: "Silk as a Biomimetic Ideal for Structural Polymers"
-    authors: Porter, Vollrath
-    year: 2009
-    doi: 10.1002/adma.200801332
   - title: "The mechanical design of spider silks: from fibroin sequence to mechanical function"
     authors: Gosline, Guerette, Ortlepp, Savage
     year: 1999
     doi: 10.1242/jeb.202.23.3295
-tags: [protein-fiber, toughness, energy-absorption, biopolymer]
-relatedSlugs: []
+  - title: Spider dragline silk as torsional actuator driven by humidity
+    authors: Liu, Tarakanova, Hsu, Yu, Zheng, Yu, Liu, He, Dunstan, Buehler
+    year: 2019
+    doi: 10.1126/sciadv.aau9183
+  - title: Silk as a Biomimetic Ideal for Structural Polymers
+    authors: Porter, Vollrath
+    year: 2009
+    doi: 10.1002/adma.200801332
+tags: [dragline, tether, toughness, aerial-righting]
+relatedSlugs:
+  - spider-hydraulic-legs
+  - flat-tailed-gecko-crash-landing
+  - bacterial-spore-evaporation-engine
 referencesVerified: true
 reviewed: false
 ---
