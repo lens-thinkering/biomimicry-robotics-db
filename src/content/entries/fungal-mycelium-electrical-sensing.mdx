@@ -1,0 +1,57 @@
+---
+schemaVersion: 2
+slug: fungal-mycelium-electrical-sensing
+commonName: King oyster mushroom
+scientificName: Pleurotus eryngii
+organism: fungus
+summary: The thread network of a living mushroom gives off small voltage spikes that change with its surroundings, and those spikes have steered robots.
+explanation: >
+  Below the mushroom, a fungus lives as a web of fine threads called mycelium.
+  The web produces small, slow electrical spikes that look a little like nerve
+  signals, though what they do for the fungus is still debated. Fungi can also
+  respond to light, chemicals and touch. Researchers grew mycelium into robot
+  hardware, recorded the spikes and used them to pace the robots' movements.
+  Shining ultraviolet light on the fungus changed the way a robot walked. Light
+  was the only cue they tested.
+mechanisms: []
+insights:
+  - subfield: sensing
+    principle: A living network that turns environmental changes into electrical spikes can act as a self-growing sensor sheet.
+    roboticApplication: >
+      Robots can carry a patch of mycelium as a living sensor and read its
+      spikes to trigger or modify movement. Growing the sensor in place could
+      one day suit farm robots; the researchers name agriculture as a possible
+      use.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The signals are tiny and easily drowned out by electrical noise from
+      motors. The team solved this with a shielded housing, but that adds bulk.
+      The signals weaken over time, and reading them in 30-second windows makes
+      the robot slow to react. The walking robot was tethered; the wheeled one
+      was not. Soil sensing has not been shown on either. The fungus also has to
+      be kept alive for as long as the robot works.
+    exampleSystems:
+      - name: Mycelium-controlled soft walking robot and wheeled robot
+        org: Cornell University and University of Florence
+        year: 2024
+        ref:
+          title: Sensorimotor control of robots mediated by electrophysiological measurements of fungal mycelia
+          authors: Mishra, Kim, Baghdadi, Johnson, Hodge, Shepherd
+          year: 2024
+          doi: 10.1126/scirobotics.adk8019
+references:
+  - title: Sensorimotor control of robots mediated by electrophysiological measurements of fungal mycelia
+    authors: Mishra, Kim, Baghdadi, Johnson, Hodge, Shepherd
+    year: 2024
+    doi: 10.1126/scirobotics.adk8019
+  - title: On spiking behaviour of oyster fungi Pleurotus djamor
+    authors: Adamatzky
+    year: 2018
+    doi: 10.1038/s41598-018-26007-1
+tags: [biohybrid, living-sensor, electrophysiology, agriculture]
+relatedSlugs:
+  - slime-mold
+referencesVerified: true
+reviewed: false
+---

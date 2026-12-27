@@ -1,0 +1,71 @@
+---
+schemaVersion: 2
+slug: sand-scorpion-vibration-localization
+commonName: Dune scorpion
+scientificName: Smeringurus mesaensis
+organism: animal
+summary: A sand scorpion stands with its eight feet in a circle and works out where prey is from which feet feel the vibrations in the sand first.
+explanation: >
+  This scorpion hunts at night by feeling ripples that insects send through
+  loose sand. Slit-shaped strain sensors near each foot respond to waves
+  travelling along the surface, from prey as far as about 50 centimetres away.
+  Those surface waves are slow, about 40 to 50 metres per second, so they reach
+  the near feet measurably before the far ones. Models suggest each foot's
+  signal excites its own direction and suppresses the opposite side, which turns
+  eight small timing differences into one heading. Older papers call this
+  species Paruroctonus mesaensis.
+mechanisms:
+  - vibration-sensing
+insights:
+  - subfield: sensing
+    principle: Feet spread in a ring act as a sensor array, and the order in which a ground wave reaches them gives the direction of its source.
+    roboticApplication: >
+      A legged robot can use sensors in its legs as a ready-made seismic array.
+      One four-legged robot has located vibration sources from the order in
+      which its legs felt them. Separate ground sensors, using methods modelled
+      on this scorpion, have located people and found the direction of
+      vibrations in sand. Finding people trapped under soil with a walking robot
+      is still our suggestion.
+    maturity: lab-demo
+    lineage: analogous
+    transferGap: >
+      Loose sand carries unusually slow waves. In firm soil or concrete the
+      waves are much faster, so the time differences across a robot's stance
+      shrink and need faster sampling. The robot's own motors and shifting
+      weight also shake the feet, so it would probably have to stand still to
+      listen.
+    exampleSystems:
+      - name: Quadruped robot with vibration-sensing legs
+        year: 2025
+        ref:
+          title: Flexible, wideband triboelectric accelerometer integrated into quadruped robot legs for vibration source detection and localization
+          authors: Wu, Li, Xue, Guo, Xiao, Luo, Li, Zhu, Yang, Lin
+          year: 2025
+          doi: 10.1016/j.compositesb.2025.112710
+references:
+  - title: "Compressional and Surface Waves in Sand: Used by Desert Scorpions to Locate Prey"
+    authors: Brownell
+    year: 1977
+    doi: 10.1126/science.197.4302.479
+  - title: "Orientation to vibrations in sand by the nocturnal scorpion Paruroctonus mesaensis: Mechanism of target localization"
+    authors: Brownell, Farley
+    year: 1979
+    doi: 10.1007/bf00613081
+  - title: Theory of Arachnid Prey Localization
+    authors: Stürzl, Kempter, van Hemmen
+    year: 2000
+    doi: 10.1103/physrevlett.84.5668
+  - title: Detecting the Direction of Vibration Inspired by Prey Detection Behavior of Sand Scorpions
+    authors: Jeong, Kim
+    year: 2012
+    doi: 10.5302/j.icros.2012.18.10.947
+  - title: Person localization through ground vibrations using a sand-scorpion inspired spiking neural network
+    authors: Garreau, Proxenou, Andreou, Georgiou
+    year: 2013
+    doi: 10.1109/ciss.2013.6552283
+tags: [seismic, time-difference-of-arrival, slit-sensilla, search-and-rescue, legged-robots]
+relatedSlugs:
+  - star-nosed-mole
+referencesVerified: true
+reviewed: false
+---

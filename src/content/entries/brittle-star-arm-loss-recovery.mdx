@@ -1,0 +1,71 @@
+---
+schemaVersion: 2
+slug: brittle-star-arm-loss-recovery
+commonName: Brittle star
+scientificName: Ophiarachna incrassata
+organism: animal
+summary: A brittle star that loses arms can quickly get moving again by reassigning jobs among the arms it has left, with no brain in charge.
+explanation: >
+  Brittle stars shed arms to escape predators, then carry on moving with
+  whatever remains. They have a nerve ring but no central brain. In normal
+  rowing, one arm points the way, its two neighbours pull like front legs, and
+  the last two do little. After losing arms, the animal gives those jobs to the
+  survivors and can still move with a single arm. Experiments and modelling
+  suggest much of the coordination comes from each arm reacting to the push of
+  the ground, which already reflects what the other arms are doing.
+mechanisms:
+  - decentralized-control
+  - morphological-computation
+insights:
+  - subfield: control
+    principle: If each limb responds to the forces it feels, the body itself can carry much of the coordination signal, so losing a limb does not break the controller.
+    roboticApplication: >
+      One five-armed robot kept moving within seconds of having its arms broken,
+      using simple local rules instead of stopping to diagnose the damage and
+      compute a new gait. Other many-limbed robots could do the same.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The first robot had short, stiff arms, and a person steered it by
+      joystick. A later version has flexible arms, but its direction of travel
+      is still given from outside, not chosen by the arms together. Both were
+      tested on simple indoor surfaces. The main rival approach lets a robot
+      learn a new gait by trial and error, which takes up to two minutes but
+      suits more body types.
+    exampleSystems:
+      - name: Brittle star-like robot
+        org: Tohoku University
+        year: 2017
+        ref:
+          title: A brittle star-like robot capable of immediately adapting to unexpected physical damage
+          authors: Kano, Sato, Ono, Aonuma, Matsuzaka, Ishiguro
+          year: 2017
+          doi: 10.1098/rsos.171200
+      - name: Brittle star-like robot with flexible arms
+        org: Tohoku University
+        year: 2019
+        ref:
+          title: "Flexible Coordination of Flexible Limbs: Decentralized Control Scheme for Inter- and Intra-Limb Coordination in Brittle Stars' Locomotion"
+          authors: Kano, Kanauchi, Ono, Aonuma, Ishiguro
+          year: 2019
+          doi: 10.3389/fnbot.2019.00104
+references:
+  - title: A brittle star-like robot capable of immediately adapting to unexpected physical damage
+    authors: Kano, Sato, Ono, Aonuma, Matsuzaka, Ishiguro
+    year: 2017
+    doi: 10.1098/rsos.171200
+  - title: "Getting around when you're round: quantitative analysis of the locomotion of the blunt-spined brittle star, Ophiocoma echinata"
+    authors: Astley
+    year: 2012
+    doi: 10.1242/jeb.068460
+  - title: Robots that can adapt like animals
+    authors: Cully, Clune, Tarapore, Mouret
+    year: 2015
+    doi: 10.1038/nature14422
+tags: [damage-recovery, fault-tolerance, legged-robots, autotomy]
+relatedSlugs:
+  - cockroach-running
+  - octopus-arm
+referencesVerified: true
+reviewed: false
+---

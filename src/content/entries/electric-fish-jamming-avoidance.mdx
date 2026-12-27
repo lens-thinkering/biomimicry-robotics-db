@@ -1,0 +1,76 @@
+---
+schemaVersion: 2
+slug: electric-fish-jamming-avoidance
+commonName: Glass knifefish
+scientificName: Eigenmannia
+organism: animal
+summary: When two electric fish hum at nearly the same pitch, each shifts its own signal away from the other so both can keep sensing.
+explanation: >
+  This fish surrounds itself with a weak electric field and feels nearby objects
+  by how they distort it. If a neighbour's field pulses at almost the same rate,
+  the two blend and blur the picture. The fish then moves its own rate up or
+  down, away from the neighbour's. It does this without being told which way to
+  go. It works out from the mixed signal alone whether the other fish is higher
+  or lower.
+mechanisms:
+  - bioelectrogenesis
+  - decentralized-control
+insights:
+  - subfield: sensing
+    principle: Two active sensors that interfere can fix the problem on their own if each moves its signal away from the other.
+    roboticApplication: >
+      Robots that share a space and use sonar or radar could each shift
+      frequency when they hear a close match, with no shared schedule. A
+      light-based circuit that copies the fish's rule has moved a radio signal
+      away from accidental interference in the lab. Engineers have also tested a
+      similar rule, taken from bats and not from fish, on a small sonar robot
+      and on a car radar.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The fish's own rule has only been tried on a lab bench. The bat version
+      was tested with one moving robot among parked ones, not with a whole
+      moving team. If two sensors misjudge which way to go, both can shift the
+      same way and stay jammed, so a random step is needed as a backup. A crowd
+      in a narrow band can also run out of free space.
+    exampleSystems:
+      - name: Light-based jamming avoidance circuit
+        org: University of Georgia
+        year: 2018
+        ref:
+          title: "Biomimetic photonics: jamming avoidance system in Eigenmannia"
+          authors: Lin, Ge, Tran, Perea, Toole, Fok
+          year: 2018
+          doi: 10.1364/oe.26.013349
+      - name: Bat-inspired frequency hopping for car radar
+        org: Ulm University
+        year: 2016
+        ref:
+          title: Bats-inspired frequency hopping for mitigation of interference between automotive radars
+          authors: Bechter, Sippel, Waldschmidt
+          year: 2016
+          doi: 10.1109/icmim.2016.7533928
+      - name: Bat-inspired sonar robot
+        org: Doshisha University
+        year: 2022
+        ref:
+          title: Engineering Verification of Ultrasonic Frequency Adjustment Behavior of bats
+          authors: Hasegawa, Brondeau, Yamada, Nishiyama, Hase, Watabe, Sasaki, Asada, Hiryu
+          year: 2022
+          doi: 10.1299/jsmermd.2022.2p1-f04
+references:
+  - title: "The jamming avoidance response of the electric fish, Eigenmannia: computational rules and their neuronal implementation"
+    authors: Heiligenberg
+    year: 1991
+    doi: 10.1016/1044-5765(91)90062-s
+  - title: Interference Avoidance and Mitigation in Automotive Radar
+    authors: Alhumaidi, Wintermantel
+    year: 2021
+    doi: 10.1109/eurad48048.2021.00053
+tags: [interference, active-sensing, radar, frequency-shift]
+relatedSlugs:
+  - electric-eel
+  - bat-echolocation
+referencesVerified: true
+reviewed: false
+---

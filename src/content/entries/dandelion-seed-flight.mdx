@@ -1,0 +1,76 @@
+---
+schemaVersion: 2
+slug: dandelion-seed-flight
+commonName: Dandelion
+scientificName: Taraxacum officinale
+organism: plant
+summary: A dandelion seed hangs from a tuft of bristles that is mostly empty space, yet it traps a ring of swirling air that slows its fall.
+explanation: >
+  The tuft on a dandelion seed is about nine tenths gaps, so it should make a
+  poor parachute. Wind tunnel tests showed why it works. Air leaking between the
+  bristles forms a stable ring of swirling air that floats just above the tuft,
+  a kind of flow not seen in nature before. It gives a lot of drag for very
+  little material and keeps the seed upright as it drifts.
+mechanisms:
+  - morphological-computation
+insights:
+  - subfield: energy
+    principle: A light porous disc can stay up on the wind and settle upright without spending any energy on flight.
+    roboticApplication: >
+      Battery-free sensors can be scattered by the wind from a drone instead of
+      being placed by hand. Dandelion-inspired devices weighing 30 milligrams
+      have drifted 50 to 100 metres, landed with their solar cells facing up and
+      reported readings by radio.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Landing spots can be nudged but not chosen. A later folding version
+      changes shape in mid-air to change how far it drifts. The sensors work
+      only with enough light and with a powered radio nearby. Scattering them
+      also leaves litter, since the electronics do not break down.
+    exampleSystems:
+      - name: Wind-dispersed battery-free sensors
+        org: University of Washington
+        year: 2022
+        ref:
+          title: Wind dispersal of battery-free wireless devices
+          authors: Iyer, Gaensbauer, Daniel, Gollakota
+          year: 2022
+          doi: 10.1038/s41586-021-04363-9
+  - subfield: actuation
+    principle: Because the swirling ring depends on the shape of the tuft, bending one side of it can change the flight path.
+    roboticApplication: >
+      A tiny flyer can steer by bending its arms, with no propellers or onboard
+      power. One 1.2-milligram version has six bristle-tipped arms that bend
+      when light shines on them.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      A person steered the flyer by moving a light by hand inside a smooth
+      upward wind tunnel. It has not been flown outdoors, where gusts would make
+      precise steering very hard, and at this weight it carries no sensor or
+      radio.
+    exampleSystems:
+      - name: Light-steered dandidrone
+        org: Tampere University and University of Edinburgh
+        year: 2026
+        ref:
+          title: Optical maneuvering of dandelion-inspired fliers with vortex-enabled stability
+          authors: Yang, Bhattacharyya, Potnis, Gungor, Zeng, Viola
+          year: 2026
+          doi: 10.1126/sciadv.aee8014
+references:
+  - title: A separated vortex ring underlies the flight of the dandelion
+    authors: Cummins, Seale, Macente, Certini, Mastropaolo, Viola, Nakayama
+    year: 2018
+    doi: 10.1038/s41586-018-0604-2
+  - title: Solar-powered shape-changing origami microfliers
+    authors: Johnson, Arroyos, Ferran, Villanueva, Yin, Elberier, Aliseda, Fuller, Iyer, Gollakota
+    year: 2023
+    doi: 10.1126/scirobotics.adg4276
+tags: [passive-flight, sensor-network, microflyer, battery-free]
+relatedSlugs:
+  - pinecone
+referencesVerified: true
+reviewed: false
+---

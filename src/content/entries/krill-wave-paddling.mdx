@@ -1,0 +1,63 @@
+---
+schemaVersion: 2
+slug: krill-wave-paddling
+commonName: Antarctic krill
+scientificName: Euphausia superba
+organism: animal
+summary: Krill swim with five pairs of paddles that beat one after another from back to front, a pattern that made a krill-like robot faster than beating all at once.
+explanation: >
+  Each pair of paddles starts its stroke a little after the pair behind it, so a
+  wave runs forward along the body. In a robot copy, this timing made
+  neighbouring paddles move apart and together during each stroke, which gave a
+  faster and smoother swim than beating all at once. Krill change the stroke to
+  do different jobs. One pattern drives them forward, and another sends water
+  downwards, which helps to hold them up while they feed.
+mechanisms: []
+insights:
+  - subfield: locomotion
+    principle: Several paddles beating in a wave, each slightly behind the last, give a faster and steadier swim than paddles beating together.
+    roboticApplication: >
+      Small underwater robots could use rows of paddles to move forward, brake
+      and hover near reefs or under ice. A scaled robot called krillbot swam
+      fastest when each pair followed the last by 15 to 25 percent of a stroke,
+      which is what krill do. Pleobot, a jointed robot leg ten times life size,
+      copies how each paddle bends and spreads.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      These machines were built to study krill, not to explore the sea. Krillbot
+      pushed itself along, but it hung from a one-metre track that held it up
+      and kept it straight, so it never had to float, balance or steer. Pleobot
+      is a single leg fixed to a frame. We found no krill-like vehicle that
+      swims freely in open water. Many small jointed legs also mean many parts
+      that can leak, jam or break, and a propeller is simpler when a vehicle
+      only has to go straight.
+    exampleSystems:
+      - name: Krillbot
+        org: Oklahoma State University
+        year: 2021
+        ref:
+          title: On the role of phase lag in multi-appendage metachronal swimming of euphausiids
+          authors: Ford, Santhanakrishnan
+          year: 2021
+          doi: 10.1088/1748-3190/abc930
+      - name: Pleobot
+        org: Brown University
+        year: 2023
+        ref:
+          title: "Pleobot: a modular robotic solution for metachronal swimming"
+          authors: Oliveira Santos, Tack, Su, Cuenca-Jiménez, Morales-Lopez, Gomez-Valdez, Wilhelmus
+          year: 2023
+          doi: 10.1038/s41598-023-36185-2
+references:
+  - title: "Metachronal swimming in Antarctic krill: gait kinematics and system design"
+    authors: Murphy, Webster, Kawaguchi, King, Yen
+    year: 2011
+    doi: 10.1007/s00227-011-1755-y
+tags: [paddling, hovering, underwater-robots]
+relatedSlugs:
+  - salp-chain-jet-swimming
+  - ripple-bug-leg-fan
+referencesVerified: true
+reviewed: false
+---

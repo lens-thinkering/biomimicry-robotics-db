@@ -1,0 +1,67 @@
+---
+schemaVersion: 2
+slug: mosquito-surface-sensing
+commonName: Southern house mosquito
+scientificName: Culex quinquefasciatus
+organism: animal
+summary: Flying in the dark, mosquitoes seem to notice the ground and walls by feeling how nearby surfaces disturb the air their own wings push around.
+explanation: >
+  Night-flying mosquitoes have been seen turning away from surfaces they cannot
+  see. The likely cue is the air stirred up by the mosquito's own wings. Each
+  wingbeat throws jets of air downward, and a nearby surface bends that flow
+  back and changes the pattern around the mosquito's head. At the base of each
+  antenna is a very sensitive motion detector, called Johnston's organ, that can
+  pick up tiny changes in air speed at the wingbeat frequency. Computer models
+  of the airflow suggest the signal is detectable many body lengths from the
+  ground. That is much higher than the zone where flying close to the ground
+  gives wings or rotors extra lift. The models, and recordings from the
+  antennae, used males of this species.
+mechanisms:
+  - flow-sensing
+insights:
+  - subfield: sensing
+    principle: Changes in an animal's self-generated airflow reveal nearby surfaces without light, sound or contact.
+    roboticApplication: >
+      Small drones can carry a few pressure probes, placed where the air from
+      their own rotors changes most near a surface. The probes can detect floors
+      and walls in darkness, where cameras struggle.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Detection reached only about three rotor diameters, roughly 14 centimetres
+      on this drone, which leaves little time to stop, and the autonomous
+      flights relied on motion capture for position. A later ducted drone
+      avoided walls by reading a similar airflow effect from its ordinary flight
+      sensors, so extra probes have to earn their weight.
+    exampleSystems:
+      - name: Crazyflie 2.0 quadcopter with mosquito-inspired pressure probes
+        org: Royal Veterinary College
+        year: 2020
+        ref:
+          title: Aerodynamic imaging by mosquitoes inspires a surface detector for autonomous flying vehicles
+          authors: Nakata, Phillips, Simões, Russell, Cheney, Walker, Bomphrey
+          year: 2020
+          doi: 10.1126/science.aaz9634
+      - name: Ducted quadcopter that senses walls through its own wake
+        year: 2023
+        ref:
+          title: Aerodynamic effect for collision-free reactive navigation of a small quadcopter
+          authors: Ding, Bai, Dong, Chirarattananon
+          year: 2023
+          doi: 10.1038/s44182-023-00002-9
+references:
+  - title: Aerodynamic imaging by mosquitoes inspires a surface detector for autonomous flying vehicles
+    authors: Nakata, Phillips, Simões, Russell, Cheney, Walker, Bomphrey
+    year: 2020
+    doi: 10.1126/science.aaz9634
+  - title: Aerodynamic effect for collision-free reactive navigation of a small quadcopter
+    authors: Ding, Bai, Dong, Chirarattananon
+    year: 2023
+    doi: 10.1038/s44182-023-00002-9
+tags: [collision-avoidance, drones, johnstons-organ, ground-effect, low-power-sensing]
+relatedSlugs:
+  - blind-cavefish
+  - bat-echolocation
+referencesVerified: true
+reviewed: false
+---

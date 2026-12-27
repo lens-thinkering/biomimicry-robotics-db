@@ -1,0 +1,71 @@
+---
+schemaVersion: 2
+slug: harvester-ant-foraging-feedback
+commonName: Red harvester ant
+scientificName: Pogonomyrmex barbatus
+organism: collective
+summary: Harvester ants decide whether to go out for food by how often they bump into ants coming back with seeds, so effort rises and falls with supply.
+explanation: >
+  These desert ants search alone for scattered seeds and lay no trail to them.
+  Every trip costs water, so sending out too many ants on a poor day is a real
+  loss. Ants waiting inside the nest touch antennae with foragers returning with
+  food. When returns come quickly, more ants leave. When returns slow down,
+  fewer do. No ant knows how much food is out there, yet the colony adjusts to
+  it.
+mechanisms:
+  - decentralized-control
+insights:
+  - subfield: swarm-collective
+    principle: The rate of successful returns is enough to tell a group how many workers to send out, with no central count.
+    roboticApplication: >
+      Teams of robots that collect things can let each robot adjust how likely
+      it is to go out, based on its own recent success. In a robot study
+      inspired by ants, this made the group more efficient and split it into
+      active collectors and robots that stayed home.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The robots in this study learned from their own trips, not from meeting
+      others at the nest. A later simulation let robots also react to
+      team-mates' success, which is closer to the ant's rule. In another study,
+      real robots used how often they met each other to decide when to leave a
+      crowded work area. We found no physical robots that set how many go out by
+      how fast loaded team-mates return. A slow return can also mean a blocked
+      path or a broken robot, and the rule cannot tell these apart.
+    exampleSystems:
+      - name: Ant-inspired retrieving robots
+        org: Université Libre de Bruxelles
+        year: 2006
+        ref:
+          title: "Division of labor in a group of robots inspired by ants' foraging behavior"
+          authors: Labella, Dorigo, Deneubourg
+          year: 2006
+          doi: 10.1145/1152934.1152936
+      - name: Encounter-based retreat robots
+        org: Georgia Institute of Technology
+        year: 2019
+        ref:
+          title: Voluntary Retreat for Decentralized Interference Reduction in Robot Swarms
+          authors: Mayya, Pierpaoli, Egerstedt
+          year: 2019
+          doi: 10.1109/icra.2019.8794124
+references:
+  - title: The Regulation of Ant Colony Foraging Activity without Spatial Information
+    authors: Prabhakar, Dektar, Gordon
+    year: 2012
+    doi: 10.1371/journal.pcbi.1002670
+  - title: Regulation of harvester ant foraging as a closed-loop excitable system
+    authors: Pagliara, Gordon, Leonard
+    year: 2018
+    doi: 10.1371/journal.pcbi.1006200
+  - title: "Towards Energy Optimization: Emergent Task Allocation in a Swarm of Foraging Robots"
+    authors: Liu, Winfield, Sa, Chen, Dou
+    year: 2007
+    doi: 10.1177/1059712307082088
+tags: [task-allocation, foraging, feedback, energy-budget]
+relatedSlugs:
+  - ant-colony
+  - honeybee-stop-signal
+referencesVerified: true
+reviewed: false
+---

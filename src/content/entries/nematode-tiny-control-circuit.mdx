@@ -1,0 +1,69 @@
+---
+schemaVersion: 2
+slug: nematode-tiny-control-circuit
+commonName: Roundworm
+scientificName: Caenorhabditis elegans
+organism: animal
+summary: The common form of this worm has just 302 nerve cells, and controllers wired in a similar layered way have steered a car with 19.
+explanation: >
+  C. elegans is about a millimetre long and is one of the few animals whose full
+  nerve wiring has been mapped. Its circuits are small and orderly. Sensing
+  cells pass signals to a few in-between cells, which pass them to command
+  cells, which drive the muscles. Few connections are made, and some loop back.
+  With so few cells, researchers can trace how a touch on the nose becomes a
+  move backward.
+mechanisms: []
+insights:
+  - subfield: control
+    principle: A small, sparse, layered circuit can handle a control task and stay simple enough for a person to inspect.
+    roboticApplication: >
+      Robots can use very small worm-inspired networks as the last step between
+      seeing and steering. One with 19 artificial nerve cells learned to steer a
+      real car along a private test track, and related networks have flown
+      drones toward a target in places they were not trained in.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The 19 cells only do the steering. A much larger ordinary image network
+      first turns camera pictures into a few simple signals, and that part is
+      still hard to inspect. The tasks were also narrow. The car drove itself
+      only on a private test track, after training on that same track, and the
+      drones flew to or followed a target. These networks borrow the worm's
+      layout. A separate study went further and retrained a model of a real worm
+      circuit to park a small rover.
+    exampleSystems:
+      - name: Neural circuit policies for lane keeping
+        org: TU Wien, IST Austria and MIT
+        year: 2020
+        ref:
+          title: Neural circuit policies enabling auditable autonomy
+          authors: Lechner, Hasani, Amini, Henzinger, Rus, Grosu
+          year: 2020
+          doi: 10.1038/s42256-020-00237-3
+      - name: Liquid neural network drone
+        org: Massachusetts Institute of Technology
+        year: 2023
+        ref:
+          title: Robust flight navigation out of distribution with liquid neural networks
+          authors: Chahine, Hasani, Kao, Ray, Shubert, Lechner, Amini, Rus
+          year: 2023
+          doi: 10.1126/scirobotics.adc8892
+      - name: Worm-circuit rover
+        org: TU Wien and MIT
+        year: 2020
+        ref:
+          title: "A Natural Lottery Ticket Winner: Reinforcement Learning with Ordinary Neural Circuits"
+          authors: Hasani, Lechner, Amini, Rus, Grosu
+          year: 2020
+          url: https://proceedings.mlr.press/v119/hasani20a.html
+references:
+  - title: Designing Worm-inspired Neural Networks for Interpretable Robotic Control
+    authors: Lechner, Hasani, Zimmer, Henzinger, Grosu
+    year: 2019
+    doi: 10.1109/icra.2019.8793840
+tags: [small-networks, interpretable-control, lane-keeping, connectome]
+relatedSlugs:
+  - nematode-kink-jumping
+referencesVerified: true
+reviewed: false
+---

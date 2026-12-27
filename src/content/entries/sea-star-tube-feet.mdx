@@ -1,0 +1,62 @@
+---
+schemaVersion: 2
+slug: sea-star-tube-feet
+commonName: Common sea star
+scientificName: Asterias rubens
+organism: animal
+summary: A sea star walks on hundreds of tiny tube feet with no central brain, because each foot decides for itself when to hold and when to let go.
+explanation: >
+  No single controller tells each foot when to hold or let go, although the
+  animal does seem to share a signal for which way to go. Each one attaches,
+  pushes and releases according to the load it feels. Since they are all fixed
+  to the same body, a push by one is felt by the others, and that is enough to
+  keep them working together. When researchers gave sea stars small backpacks,
+  the feet held on for longer. When a sea star hangs upside down, the feet
+  adjust in the same way.
+mechanisms:
+  - decentralized-control
+  - adhesion
+insights:
+  - subfield: control
+    principle: Many simple legs can cooperate through the body they share, with each reacting only to its own load.
+    roboticApplication: >
+      Climbing and crawling robots could use many cheap feet that each follow a
+      local rule, with only a shared signal for which way to go. Losing a few
+      feet should then matter less, and no computer has to plan every step. The
+      researchers point to robots on uneven, vertical and upside-down ground as
+      a use.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The sea star's own rule has been tested in computer models, and we found
+      no published robot with many tube feet that uses it. The wider idea does
+      work on hardware. Four-legged robots have walked, and later trotted and
+      galloped, with each leg sensing only its own load and no direct link
+      between the leg controllers. A starfish-inspired robot with magnetic tube
+      feet can crawl on steel, but we did not see that its feet decide for
+      themselves. Hundreds of small feet also mean hundreds of small motors,
+      valves and seals that can fail, and the result is slow.
+references:
+  - title: Tube feet dynamics drive adaptation in sea star locomotion
+    authors: Deridoux, Heydari, Gorb, Kanso, Flammang, Gabriele
+    year: 2026
+    doi: 10.1073/pnas.2509681123
+  - title: Simple robot suggests physical interlimb communication is essential for quadruped walking
+    authors: Owaki, Kano, Nagasawa, Tero, Ishiguro
+    year: 2013
+    doi: 10.1098/rsif.2012.0669
+  - title: A Quadruped Robot Exhibiting Spontaneous Gait Transitions from Walking to Trotting to Galloping
+    authors: Owaki, Ishiguro
+    year: 2017
+    doi: 10.1038/s41598-017-00348-9
+  - title: An Ambidextrous STarfish-Inspired Exploration and Reconnaissance Robot (The ASTER-bot)
+    authors: Bell, Weaver, Wood
+    year: 2021
+    doi: 10.1089/soro.2021.0053
+tags: [many-legged, load-feedback, climbing, fault-tolerance]
+relatedSlugs:
+  - brittle-star-arm-loss-recovery
+  - octopus-arm
+referencesVerified: true
+reviewed: false
+---

@@ -1,0 +1,89 @@
+---
+schemaVersion: 2
+slug: remora-hitchhiking-disc
+commonName: Remora
+scientificName: Echeneis naucrates
+organism: animal
+summary: A remora sticks to sharks and whales with a disc on its head, then rides along, saving the effort of swimming by itself.
+explanation: >
+  The disc is a back fin that has changed shape over evolution. A soft lip
+  around the edge seals against the host's skin. Inside are rows of small plates
+  that can tilt up, lined with tiny stiff spines. The plates split the disc into
+  sections, and the spines catch on rough skin. When the host swims faster,
+  water pushes the remora backward and the spines dig in harder.
+mechanisms:
+  - suction
+  - adhesion
+insights:
+  - subfield: energy
+    principle: Attaching to something that is already moving gives a free ride, so a small swimmer can travel far on little energy.
+    roboticApplication: >
+      Small robots could cling to ships, larger vehicles or structures and
+      switch their motors off, both to travel and to watch in one place. A
+      flying and swimming robot with a remora-style disc has attached to
+      surfaces in air and water and ridden on moving ones.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The robot does not choose where the host goes, so it must find a ride
+      heading the right way and get off in time. It also has to catch up with
+      the host before attaching, and the host pays for the extra drag. We found
+      no long trip made this way. Attaching to ships or animals without consent
+      also raises safety and welfare questions.
+    exampleSystems:
+      - name: Aerial-aquatic hitchhiking robot
+        org: Beihang University and Imperial College London
+        year: 2022
+        ref:
+          title: Aerial-aquatic robots capable of crossing the air-water boundary and hitchhiking on surfaces
+          authors: Li, Wang, Zhang, Song, Wang, Tan, Zhao, Wang, Sun, Yang, Liu, Chen, Xu, Nguyen, Kovac, Wen
+          year: 2022
+          doi: 10.1126/scirobotics.abm6695
+  - subfield: manipulation
+    principle: Dividing a sucker into sections and adding small tilting spines keeps the grip when part of the seal leaks or the surface is rough.
+    roboticApplication: >
+      Underwater grippers can combine a soft suction rim with rows of tilting,
+      spiny plates. A printed disc built this way resisted a straight pull of up
+      to 340 times its own weight on a smooth surface. That came mainly from the
+      soft rim. On rough surfaces the straight pull it could resist fell to
+      roughly a third, while the raised plates and spines improved its grip
+      against sideways sliding.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The highest forces depend on the surface. Very rough or crumbling surfaces
+      give the seal and the spines less to hold. Soft surfaces are hard too, but
+      a remora-inspired device published in 2025 was designed for them. It
+      resisted sideways pulls of up to 1,391 times its own weight. The parts are
+      also harder to make than a plain suction cup, because the printed parts of
+      the 2017 disc differ about a thousandfold in stiffness and its carbon
+      fibre spines are stiffer still.
+    exampleSystems:
+      - name: Biorobotic remora disc
+        org: Beihang University and Harvard University
+        year: 2017
+        ref:
+          title: A biorobotic adhesive disc for underwater hitchhiking inspired by the remora suckerfish
+          authors: Wang, Yang, Chen, Wainwright, Kenaley, Gong, Liu, Liu, Guan, Wang, Weaver, Wood, Wen
+          year: 2017
+          doi: 10.1126/scirobotics.aan8072
+      - name: MUSAS soft-surface adhesive device
+        org: Massachusetts Institute of Technology and Brigham and Women's Hospital
+        year: 2025
+        ref:
+          title: Mechanical underwater adhesive devices for soft substrates
+          authors: Kang, Gomez, Ross, Kirtane, Zhao, Cai, Chen, Chen, Becdach, Dey, Ismael, Moon, Yang, Muller, Say, Pettinari, Kobrin, Morimoto, Smierciak, Lopes, Erdogan, Murphy, Fabian, Guevara, Laidlaw, Schmidt, Hayward, Techet, Kenaley, Traverso
+          year: 2025
+          doi: 10.1038/s41586-025-09304-4
+references:
+  - title: A biorobotic adhesive disc for underwater hitchhiking inspired by the remora suckerfish
+    authors: Wang, Yang, Chen, Wainwright, Kenaley, Gong, Liu, Liu, Guan, Wang, Weaver, Wood, Wen
+    year: 2017
+    doi: 10.1126/scirobotics.aan8072
+tags: [hitchhiking, underwater-adhesion, aerial-aquatic, energy-saving]
+relatedSlugs:
+  - octopus-arm
+  - snail-sliding-suction
+referencesVerified: true
+reviewed: false
+---

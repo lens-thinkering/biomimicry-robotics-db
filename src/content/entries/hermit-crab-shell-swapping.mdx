@@ -1,0 +1,76 @@
+---
+schemaVersion: 2
+slug: hermit-crab-shell-swapping
+commonName: Hermit crab
+scientificName: Paguroidea
+organism: animal
+summary: A hermit crab wears a shell it did not make and swaps it for a better one, and each empty shell it leaves can be passed on down a line of crabs.
+explanation: >
+  Most hermit crabs have a soft rear body and protect it with an empty snail
+  shell. As a crab grows it needs a bigger shell, and good shells are scarce.
+  When one crab moves into a better shell, it leaves its old one behind for a
+  smaller crab, which leaves its own behind in turn. Biologists call this a
+  vacancy chain. Sometimes crabs even wait near a large empty shell and line up
+  by size before they all swap. One new shell can improve life for many crabs.
+mechanisms: []
+insights:
+  - subfield: structures-materials
+    principle: A simple body that can walk into and out of different shells gets many abilities without carrying them all at once.
+    roboticApplication: >
+      One small, general robot could pick up a purpose-made shell for each job
+      and leave it afterwards. In the HERMITS project, little wheeled robots
+      drive into printed shells that turn the motion of their wheels into other
+      movements. Most of the shells have no electronics, so they are cheap to
+      make.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The robots run on a flat table with a special mat that tells them where
+      they are. Outdoors, finding a shell, lining up with it and locking on
+      would be much harder. A shell driven only by the robot's wheels is also
+      limited by the power of the small motors and the grip of the wheels. Gears
+      can add force, but only by giving up speed.
+    exampleSystems:
+      - name: HERMITS
+        org: MIT Media Lab
+        year: 2020
+        ref:
+          title: "HERMITS: Dynamically Reconfiguring the Interactivity of Self-propelled TUIs with Mechanical Shell Add-ons"
+          authors: Nakagaki, Leong, Tappa, Wilbert, Ishii
+          year: 2020
+          doi: 10.1145/3379337.3415831
+  - subfield: swarm-collective
+    principle: When one good place opens up, letting each member move up one step spreads the benefit through the whole group.
+    roboticApplication: >
+      Teams of robots that share routes, chargers or tools could fill an opening
+      by moving up one at a time, without a central planner. In simulation,
+      researchers used this vacancy chain idea to share out transport tasks,
+      with each robot learning which task suited it.
+    maturity: concept
+    lineage: inspired
+    transferGap: >
+      The method was tested only in simulation, in the main test with six
+      robots, and we did not find a test on real robots. Each robot has to judge
+      whether a new place is really better, and a poor guess sends the whole
+      chain the wrong way. Simple planning from the centre may work better when
+      all robots can talk to each other.
+references:
+  - title: "The vacancy chain process: a new mechanism of resource distribution in animals with application to hermit crabs"
+    authors: Chase, Weissburg, Dewitt
+    year: 1988
+    doi: 10.1016/s0003-3472(88)80195-7
+  - title: Social context of shell acquisition in Coenobita clypeatus hermit crabs
+    authors: Rotjan, Chabot, Lewis
+    year: 2010
+    doi: 10.1093/beheco/arq027
+  - title: Multi-robot task allocation through vacancy chain scheduling
+    authors: Dahl, Matarić, Sukhatme
+    year: 2009
+    doi: 10.1016/j.robot.2008.12.001
+tags: [modular-robots, swappable-tools, task-allocation, vacancy-chain]
+relatedSlugs:
+  - harvester-ant-foraging-feedback
+  - octopus-fish-hunting-team
+referencesVerified: true
+reviewed: false
+---

@@ -1,0 +1,63 @@
+---
+schemaVersion: 2
+slug: desert-ant-path-integration
+commonName: Desert ant
+scientificName: Cataglyphis fortis
+organism: animal
+summary: After a winding search for food, a desert ant walks straight home by adding up its steps and reading its heading from patterns in skylight.
+explanation: >
+  The ground is too hot for scent trails to last, so this ant keeps track of its
+  own path. It reads direction from the polarised pattern of light in the sky,
+  which people cannot see. It judges distance by counting strides and by
+  watching how fast the ground slips past. Putting the two together gives a
+  running arrow that always points home.
+mechanisms:
+  - polarization-sensing
+insights:
+  - subfield: control
+    principle: Heading from the sky plus distance from steps and ground motion is enough to find the way home without a map.
+    roboticApplication: >
+      Ground robots can carry a tiny light sensor that reads polarised skylight
+      as a compass that magnets and metal do not disturb. The six-legged AntBot
+      walked home outdoors without satellite positioning by counting its steps
+      and using two optical sensors with only 14 pixels in total. In light like
+      that of the ant's desert, its average homing error was as small as 0.67
+      percent of the distance travelled.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Small errors add up with every step, so this suits short trips unless
+      landmarks correct it, as they do for the ant. The compass needs a view of
+      the sky, and cloud or tree cover can disturb it. AntBot's trips were only
+      5 to 14 metres long. Small aircraft have flown using similar compasses,
+      and combining several sensors helps under cloud.
+    exampleSystems:
+      - name: AntBot
+        org: Aix-Marseille University and CNRS
+        year: 2019
+        ref:
+          title: "AntBot: A six-legged walking robot able to home like desert ants in outdoor environments"
+          authors: Dupeyroux, Serres, Viollet
+          year: 2019
+          doi: 10.1126/scirobotics.aau0307
+references:
+  - title: "The Ant Odometer: Stepping on Stilts and Stumps"
+    authors: Wittlinger, Wehner, Wolf
+    year: 2006
+    doi: 10.1126/science.1126912
+  - title: Integration and flight test of a biomimetic heading sensor
+    authors: Chahl, Mizutani
+    year: 2013
+    doi: 10.1117/12.2009680
+  - title: An Integrated Navigation System Using IMU/Multidirectional Polarization Sensors/Sun Sensor for Cloudy Environments
+    authors: Wang, Chi, Bai, Yang, Hu, Qiu, Yu
+    year: 2024
+    doi: 10.1109/jsen.2023.3302405
+tags: [path-integration, polarised-light, gps-denied, homing]
+relatedSlugs:
+  - dung-beetle-milky-way-compass
+  - ant-colony
+  - honeybee-waggle
+referencesVerified: true
+reviewed: false
+---

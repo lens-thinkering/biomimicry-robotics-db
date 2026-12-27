@@ -1,0 +1,86 @@
+---
+schemaVersion: 2
+slug: horse-rider-communication
+commonName: Horse
+scientificName: Equus caballus
+organism: animal
+summary: A horse and rider share control through touch, posture and ear position, trading who leads moment by moment without a word.
+explanation: >
+  A rider does not steer every step. The horse picks its footing and avoids
+  trees on its own, while the rider sets the general direction. With loose reins
+  the horse has more say. With tight reins the rider takes more direct charge.
+  Both always feel what the other is doing through the reins and saddle. Horses
+  also show what has their attention by turning their ears, and handlers read
+  this constantly to judge how the animal feels.
+mechanisms:
+  - social-signaling
+  - tactile-sensing
+insights:
+  - subfield: human-robot-interaction
+    principle: Control can slide smoothly between partners when both feel each other's intentions through the same physical link.
+    roboticApplication: >
+      Semi-automated vehicles and robots can offer a "loose rein" and a "tight
+      rein" mode felt through the steering control. A person can then take more
+      or less charge without flipping between fully manual and fully automatic.
+      A NASA report set out this idea in 2003, and German researchers later
+      built it. In a driving simulator the automation was made to fail. All five
+      drivers in loose-rein mode stayed on the road, and all five in fully
+      automatic mode left it.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The failure test had only ten drivers, in a simulator, using a side stick
+      instead of a steering wheel. One driver struggled over who was in charge
+      in loose-rein mode. A rider and horse train together, while a driver gets
+      almost no training with a new car. A force on the control also has to be
+      clear without being mistaken for a fault.
+    exampleSystems:
+      - name: H-Mode driving prototype
+        org: German Aerospace Center (DLR), with NASA and TU Munich
+        year: 2008
+        ref:
+          title: Cooperative Control and Active Interfaces for Vehicle Assistance and Automation
+          authors: Flemisch, Kelsch, Löper, Schieben, Schindler, Heesen
+          year: 2008
+          url: https://elib.dlr.de/57618/1/FISITA2008_DLR_FlemischEtAl_CooperativeControl.pdf
+  - subfield: human-robot-interaction
+    principle: Visible signs of attention, such as turning ears, tell a partner what the animal has noticed before it acts.
+    roboticApplication: >
+      A robot could turn ear-like parts toward a sound or person it has noticed,
+      a quieter cue than a spoken alert. Researchers who studied horse handling
+      suggested that robots use cues like this to show what they have noticed.
+      They also asked how a robot might show respect for the people around it.
+    maturity: concept
+    lineage: inspired
+    transferGap: >
+      The guidelines come from watching and interviewing horse experts, not from
+      testing robots. A second study drew on one researcher's own sessions with
+      therapy horses. Animal-like robots with moving ears already exist, but we
+      found no test of ears used only to show where a robot's attention is. Most
+      people cannot read a horse's ears, so the signals would have to be learned
+      or made more obvious. A robot that looks attentive but is not could earn
+      trust it does not deserve.
+references:
+  - title: The H-Metaphor as a Guideline for Vehicle Automation and Interaction
+    authors: Flemisch, Adams, Conway, Goodrich, Palmer, Schutte
+    year: 2003
+    url: https://ntrs.nasa.gov/citations/20040031835
+  - title: "Horse as Teacher: How human-horse interaction informs human-robot interaction"
+    authors: Jain, Gardner-McCune
+    year: 2023
+    doi: 10.1145/3544548.3581245
+  - title: '"You Can Fool Me, You Can’t Fool Her!": Autoethnographic Insights from Equine-Assisted Interventions to Inform Therapeutic Robot Design'
+    authors: Weir, Leonards, Roudaut
+    year: 2025
+    doi: 10.1145/3706598.3714311
+  - title: The Zoomorphic Miro Robot’s Affective Expression Design and Perceived Appearance
+    authors: Ghafurian, Lakatos, Dautenhahn
+    year: 2022
+    doi: 10.1007/s12369-021-00832-3
+tags: [shared-control, haptics, automated-driving, legibility, trust]
+relatedSlugs:
+  - dog
+  - honeyguide-human-guiding
+referencesVerified: true
+reviewed: false
+---

@@ -1,0 +1,82 @@
+---
+schemaVersion: 2
+slug: trout-vortex-slalom
+commonName: Rainbow trout
+scientificName: Oncorhynchus mykiss
+organism: animal
+summary: A trout behind a rock weaves between the swirls in the current and barely uses its muscles, and even a dead trout can be carried upstream this way.
+explanation: >
+  Water flowing past a rock sheds swirls that peel off on one side and then the
+  other. A trout in the right spot slows its tail beat to match them and slaloms
+  between the swirls. Recordings showed that it mostly uses the muscles near its
+  head, and less than in normal swimming. In a separate test, a dead trout towed
+  on a line moved upstream by itself, because its flexible body took energy from
+  the passing swirls.
+mechanisms:
+  - undulation
+  - energy-harvesting
+  - compliance
+insights:
+  - subfield: energy
+    principle: A flexible body tuned to the rhythm of passing swirls can take energy out of rough water instead of fighting it.
+    roboticApplication: >
+      Underwater robots that must hold position in rivers or behind bridge piers
+      could wait in the swirls with a flexible body or fin tuned to them, and
+      save battery. A passive foil has already pushed itself upstream this way
+      in a water tunnel. Researchers have also designed controllers, tested in
+      simulation, that line up a snake-like robot with the swirls behind an
+      obstacle.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Much of the saving may come from shelter and not from the swirls. When an
+      unpowered fish robot was held behind a cylinder, its drag fell mainly
+      because the cylinder blocked the flow. A robot fish fixed in place behind
+      a cylinder became up to 23 percent more efficient by timing its tail to
+      the swirls. A freely swimming robot also used less energy behind an
+      obstacle, but mainly by staying in the slower water. We found no freely
+      swimming robot shown to save energy from the swirls behind an obstacle.
+      One would have to sense them and adjust its timing, stiffness and
+      position, and real rivers are messier than a test tank.
+    exampleSystems:
+      - name: Vortex-timed robot fish
+        org: Tallinn University of Technology
+        year: 2012
+        ref:
+          title: Sensing oscillations in unsteady flow for better robotic swimming efficiency
+          authors: Ježov, Akanyeti, Chambers, Kruusmaa
+          year: 2012
+          doi: 10.1109/icsmc.2012.6377682
+references:
+  - title: Fish Exploiting Vortices Decrease Muscle Activity
+    authors: Liao, Beal, Lauder, Triantafyllou
+    year: 2003
+    doi: 10.1126/science.1088295
+  - title: Passive propulsion in vortex wakes
+    authors: Beal, Hover, Triantafyllou, Liao, Lauder
+    year: 2006
+    doi: 10.1017/s0022112005007925
+  - title: Automatic alignment of underwater snake robots operating in wakes of bluff bodies
+    authors: Orucevic, Wrzos-Kaminska, Lysø, Pettersen, Gravdahl
+    year: 2024
+    doi: 10.1016/j.conengprac.2024.105904
+  - title: Fluid dynamics experiments with a passive robot in regular turbulence
+    authors: Toming, Salumäe, Ristolainen, Visentin, Akanyeti, Kruusmaa
+    year: 2012
+    doi: 10.1109/robio.2012.6491021
+  - title: Surfing vortex rings for energy-efficient propulsion
+    authors: Gunnarson, Dabiri
+    year: 2025
+    doi: 10.1093/pnasnexus/pgaf031
+  - title: Flow-relative control of an underwater robot
+    authors: Salumäe, Kruusmaa
+    year: 2013
+    doi: 10.1098/rspa.2012.0671
+tags: [vortices, station-holding, passive-dynamics, river-robots]
+relatedSlugs:
+  - fish-school
+  - tuna
+  - blind-cavefish
+referencesVerified: true
+reviewed: false
+---

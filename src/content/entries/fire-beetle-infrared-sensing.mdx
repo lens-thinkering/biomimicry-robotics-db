@@ -1,0 +1,75 @@
+---
+schemaVersion: 2
+slug: fire-beetle-infrared-sensing
+commonName: Black fire beetle
+scientificName: Melanophila acuminata
+organism: animal
+summary: This beetle flies toward forest fires to lay its eggs, helped by tiny pits that turn heat radiation into a push on a touch nerve.
+explanation: >
+  The beetle's young can only grow in freshly burned trees, so the adults look
+  for fires. On each side of the body is a pit filled with small domes. Heat
+  radiation from a fire warms fluid inside each dome, and the fluid swells and
+  presses on a nerve that began as an ordinary touch sensor. How far away the
+  beetle can detect a fire is debated. Calculations from measured sensitivity
+  suggest about 12 kilometres for a large fire, while reports of beetles
+  arriving at distant fires suggest more than 100.
+mechanisms:
+  - thermoreception
+insights:
+  - subfield: sensing
+    principle: Heat radiation can be felt as a tiny push when it warms a sealed drop of fluid, so no cooled detector is needed.
+    roboticApplication: >
+      Fire-watching drones could carry small infrared sensors that work at air
+      temperature, and climb and turn to scan for smoke plumes the way the
+      beetles are thought to. Researchers have built and measured several
+      beetle-inspired sensors in the lab. The drone search method is still only
+      a proposal.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The beetle may not beat existing technology. In one comparison its
+      measured threshold was worse than that of ordinary uncooled infrared
+      sensors, although it was measured in beetles that were not flying. The
+      sensors built so far are lab prototypes, and one from 2023 took a few
+      seconds to respond. We found no drone that carries one, and no test
+      against a real fire.
+    exampleSystems:
+      - name: All-solid beetle-inspired infrared sensor
+        org: Soochow University
+        year: 2023
+        ref:
+          title: "“Fire-beetles” inspired all-solid infrared sensor with bolometric and photomechanic dual sensing modes"
+          authors: Yao, Yao, Liu
+          year: 2023
+          doi: 10.1016/j.matdes.2023.111968
+      - name: Chip-sized beetle-inspired infrared sensor
+        year: 2015
+        ref:
+          title: The development of a μ-biomimetic uncooled IR-Sensor inspired by the infrared receptors of Melanophila acuminata
+          authors: Siebke, Holik, Schmitz, Tätzner, Thiesler, Steltenkamp
+          year: 2015
+          doi: 10.1088/1748-3190/10/2/026007
+references:
+  - title: "The photomechanic infrared receptor for the detection of forest fires in the beetle Melanophila acuminata (Coleoptera: Buprestidae)"
+    authors: Schmitz, Bleckmann
+    year: 1998
+    doi: 10.1007/s003590050210
+  - title: Towards Improved Airborne Fire Detection Systems Using Beetle Inspired Infrared Detection and Fire Searching Strategies
+    authors: Bousack, Kahl, Schmitz, Schmitz
+    year: 2015
+    doi: 10.3390/mi6060718
+  - title: A model for μ-biomimetic thermal infrared sensors based on the infrared receptors of Melanophila acuminata
+    authors: Siebke, Holik, Schmitz, Schmitz, Lacher, Steltenkamp
+    year: 2014
+    doi: 10.1088/1748-3182/9/3/036012
+  - title: Concept of an Active Amplification Mechanism in the Infrared Organ of Pyrophilous Melanophila Beetles
+    authors: Schneider, Schmitz, Schmitz
+    year: 2015
+    doi: 10.3389/fphys.2015.00391
+tags: [infrared, wildfire, uncooled-sensor, drones]
+relatedSlugs:
+  - pit-viper
+  - mosquito-surface-sensing
+referencesVerified: true
+reviewed: false
+---

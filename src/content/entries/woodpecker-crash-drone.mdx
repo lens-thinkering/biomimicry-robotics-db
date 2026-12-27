@@ -1,0 +1,58 @@
+---
+schemaVersion: 2
+slug: woodpecker-crash-drone
+commonName: Woodpecker
+scientificName: Picidae
+organism: animal
+summary: The woodpecker skull inspired a drone that survives crashes, although later research suggests the real skull works as a stiff hammer and not a cushion.
+explanation: >
+  For years, people thought that spongy bone and a long tongue bone wrapped
+  around the skull cushioned a woodpecker's brain. In 2022 researchers measured
+  three species as they pecked and found almost no cushioning. The head acts as
+  a stiff hammer, because a soft one would waste the force of each blow. The
+  brain seems to be safe mostly because it is small. So the popular story is
+  probably wrong, but it still led engineers to a useful design.
+mechanisms:
+  - tensegrity
+  - compliance
+insights:
+  - subfield: structures-materials
+    principle: Hanging the fragile parts on stretchy cables inside a light, stiff frame gives them room to slow down in a crash.
+    roboticApplication: >
+      Winged drones could survive hitting a tree or a wall. SWIFT, a 2025
+      fixed-wing drone, has a body of carbon rods and strips joined by elastic
+      cables. The frame that holds its electronics hangs inside and can move up
+      to 22 centimetres in a crash. In head-on crashes its makers report up to
+      70 percent less impact force on the electronics than in a similar foam
+      drone. After flying into a metal mesh, it could be picked up and launched
+      again.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The drone cannot carry on flying by itself after a crash. Its body needs
+      empty space for the parts to move in, and its open rods and cables add
+      drag. The stretchy wing joints also make sharp turns hard to control, and
+      for wingtip hits the cut in force was only about 30 percent. The design
+      follows a picture of the woodpecker that the 2022 study contradicts, so
+      the bird is a source of the idea and not proof that it works.
+    exampleSystems:
+      - name: SWIFT
+        org: École Polytechnique Fédérale de Lausanne
+        year: 2025
+        ref:
+          title: Collision-Resilient Winged Drones Enabled by Tensegrity Structures
+          authors: Aloui, Zufferey, Stewart, Askari, Jeger, Floreano
+          year: 2025
+          doi: 10.1002/adrr.202500050
+references:
+  - title: Woodpeckers minimize cranial absorption of shocks
+    authors: Van Wassenbergh, Ortlieb, Mielke, Böhmer, Shadwick, Abourachid
+    year: 2022
+    doi: 10.1016/j.cub.2022.05.052
+tags: [crash-protection, drones, myth-check]
+relatedSlugs:
+  - wasp-wing-crumple-hinge
+  - flat-tailed-gecko-crash-landing
+referencesVerified: true
+reviewed: false
+---

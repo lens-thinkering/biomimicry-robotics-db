@@ -1,0 +1,69 @@
+---
+schemaVersion: 2
+slug: click-beetle-snap-jump
+commonName: Click beetle
+scientificName: Elateridae
+organism: animal
+summary: A click beetle jumps without using its legs by slowly bending a hinge in its body, holding it with a latch and letting it snap.
+explanation: >
+  A click beetle on its back can jump without using its legs. It arches its body
+  and holds the bend with a small latch at a hinge behind its head. The muscles
+  keep loading while the latch holds, so soft parts of the hinge store energy
+  like a spring. When the latch slips, the body straightens in an instant with
+  an audible click and throws the beetle into the air.
+mechanisms:
+  - elastic-energy-storage
+  - snap-buckling
+  - latching
+  - jumping
+insights:
+  - subfield: actuation
+    principle: A slow, weak pull can power a sudden jump if one part both stores the energy and lets go by itself at a set point.
+    roboticApplication: >
+      Very small robots could jump over obstacles that they cannot climb. In a
+      2023 robot, a coiled artificial muscle bends a springy beam until it snaps
+      by itself, so no separate trigger is needed. The best jumper, weighing 1.6
+      grams, reached 0.9 metres, but its beam was squeezed by hand first and the
+      muscle, heated from outside, only added the last push. Versions loaded by
+      muscle alone jumped lower. Another carried its own battery and jumped when
+      it saw a light.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The 2023 robot cannot steer or turn itself the right way up, which is one
+      of the things the beetle's jump is good for. Its muscles work by heating
+      and cooling, and in the version that can jump again they took about 200
+      seconds to cool and reset. Adding the battery, sensor and circuit raised
+      the weight to 13.6 grams. A 2026 wooden jumper, also based on the click
+      beetle, can jump up to 257 times a minute, but it is driven by an outside
+      magnetic field and rises only about 2 centimetres. We found no click
+      beetle robot that combines high jumps, onboard power, steering and
+      self-righting.
+    exampleSystems:
+      - name: JUMPA jumping robots
+        org: University of Illinois Urbana-Champaign
+        year: 2023
+        ref:
+          title: Insect-scale jumping robots enabled by a dynamic buckling cascade
+          authors: Wang, Wang, Liu, Qin, Cheng, Bolmin, Alleyne, Wissa, Baughman, Vella, Tawfick
+          year: 2023
+          doi: 10.1073/pnas.2210651120
+      - name: Magnetic wooden jumper
+        year: 2026
+        ref:
+          title: Click Beetle-inspired wood robot for high-frequency continuous jumping
+          authors: Li, Wang, Zhang, Jiao, Yin, Liu, Gan
+          year: 2026
+          doi: 10.59717/j.xinn-mater.2026.100192
+references:
+  - title: Nonlinear elasticity and damping govern ultrafast dynamics in click beetles
+    authors: Bolmin, Socha, Alleyne, Dunn, Fezzaa, Wissa
+    year: 2021
+    doi: 10.1073/pnas.2014569118
+tags: [legless-jumping, artificial-muscle, small-robots]
+relatedSlugs:
+  - trap-jaw-ant-jaw-jump
+  - nematode-kink-jumping
+referencesVerified: true
+reviewed: false
+---

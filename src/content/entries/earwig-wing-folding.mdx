@@ -1,0 +1,73 @@
+---
+schemaVersion: 2
+slug: earwig-wing-folding
+commonName: Earwig
+scientificName: Forficula auricularia
+organism: animal
+summary: An earwig packs a large wing under a tiny cover using stretchy folds that hold it open in flight and snap it shut without muscles.
+explanation: >
+  Earwig wings fold more tightly than those of any other insects. In the common
+  earwig the open wing is about ten times larger than the folded one. Ordinary
+  paper folding cannot explain the pattern, because the creases do not quite fit
+  together. The answer is in the joints, which contain a rubbery protein. They
+  stretch a little as well as bend, so the wing has two resting shapes, open and
+  folded. It stays locked open while flying, and a small nudge lets it spring
+  closed.
+mechanisms:
+  - elastic-energy-storage
+  - snap-buckling
+  - compliance
+insights:
+  - subfield: structures-materials
+    principle: Folds that can stretch as well as bend give a sheet two stable shapes, so it holds itself open or closed without power.
+    roboticApplication: >
+      Small aircraft and other deployable machines can carry large surfaces that
+      pack away and lock in place without a motor holding them. 3D-printed
+      sheets with stretchy folds have shown the two-state locking. Separately, a
+      wing that copies the earwig's fan folds shrank to about a seventh of its
+      area and opened and closed in a 4 metre per second wind.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      We found no flying robot that combines both halves. The earwig-pattern
+      wing used plain hinges, an air-filled actuator to open and a motor-pulled
+      thread to close, so it does not snap shut like the insect's. It was tested
+      only in a wind tunnel, and its hinges were cycled just 15 times. Packing
+      smaller also cost lift, perhaps because more folds made the wing bend
+      more. The version that folded to a seventh made less lift than drag, while
+      one that folded to a fifth did better. Other insect-inspired folding wings
+      have flown, such as beetle-inspired ones on a small drone in 2016.
+    exampleSystems:
+      - name: Earwig-inspired foldable wing
+        org: Osaka University and EPFL
+        year: 2023
+        ref:
+          title: Earwig-inspired foldable origami wing for micro air vehicle gliding
+          authors: Ishiguro, Kawasetsu, Motoori, Paik, Hosoda
+          year: 2023
+          doi: 10.3389/frobt.2023.1255666
+      - name: Four-dimensional printed spring origami
+        org: ETH Zurich and Purdue University
+        year: 2018
+        ref:
+          title: Bioinspired spring origami
+          authors: Faber, Arrieta, Studart
+          year: 2018
+          doi: 10.1126/science.aap7753
+references:
+  - title: Bioinspired spring origami
+    authors: Faber, Arrieta, Studart
+    year: 2018
+    doi: 10.1126/science.aap7753
+  - title: A drone with insect-inspired folding wings
+    authors: Dufour, Owen, Mintchev, Floreano
+    year: 2016
+    doi: 10.1109/iros.2016.7759255
+tags: [origami, deployable, bistable, micro-air-vehicles]
+relatedSlugs:
+  - lacrymaria-origami-neck
+  - wasp-wing-crumple-hinge
+  - venus-flytrap
+referencesVerified: true
+reviewed: false
+---

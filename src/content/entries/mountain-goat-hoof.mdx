@@ -1,0 +1,65 @@
+---
+schemaVersion: 2
+slug: mountain-goat-hoof
+commonName: Mountain goat
+scientificName: Oreamnos americanus
+organism: animal
+summary: A mountain goat's split, slightly flexible hoof may help it keep its footing on steep rock, because artificial copies slow a slip without any control.
+explanation: >
+  Each hoof has two toes that can spread apart, a hard outer rim and softer
+  pads. Tests on artificial goat hooves suggest what happens next. When the foot
+  starts to slide on a slope, it catches and slips in small steps instead of
+  letting go all at once. This happens in the foot itself, with no control
+  signal, and it shortens the slide.
+mechanisms:
+  - compliance
+  - morphological-computation
+insights:
+  - subfield: locomotion
+    principle: A foot with the right give in its shape and materials can turn a sudden slip into a slow, jerky one that is easier to recover from.
+    roboticApplication: >
+      Legged robots on hills could wear split, flexible feet that resist sliding
+      by their shape and material, before the controller has noticed a slip.
+      Researchers have tested goat-inspired feet on slopes indoors and on
+      natural ground outdoors in England's Peak District.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The goat-inspired feet have been tested on a rig that loads one foot, and
+      not on a walking robot. How they slip depends on the slope as well as the
+      foot, and dry sand, deep mud and snow are untested. A related foot copied
+      from the moose has been fitted to a walking four-legged robot. It made the
+      robot 55 percent faster in mud. Flexible feet also make it harder for a
+      controller to know exactly where the foot is.
+    exampleSystems:
+      - name: Goat-inspired robot foot
+        org: Imperial College London and University of Pisa
+        year: 2025
+        ref:
+          title: Designing passive stability in mountain goat-inspired robotic feet through situated heuristics
+          authors: Kalogroulis, Ranjan, Hewett, Angelini, Garabini, Nanayakkara
+          year: 2025
+          doi: 10.1038/s44182-025-00061-0
+      - name: Moose-inspired split-hoof feet
+        year: 2024
+        ref:
+          title: Robotic feet modeled after ungulates improve locomotion on soft wet grounds
+          authors: Godon, Ristolainen, Kruusmaa
+          year: 2024
+          doi: 10.1088/1748-3190/ad839c
+references:
+  - title: Significance of the Compliance of the Joints on the Dynamic Slip Resistance of a Bioinspired Hoof
+    authors: Abad, Herzig, Sadati, Nanayakkara
+    year: 2019
+    doi: 10.1109/tro.2019.2930864
+  - title: "Bioinspired hooves for robotics: structural, material, and functional insights"
+    authors: Ranjan, Perera, Zhang, Kalogroulis, Angelini, Garabini, Abad, Nanayakkara
+    year: 2026
+    doi: 10.1088/1748-3190/ae98cd
+tags: [slip-resistance, feet, slopes, passive-stability]
+relatedSlugs:
+  - gecko-adhesion
+  - cockroach-running
+referencesVerified: true
+reviewed: false
+---

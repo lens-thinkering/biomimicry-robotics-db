@@ -1,0 +1,73 @@
+---
+schemaVersion: 2
+slug: parasitoid-wasp-ovipositor
+commonName: Parasitoid wasp
+scientificName: Diachasmimorpha longicaudata
+organism: animal
+summary: A parasitoid wasp drills a hair-thin tube into fruit to reach hidden larvae. Sliding its parts past each other probably helps it avoid buckling, and lets it steer.
+explanation: >
+  This wasp lays eggs in fly larvae hidden inside fruit, using a drill so
+  slender that simply pushing hard could make it buckle. The drill is made of
+  three parts that slide along each other. In stiff material the wasp moves them
+  back and forth in turn, which is thought to limit how hard it has to push
+  overall. To steer, it slides some parts ahead of the rest so the tip becomes
+  lopsided and curves through the material.
+mechanisms:
+  - compliance
+insights:
+  - subfield: actuation
+    principle: Interlocked segments that slide in turn let a very slender probe advance without a large push from behind, and offsetting them steers the tip.
+    roboticApplication: >
+      Surgical needles built from four sliding segments are designed to follow
+      curved paths to deep brain targets and steer around structures in the way.
+      They have followed planned paths in simulation and in gelatin, and a first
+      animal trial tested safe placement. Separate, thinner needles pull
+      themselves through gelatin by pushing one wire forward at a time, which
+      keeps them from buckling.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The four-segment brain needle, from Imperial College London, has been
+      tested in a first live-sheep trial, but not in people as far as we could
+      find. At 2.5 mm across it is far thicker than the wasp's drill. Each tiny
+      position sensor misses rotation about the needle's axis, so full
+      orientation has to be estimated by combining several, and soft tissue
+      shifts during insertion. Needles that pull themselves forward have mainly
+      been shown in gelatin, where one 2025 version lost a third or more of each
+      step to slipping.
+    exampleSystems:
+      - name: Programmable bevel-tip needle platform
+        org: Imperial College London
+        year: 2022
+        ref:
+          title: "Modular robotic platform for precision neurosurgery with a bio-inspired needle: System overview and first in-vivo deployment"
+          authors: Secoli, Matheson, Pinzi, Galvan, Donder, Watts, Riva, Zani, Bello, Rodriguez y Baena
+          year: 2022
+          doi: 10.1371/journal.pone.0275686
+      - name: Self-propelling ovipositor-inspired needle
+        org: Delft University of Technology
+        year: 2019
+        ref:
+          title: Experimental evaluation of a self-propelling bio-inspired needle in single- and multi-layered phantoms
+          authors: Scali, Breedveld, Dodou
+          year: 2019
+          doi: 10.1038/s41598-019-56403-0
+references:
+  - title: Mechanisms of ovipositor insertion and steering of a parasitic wasp
+    authors: Cerkvenik, van de Straat, Gussekloo, van Leeuwen
+    year: 2017
+    doi: 10.1073/pnas.1706162114
+  - title: "Biologically Inspired Surgical Needle Steering: Technology and Application of the Programmable Bevel-Tip Needle"
+    authors: Matheson, Rodriguez y Baena
+    year: 2020
+    doi: 10.3390/biomimetics5040068
+  - title: Design and evaluation of a mechanical pencil-based actuator for a wasp-inspired needle
+    authors: Bloemberg, van der Wel, Sakes, Breedveld
+    year: 2025
+    doi: 10.1371/journal.pone.0326584
+tags: [medical-robotics, steerable-needle, neurosurgery, buckling, reciprocating-motion]
+relatedSlugs:
+  - mantis-shrimp
+referencesVerified: true
+reviewed: false
+---

@@ -1,0 +1,67 @@
+---
+schemaVersion: 2
+slug: albatross-dynamic-soaring
+commonName: Wandering albatross
+scientificName: Diomedea exulans
+organism: animal
+summary: An albatross crosses oceans with hardly a wingbeat by swooping between slow wind near the waves and faster wind higher up.
+explanation: >
+  Wind is slower close to the sea and faster a few metres up. An albatross
+  climbs into the wind, turns, then dives with it, over and over. Each loop
+  takes energy from the difference in wind speed. This is not the same as riding
+  warm rising air. It works over flat, open sea, as long as the wind blows.
+  Trackers showed that most of the energy is gained in the upper part of the
+  loop, where the bird turns.
+mechanisms:
+  - energy-harvesting
+insights:
+  - subfield: energy
+    principle: A difference in wind speed between two nearby layers can power flight, even when no air is rising.
+    roboticApplication: >
+      Small fixed-wing drones could cross oceans or patrol windy ridges on very
+      little battery. In 2021 a small autonomous glider flew tilted circles on
+      the sheltered side of a ridge, crossing between slow and fast air. On
+      average it got close to 60 percent of the power it needed this way. In
+      2026 another drone flew similar loops by itself over a dry lakebed.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      We found no drone shown to stay up on this energy alone. The aircraft has
+      to know the wind around it, plan a tight loop and follow it closely while
+      flying metres above the waves. A 2026 study tested its wind sensing and
+      path following in real flights, but tested the full method only in
+      simulation. The 2026 lakebed flights were a first demonstration, and their
+      summary does not claim an energy gain. Salt spray, waves and calm days add
+      to the risk at sea.
+    exampleSystems:
+      - name: Autonomous glider in ridge wind shear
+        org: ENAC and ISAE-SUPAERO
+        year: 2021
+        ref:
+          title: "Flight Testing of Dynamic Soaring Part-1 : Leeward Inclined Circle Trajectory"
+          authors: Bronz, Gavrilovic, Drouin, Hattenberger, Moschetta
+          year: 2021
+          doi: 10.2514/6.2021-1527
+      - name: Dynamic soaring loops over a dry lakebed
+        year: 2026
+        ref:
+          title: Towards Autonomous Dynamic Soaring for Real-World VTOL / Fixed-Wing small-UAS
+          authors: Carlson, Borghese, Papachristos
+          year: 2026
+          doi: 10.1109/iros61738.2026.11776484
+references:
+  - title: "Flying at No Mechanical Energy Cost: Disclosing the Secret of Wandering Albatrosses"
+    authors: Sachs, Traugott, Nesterova, Dell'Omo, Kümmeth, Heidrich, Vyssotski, Bonadonna
+    year: 2012
+    doi: 10.1371/journal.pone.0041449
+  - title: Towards Robust Optimization-Based Autonomous Dynamic Soaring with a Fixed-Wing UAV
+    authors: Harms, Lim, Rohr, Rockenbauer, Lawrance, Siegwart
+    year: 2026
+    doi: 10.1109/lra.2026.3685929
+tags: [dynamic-soaring, wind-shear, drones, long-range]
+relatedSlugs:
+  - soaring-bird-thermal-riding
+  - tumbleweed-wind-rolling
+referencesVerified: true
+reviewed: false
+---
