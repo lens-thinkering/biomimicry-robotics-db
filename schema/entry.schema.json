@@ -5,6 +5,14 @@
     "BiomimicryEntry": {
       "type": "object",
       "properties": {
+        "schemaVersion": {
+          "type": "number",
+          "enum": [
+            1,
+            2
+          ],
+          "default": 1
+        },
         "slug": {
           "type": "string",
           "pattern": "^[a-z0-9-]+$"
@@ -21,6 +29,7 @@
             "animal",
             "plant",
             "fungus",
+            "protist",
             "microbe",
             "collective",
             "other"
@@ -48,8 +57,7 @@
               "swarm-collective",
               "human-robot-interaction"
             ]
-          },
-          "minItems": 1
+          }
         },
         "mechanisms": {
           "type": "array",
@@ -91,10 +99,68 @@
                   "deployed"
                 ]
               },
+              "lineage": {
+                "type": "string",
+                "enum": [
+                  "direct",
+                  "inspired",
+                  "analogous"
+                ]
+              },
+              "transferGap": {
+                "type": "string"
+              },
               "exampleSystems": {
                 "type": "array",
                 "items": {
-                  "type": "string"
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "org": {
+                          "type": "string"
+                        },
+                        "year": {
+                          "type": "integer"
+                        },
+                        "ref": {
+                          "type": "object",
+                          "properties": {
+                            "title": {
+                              "type": "string"
+                            },
+                            "authors": {
+                              "type": "string"
+                            },
+                            "year": {
+                              "type": "integer"
+                            },
+                            "doi": {
+                              "type": "string"
+                            },
+                            "url": {
+                              "type": "string",
+                              "format": "uri"
+                            }
+                          },
+                          "required": [
+                            "title"
+                          ],
+                          "additionalProperties": false
+                        }
+                      },
+                      "required": [
+                        "name"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
                 }
               }
             },
@@ -219,6 +285,13 @@
         "reviewed": {
           "type": "boolean",
           "default": false
+        },
+        "reviewedBy": {
+          "type": "string"
+        },
+        "reviewedAt": {
+          "type": "string",
+          "format": "date-time"
         }
       },
       "required": [
@@ -227,7 +300,6 @@
         "organism",
         "summary",
         "explanation",
-        "subfields",
         "insights"
       ],
       "additionalProperties": false

@@ -1,5 +1,7 @@
-// Emit public/entries.json — a flattened, search-friendly subset of every entry.
-// Consumed client-side (Fuse-style filtering) on the index page.
+// Emit public/entries.json — a flattened subset of every entry, published at
+// /entries.json as a machine-readable data export for external tools/agents.
+// The site itself does NOT read this file: the index page filters
+// server-rendered cards in place (see src/pages/index.astro).
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { entrySchema } from "../schema/entry.schema";
@@ -14,9 +16,11 @@ interface IndexRow {
   subfields: string[];
   mechanisms: string[];
   maturity: string[]; // distinct maturities across insights
+  lineage: string[]; // distinct lineages across insights (v2 entries only)
   thumb?: string;
   insightPrinciples: string[];
   tags: string[];
+  schemaVersion: number;
   reviewed: boolean;
 }
 
@@ -40,9 +44,11 @@ for (const entry of readAllEntries()) {
     subfields: d.subfields,
     mechanisms: d.mechanisms,
     maturity: [...new Set(d.insights.map((i) => i.maturity))],
+    lineage: [...new Set(d.insights.flatMap((i) => (i.lineage ? [i.lineage] : [])))],
     thumb,
     insightPrinciples: d.insights.map((i) => i.principle),
     tags: d.tags,
+    schemaVersion: d.schemaVersion,
     reviewed: d.reviewed,
   });
 }

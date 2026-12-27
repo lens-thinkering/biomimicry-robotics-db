@@ -4,6 +4,7 @@ import Layout from "../layouts/Layout.astro";
 import EntryCard from "../components/EntryCard.astro";
 import SubfieldNav from "../components/SubfieldNav.astro";
 import { SUBFIELDS } from "../../schema/taxonomy";
+import { heroMedia } from "../lib/site";
 
 const entries = (await getCollection("entries")).sort((a, b) =>
   a.data.commonName.localeCompare(b.data.commonName)
@@ -69,7 +70,7 @@ function searchText(d: (typeof entries)[number]["data"]): string {
             scientificName={e.data.scientificName}
             summary={e.data.summary}
             subfields={e.data.subfields}
-            thumb={e.data.media.find((m) => ["photo", "micrograph", "diagram"].includes(m.kind))?.src}
+            thumb={heroMedia(e.data.media)?.src}
             reviewed={e.data.reviewed}
           />
         </div>

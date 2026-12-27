@@ -1,27 +1,40 @@
 ---
-slug: TODO-kebab-case
+schemaVersion: 2
+slug: TODO-organism-strategy   # <organism>-<strategy or specialised structure>, e.g. gecko-adhesion
 commonName: TODO
 scientificName: TODO (optional)
-organism: animal   # animal|plant|fungus|microbe|collective|other
+organism: animal   # animal|plant|fungus|protist|microbe|collective|other
 summary: TODO one sentence, <=280 chars, shown on cards
 explanation: >
   TODO 3-5 plain-language sentences.
-subfields:        # >=1, from taxonomy.ts SUBFIELDS
-  - TODO
-mechanisms:       # from taxonomy.ts MECHANISMS (add there if missing)
+# subfields: do NOT set in v2 — derived from insights[].subfield
+mechanisms:       # from taxonomy.ts MECHANISM_GROUPS (add a term to a group if truly missing)
   - TODO
 insights:         # >=1
   - subfield: TODO
-    principle: TODO one sentence
-    roboticApplication: TODO 1-2 sentences
-    maturity: concept   # concept|lab-demo|deployed
-    exampleSystems: []
+    principle: TODO one sentence — the biological principle
+    roboticApplication: TODO 1-2 sentences — how it maps to a robot
+    maturity: concept   # concept|lab-demo|deployed — how far the ROBOT tech has got
+    lineage: inspired   # direct|inspired|analogous — how directly the robot tech descends from THIS biology
+    transferGap: >
+      TODO 1-2 sentences: why this hasn't (fully) transferred to robots yet.
+    exampleSystems:     # real robots/products; `ref` required for deployed + before review
+      - name: TODO
+        org: TODO (lab or company, optional)
+        year: 2020      # year of the cited demo (optional)
+        ref:
+          title: TODO
+          authors: TODO
+          year: 2020
+          doi: TODO
 media: []         # each needs alt, kind, credit, license
-references: []     # prefer DOI
+references: []    # biology sources; prefer DOI
 tags: []
-relatedSlugs: []
-referencesVerified: false  # flipped once every DOI/citation is confirmed
-reviewed: false            # Landon flips after reading the full entry
+relatedSlugs: []  # hand-picked only — "See also" is auto-filled from shared mechanisms
+referencesVerified: false  # flipped once every DOI/citation (incl. exampleSystems refs) is confirmed
+reviewed: false            # Landon flips after reading the full entry...
+# reviewedBy: Landon       # ...and fills these two in at the same time
+# reviewedAt: 2026-01-31
 ---
 
 {/* Optional extended MDX body. */}

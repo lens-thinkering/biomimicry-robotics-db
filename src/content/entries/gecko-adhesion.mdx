@@ -1,4 +1,5 @@
 ---
+schemaVersion: 2
 slug: gecko-adhesion
 commonName: Gecko
 scientificName: Gekkonidae
@@ -9,9 +10,7 @@ explanation: >
   nanoscale spatulae. Contact at that scale recruits van der Waals forces across
   a huge real contact area, producing strong, direction-dependent, residue-free
   adhesion that releases instantly when the toe peels.
-subfields:
-  - manipulation
-  - locomotion
+# subfields: derived from insights in v2 (manipulation, locomotion)
 mechanisms:
   - adhesion
   - compliance
@@ -20,13 +19,39 @@ insights:
     principle: Hierarchical fibrillar contact converts weak van der Waals forces into strong, switchable adhesion.
     roboticApplication: Dry adhesive grippers that pick smooth/delicate objects without vacuum or glue.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Synthetic fibrillar adhesives reach only a fraction of the gecko's
+      performance, lose grip on rough, dusty or wet surfaces, and wear with
+      repeated cycles. They also only engage under controlled shear loading,
+      which constrains gripper design.
     exampleSystems:
-      - Stanford Stickybot
-      - JPL gecko gripper (space debris capture tests)
+      - name: Gecko-adhesive gripper for large objects in microgravity
+        org: Stanford University / NASA JPL
+        year: 2017
+        ref:
+          title: A robotic device using gecko-inspired adhesives can grasp and manipulate large objects in microgravity
+          authors: Jiang, Hawkes, Fuller, Estrada, Suresh, Abcouwer, Han, Wang, Ploch, Parness, Cutkosky
+          year: 2017
+          doi: 10.1126/scirobotics.aan4545
   - subfield: locomotion
     principle: Directional adhesion engages under shear and releases on peel.
     roboticApplication: Wall-climbing robots that attach/detach cheaply per step.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Dry-adhesive climbers are slow, payload-limited and largely confined to
+      smooth, clean surfaces such as glass. The gecko's self-cleaning setae and
+      multi-scale compliance for rough surfaces are not yet reproduced.
+    exampleSystems:
+      - name: Stickybot
+        org: Stanford University
+        year: 2008
+        ref:
+          title: Smooth Vertical Surface Climbing With Directional Adhesion
+          authors: Kim, Spenko, Trujillo, Heyneman, Santos, Cutkosky
+          year: 2008
+          doi: 10.1109/TRO.2007.909786
 media:
   - src: /media/gecko-foot.svg
     alt: Schematic of hierarchical gecko setae branching into spatulae on a substrate
@@ -46,5 +71,3 @@ referencesVerified: true
 
 {/* Body MDX (optional): extended explanation, embedded diagram components,
     comparison to suction/electroadhesion. Cheap agent fills this per AUTHORING_GUIDE. */}
-
-This is the one worked example. Every other entry copies `_TEMPLATE.mdx`.

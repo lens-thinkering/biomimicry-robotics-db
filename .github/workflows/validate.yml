@@ -37,6 +37,9 @@ jobs:
       # show up clearly in the step log.
       - name: Check DOIs
         continue-on-error: true
+        env:
+          # Optional repo secret — puts requests in Crossref's "polite pool".
+          CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
         run: npm run check:dois
 
       # Full static build (also regenerates the search index).

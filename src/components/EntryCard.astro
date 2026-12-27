@@ -1,5 +1,6 @@
 ---
 import { SUBFIELD_META } from "../../schema/taxonomy";
+import { url } from "../lib/site";
 
 interface Props {
   slug: string;
@@ -13,17 +14,16 @@ interface Props {
 
 const { slug, commonName, scientificName, summary, subfields, thumb, reviewed } =
   Astro.props;
-const base = import.meta.env.BASE_URL;
 ---
 
 <a
-  href={`${base}entry/${slug}`}
+  href={url(`entry/${slug}`)}
   class="group flex flex-col rounded-xl border border-moss-200 bg-white overflow-hidden hover:border-moss-400 hover:shadow-sm transition"
 >
   <div class="aspect-[16/9] bg-moss-100 overflow-hidden">
     {thumb ? (
       <img
-        src={thumb}
+        src={url(thumb)}
         alt={commonName}
         loading="lazy"
         class="h-full w-full object-cover group-hover:scale-105 transition"

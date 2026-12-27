@@ -4,13 +4,20 @@
 // index (e.g. DataCite-registered chapters).
 //
 // Run: npm run check:dois
+//      CROSSREF_MAILTO=you@example.com npm run check:dois   (recommended)
 // Exit non-zero if any DOI is BROKEN (does not resolve anywhere).
 // Title MISMATCHes are reported as warnings (heuristic, may be false positives).
-import { entrySchema } from "../schema/entry.schema";
+import { entrySchema, systemsOf } from "../schema/entry.schema";
 import { readAllEntries } from "./_entries";
 
-const MAILTO = "mcn.landon@gmail.com"; // Crossref "polite pool" contact
-const UA = `biomimicry-robotics-db/0.1 (https://github.com/; mailto:${MAILTO})`;
+// Crossref routes requests that carry a contact address to its faster "polite
+// pool". Read it from the environment so no personal address lives in the repo;
+// without it, requests go to the public pool (slower, more rate-limiting).
+const MAILTO = process.env.CROSSREF_MAILTO?.trim();
+const UA = `biomimicry-robotics-db/0.1${MAILTO ? ` (mailto:${MAILTO})` : ""}`;
+if (!MAILTO) {
+  console.log("ℹ CROSSREF_MAILTO not set — using Crossref's public pool (may rate-limit).");
+}
 
 type Status = "ok" | "no-crossref" | "broken" | "error";
 interface Result {
@@ -97,7 +104,12 @@ for (const entry of readAllEntries()) {
   const parsed = entrySchema.safeParse(entry.data);
   if (!parsed.success) continue; // validate.ts is the schema gate
   const slug = parsed.data.slug;
-  for (const ref of parsed.data.references) {
+  // Entry-level references plus the citations behind each insight's robot systems.
+  const refs = [
+    ...parsed.data.references,
+    ...parsed.data.insights.flatMap((ins) => systemsOf(ins).flatMap((s) => (s.ref ? [s.ref] : []))),
+  ];
+  for (const ref of refs) {
     if (!ref.doi) continue;
     const { status, crossrefTitle } = await checkDoi(ref.doi);
     const mismatch =
