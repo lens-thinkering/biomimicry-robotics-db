@@ -1,0 +1,65 @@
+---
+schemaVersion: 2
+slug: ormia-coupled-ears
+commonName: Ormia fly
+scientificName: Ormia ochracea
+organism: animal
+summary: This tiny fly finds singing crickets by ear, using two eardrums joined by a stiff bridge that exaggerates which side a sound came from.
+explanation: >
+  Animals usually tell where a sound comes from by comparing when it reaches
+  each ear. This fly's ears sit only about half a millimetre apart, so the
+  difference is less than about two millionths of a second. Its eardrums are
+  linked by a small bridge that rocks like a seesaw. The rocking makes the ear
+  nearer the sound move more and sooner than the other. The fly's nerves then
+  have a much bigger difference to work with.
+mechanisms:
+  - vibration-sensing
+  - morphological-computation
+insights:
+  - subfield: sensing
+    principle: Joining two sensors mechanically can enlarge a tiny difference between them before any electronics are involved.
+    roboticApplication: >
+      Small robots could tell which way a voice, alarm or machine noise is
+      coming from with one tiny microphone, not a wide array. In a lab test, a
+      fly-inspired chip microphone on a motorised turntable turned until it
+      faced a sound, and was accurate to about 5 degrees. The authors propose it
+      for robots.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The microphone gives an unclear answer until it is turned, so a short
+      sound may be over before the robot has found it. Many designs also work
+      best near one pitch, although newer ones cover a wider range. A 2022
+      design used three of them to find direction without turning. Echoes in
+      rooms and noise from the robot's own motors could make the job harder.
+      Larger robots have room for several ordinary microphones spread apart, so
+      the benefit is mostly for very small machines.
+    exampleSystems:
+      - name: Fly-inspired microphone on a motorised turntable
+        org: Korea University of Technology and Education
+        year: 2023
+        ref:
+          title: Real-Time Sound Source Localization in Robots Using Fly Ormia Ochracea Inspired MEMS Directional Microphone
+          authors: Ishfaque, Kim
+          year: 2023
+          doi: 10.1109/lsens.2022.3231595
+references:
+  - title: Mechanically coupled ears for directional hearing in the parasitoid fly Ormia ochracea
+    authors: Miles, Robert, Hoy
+    year: 1995
+    doi: 10.1121/1.413830
+  - title: Sound source localization by Ormia ochracea inspired low–noise piezoelectric MEMS directional microphone
+    authors: Rahaman, Kim
+    year: 2020
+    doi: 10.1038/s41598-020-66489-6
+  - title: An mm-sized biomimetic directional microphone array for sound source localization in three dimensions
+    authors: Rahaman, Kim
+    year: 2022
+    doi: 10.1038/s41378-022-00389-9
+tags: [sound-localization, microphone, mems, microrobots]
+relatedSlugs:
+  - bat-echolocation
+  - sand-scorpion-vibration-localization
+referencesVerified: true
+reviewed: false
+---

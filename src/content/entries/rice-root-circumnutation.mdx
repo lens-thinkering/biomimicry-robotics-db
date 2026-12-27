@@ -1,0 +1,65 @@
+---
+schemaVersion: 2
+slug: rice-root-circumnutation
+commonName: Rice
+scientificName: Oryza sativa
+organism: plant
+summary: Young rice roots swirl their tips in a slow spiral as they grow, which helps them slip past stones without sensing where the gaps are.
+explanation: >
+  The tip of a growing root often traces a slow corkscrew, a motion called
+  circumnutation. In a lab test, 77 percent of normal rice roots got through a
+  layer of wet gravel, compared with 48 percent of roots from a mutant that does
+  not swirl. A tip that keeps probing sideways tends to find a gap, while one
+  that only pushes straight gets stuck. In separate tests, metal probes were
+  pushed into soil that was moved in small circles to mimic the swirl. More
+  swirling lowered the force needed to push in.
+mechanisms:
+  - morphological-computation
+insights:
+  - subfield: control
+    principle: A constant blind swirl at the tip finds a way around obstacles without the grower knowing where they are.
+    roboticApplication: >
+      Robots that extend from the tip can burrow or search rubble. Adding a
+      simple side-to-side or circular tip motion helps them avoid jamming,
+      without having to sense obstacles in the dark.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The growing robot was tested among fixed obstacles, not in soil, and its
+      tip swung side to side, not in a full spiral. Separate probes have swirled
+      through real soil using up to a third less energy than pushing straight,
+      but only with the right swirl size and speed. The best settings found so
+      far are for slow probes, so they may not suit a fast robot. We found no
+      growing robot that does both jobs underground.
+    exampleSystems:
+      - name: Swirling soil-penetrating probe
+        org: Istituto Italiano di Tecnologia
+        year: 2017
+        ref:
+          title: An efficient soil penetration strategy for explorative robots inspired by plant root circumnutation movements
+          authors: Del Dottore, Mondini, Sadeghi, Mattoli, Mazzolai
+          year: 2017
+          doi: 10.1088/1748-3190/aa9998
+      - name: Tip-growing robophysical root
+        org: Georgia Institute of Technology and UC Santa Barbara
+        year: 2019
+        ref:
+          title: Nutation Aids Heterogeneous Substrate Exploration in a Robophysical Root
+          authors: Ozkan-Aydin, Murray-Cooper, Aydin, McCaskey, Naclerio, Hawkes, Goldman
+          year: 2019
+          doi: 10.1109/robosoft.2019.8722717
+references:
+  - title: Mechanism and function of root circumnutation
+    authors: Taylor, Lehner, McCaskey, Nirmal, Ozkan-Aydin, Murray-Cooper, Jain, Hawkes, Ronald, Goldman, Benfey
+    year: 2021
+    doi: 10.1073/pnas.2018940118
+  - title: Root Circumnutation Reduces Mechanical Resistance to Soil Penetration
+    authors: Leuther, Iseskog, Keller, Larsbo, Pandey, Colombi
+    year: 2024
+    doi: 10.1111/pce.15219
+tags: [tip-growth, burrowing, sensorless, search-and-rescue, vine-robot]
+relatedSlugs:
+  - slime-mold
+referencesVerified: true
+reviewed: false
+---

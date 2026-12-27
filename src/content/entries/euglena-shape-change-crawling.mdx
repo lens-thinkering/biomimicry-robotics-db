@@ -1,0 +1,79 @@
+---
+schemaVersion: 2
+slug: euglena-shape-change-crawling
+commonName: Euglena
+scientificName: Euglena gracilis
+organism: protist
+summary: When squeezed into tight spaces, this single cell stops swimming and crawls by passing a bulge along its body, bracing against whatever surrounds it.
+explanation: >
+  Euglena normally swims with a whip-like tail. In a gap too tight to swim, it
+  switches to crawling by rippling its whole body. Its skin is made of long
+  interlocking strips that slide past each other, so the cell can bulge and
+  narrow while keeping nearly the same volume. The bulge travels from tail to
+  head, which pushes the cell tail first, the opposite way to its normal
+  swimming. It pushes on the walls or, where the walls are slippery and the cell
+  plugs the channel, on the trapped fluid. Modelling suggests the cell does not
+  need to sense the walls to adjust. The springiness of its skin adapts the
+  motion on its own.
+mechanisms:
+  - undulation
+  - morphological-computation
+  - compliance
+insights:
+  - subfield: locomotion
+    principle: A constant-volume body that passes a bulge along its length can push against either solid walls or surrounding fluid.
+    roboticApplication: >
+      Soft robots made of a few fluid-filled chambers can move by shifting fluid
+      between them, a possible way through rubble, pipes or the body where
+      wheels and legs jam.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The robots are slow and depend on an external pump, and in a pipe the
+      robot had to switch to an inchworm-style gait. They change shape by
+      stretching rubber chambers, not by sliding strips in the skin, so they do
+      not get the self-adjusting gait that makes the cell robust in tight
+      spaces.
+    exampleSystems:
+      - name: EuMoBot
+        org: University of Bristol
+        year: 2018
+        ref:
+          title: "EuMoBot: replicating euglenoid movement in a soft robot"
+          authors: Digumarti, Conn, Rossiter
+          year: 2018
+          doi: 10.1098/rsif.2018.0301
+  - subfield: control
+    principle: An elastic, distributed motor system can change gait to suit its surroundings without dedicated touch feedback.
+    roboticApplication: >
+      A crawling robot skin whose stiffness and drive strength are tuned
+      together could adapt to pipe width with no wall sensors and no gait
+      switching. This is our reading of the biology; we found no robot built
+      this way.
+    maturity: concept
+    lineage: inspired
+    transferGap: >
+      The cell's skin is thought to be driven by molecular motors spread along
+      its strips, though these have not been identified. Engineers have made
+      sliding-strip surfaces inspired by this skin, but we found none with
+      motors spread throughout that adapts to its surroundings on its own.
+references:
+  - title: Pellicular Morphing Surfaces for Soft Robots
+    authors: Digumarti, Conn, Rossiter
+    year: 2019
+    doi: 10.1109/lra.2019.2901981
+  - title: Swimming Euglena respond to confinement with a behavioural change enabling effective crawling
+    authors: Noselli, Beran, Arroyo, DeSimone
+    year: 2019
+    doi: 10.1038/s41567-019-0425-8
+  - title: Euglenoid-Inspired Giant Shape Change for Highly Deformable Soft Robots
+    authors: Digumarti, Conn, Rossiter
+    year: 2017
+    doi: 10.1109/lra.2017.2726113
+tags: [metaboly, peristalsis, confined-spaces, soft-robot, single-cell]
+relatedSlugs:
+  - flagellated-bacterium
+  - slime-mold
+referencesVerified: true
+reviewed: false
+---

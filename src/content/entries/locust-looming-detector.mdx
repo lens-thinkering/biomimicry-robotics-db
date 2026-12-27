@@ -1,0 +1,73 @@
+---
+schemaVersion: 2
+slug: locust-looming-detector
+commonName: Locust
+scientificName: Locusta migratoria
+organism: animal
+summary: "One large nerve cell behind a locust's eye fires hardest when something is coming straight at it, which gives a very cheap collision alarm."
+explanation: >
+  Locusts need to react fast to anything rushing toward them. Behind each eye is
+  a large nerve cell that helps with this. It passes its alarm to a second cell
+  that carries it toward the legs and wings. It responds to many fast movements,
+  but most strongly to dark shapes coming straight at the eye, and least to
+  things moving away. The cell does not identify the object or measure its
+  distance. It only answers one question: is something about to hit me?
+mechanisms: []
+insights:
+  - subfield: control
+    principle: Watching how fast edges spread across the view is enough to warn of a collision, without recognising objects or measuring distance.
+    roboticApplication: >
+      Small robots and drones can run a locust-style detector on a tiny
+      processor and use it as a last-moment collision alarm. It has been run
+      onboard a small quadcopter indoors, where it triggered a dodge before
+      impact.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The flight tests we found were indoors. When a drone tilts or turns
+      quickly, the whole background moves and can set off a false alarm. One
+      detector gives no direction, but a later drone used four, one for each
+      part of its view, to choose which way to dodge. The detector does not say
+      what the object is or how far away it is, so it backs up a navigation
+      system and does not replace one.
+    exampleSystems:
+      - name: Locust-inspired quadcopter collision detector
+        org: University of Lincoln and Tsinghua University
+        year: 2018
+        ref:
+          title: A Bio-inspired Collision Detector for Small Quadcopter
+          authors: Zhao, Hu, Zhang, Wang, Yue
+          year: 2018
+          doi: 10.1109/ijcnn.2018.8489298
+      - name: Artificial collision-detecting neuron made from a light-sensitive switch
+        org: Shenzhen University and Beihang University
+        year: 2021
+        ref:
+          title: Memristor-based biomimetic compound eye for real-time collision detection
+          authors: Wang, Gong, Huang, Xing, Lv, Wang, Yang, Zhang, Zhou, Han
+          year: 2021
+          doi: 10.1038/s41467-021-26314-8
+      - name: Four-detector dodging quadcopter
+        org: University of Lincoln
+        year: 2019
+        ref:
+          title: An LGMD Based Competitive Collision Avoidance Strategy for UAV
+          authors: Zhao, Ma, Fu, Hu, Yue
+          year: 2019
+          doi: 10.1007/978-3-030-19823-7_6
+references:
+  - title: "Orthopteran DCMD neuron: a reevaluation of responses to moving objects. I. Selective responses to approaching objects"
+    authors: Rind, Simmons
+    year: 1992
+    doi: 10.1152/jn.1992.68.5.1654
+  - title: Collision detection in complex dynamic scenes using an LGMD-based visual neural network with feature enhancement
+    authors: Yue, Rind
+    year: 2006
+    doi: 10.1109/tnn.2006.873286
+tags: [collision-avoidance, looming, low-compute, drones]
+relatedSlugs:
+  - praying-mantis-motion-stereo
+  - fruit-fly-haltere
+referencesVerified: true
+reviewed: false
+---

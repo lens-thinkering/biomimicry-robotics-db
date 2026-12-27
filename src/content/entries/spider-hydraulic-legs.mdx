@@ -1,0 +1,71 @@
+---
+schemaVersion: 2
+slug: spider-hydraulic-legs
+commonName: Wolf spider
+scientificName: Lycosidae
+organism: animal
+summary: "Spiders have no muscles to straighten some leg joints, so they push them open with blood pressure, and even a dead spider's legs can be reopened with air."
+explanation: >
+  Most animals move a joint with two muscles that pull in opposite directions.
+  Spider legs have muscles that bend them inward, but the main joints are
+  straightened by pressure. The front part of the body squeezes fluid into the
+  legs, a bit like inflating a party blower. This is why dead spiders curl up.
+  With no pressure to push back, the legs fold in and stay there.
+mechanisms:
+  - gripping-grasping
+  - compliance
+insights:
+  - subfield: actuation
+    principle: If springs or passive tension close a joint and pressure opens it, one air line can work many joints and the grip holds without power.
+    roboticApplication: >
+      Small grippers can be built to rest closed and open only when pressure is
+      applied, so they keep hold if power is lost. Researchers showed the idea
+      by using a dead wolf spider as the gripper itself. It lifted objects up to
+      130 percent of its own weight.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      A real spider body wears out. The gripper worked for about two days before
+      it dried out. Wear began after about 700 openings, and cracks were seen at
+      a joint after 1,000. The grip is also very weak, at most about 0.35
+      millinewtons. Adding pressure can loosen it, but nothing can make it grip
+      harder. Engineered spider-style joints already exist and avoid these
+      problems. One uses fluid pressure and lifts over 100 times its own weight.
+      Others use electric fields to push liquid inside a thin pouch.
+    exampleSystems:
+      - name: Necrobotic gripper
+        org: Rice University
+        year: 2022
+        ref:
+          title: "Necrobotics: Biotic Materials as Ready-to-Use Actuators"
+          authors: Yap, Liu, Rajappan, Shimokusu, Preston
+          year: 2022
+          doi: 10.1002/advs.202201174
+      - name: Spider-origami fluid joint
+        org: Max Planck Institute for Intelligent Systems and ETH Zurich
+        year: 2021
+        ref:
+          title: "Spider Origami: Folding Principle of Jumping Spider Leg Joints for Bioinspired Fluidic Actuators"
+          authors: Göttler, Elflein, Siegwart, Sitti
+          year: 2021
+          doi: 10.1002/advs.202003890
+      - name: Spider-inspired electrohydraulic joint
+        org: University of Colorado Boulder
+        year: 2021
+        ref:
+          title: Spider-Inspired Electrohydraulic Actuators for Fast, Soft-Actuated Joints
+          authors: Kellaris, Rothemund, Zeng, Mitchell, Smith, Jayaram, Keplinger
+          year: 2021
+          doi: 10.1002/advs.202100916
+references:
+  - title: "Necrobotics: Biotic Materials as Ready-to-Use Actuators"
+    authors: Yap, Liu, Rajappan, Shimokusu, Preston
+    year: 2022
+    doi: 10.1002/advs.202201174
+tags: [necrobotics, hydraulic, normally-closed-gripper, biohybrid]
+relatedSlugs:
+  - octopus-arm
+  - venus-flytrap
+referencesVerified: true
+reviewed: false
+---

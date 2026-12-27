@@ -1,0 +1,88 @@
+---
+schemaVersion: 2
+slug: praying-mantis-motion-stereo
+commonName: Praying mantis
+scientificName: Sphodromantis lineola
+organism: animal
+summary: A mantis judges distance with two eyes by matching only what is changing, so it can place moving prey that is otherwise perfectly camouflaged.
+explanation: >
+  Our brains compare the pictures from both eyes in detail to work out depth.
+  Researchers fitted mantises with tiny 3D glasses and found a different method.
+  The insect ignores the details of each picture and compares only the places
+  where brightness is changing. There is no sign that it gets depth from a still
+  scene. But it can judge the distance of a moving target even when the two eyes
+  see patterns that do not match. People fail that test.
+mechanisms: []
+insights:
+  - subfield: sensing
+    principle: Two wide-view compound eyes that work together can track a moving object in three dimensions with little processing.
+    roboticApplication: >
+      Small drones could carry a pair of curved artificial compound eyes to
+      follow moving objects cheaply. A 2024 prototype copied the paired layout
+      of mantis eyes and tracked objects in 3D to within a few millimetres.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Each artificial eye has only 16 by 16 pixels, so it sees far less detail
+      than an ordinary camera. It copies the layout of mantis eyes, but the
+      paper's abstract, which is all we could read, does not say it uses the
+      mantis's method of matching only what changes. We found no test of it on a
+      flying or walking robot.
+    exampleSystems:
+      - name: Stereoscopic artificial compound eyes
+        org: University of Virginia
+        year: 2024
+        ref:
+          title: Stereoscopic artificial compound eyes for spatiotemporal perception in three-dimensional space
+          authors: Bae, Lee, Park, Mu, Baek, Sim, Shen, Lee
+          year: 2024
+          doi: 10.1126/scirobotics.adl3606
+  - subfield: sensing
+    principle: Matching where things change, instead of what they look like, makes two-eyed depth simpler and harder to fool.
+    roboticApplication: >
+      Small robots can find the distance of moving things without building a
+      full depth map. Event cameras, which report only changes in brightness,
+      already do something similar and have been paired for fast stereo depth.
+    maturity: lab-demo
+    lineage: analogous
+    transferGap: >
+      Event-camera stereo was developed from ideas about the eye's retina, not
+      from mantises. The mantis's own method seems to answer one question,
+      whether something is within reach, so it cannot replace a depth map for
+      navigation. On a moving robot everything in view changes at once. Drones
+      with event cameras can already separate moving objects from their own
+      motion, but that takes extra processing the mantis's simple method does
+      not include. The example system was tested on recordings from a flying
+      drone, not run live on one.
+    exampleSystems:
+      - name: Real-time event-camera stereo
+        org: University of Pennsylvania
+        year: 2018
+        ref:
+          title: Realtime Time Synchronized Event-Based Stereo
+          authors: Zhu, Chen, Daniilidis
+          year: 2018
+          doi: 10.1007/978-3-030-01231-1_27
+references:
+  - title: A Novel Form of Stereo Vision in the Praying Mantis
+    authors: Nityananda, Tarawneh, Henriksen, Umeton, Simmons, Read
+    year: 2018
+    doi: 10.1016/j.cub.2018.01.012
+  - title: A computational model of stereoscopic prey capture in praying mantises
+    authors: O'Keeffe, Yap, Llamas-Cornejo, Nityananda, Read
+    year: 2022
+    doi: 10.1371/journal.pcbi.1009666
+  - title: "Neuromorphic Stereo Vision: A Survey of Bio-Inspired Sensors and Algorithms"
+    authors: Steffen, Reichard, Weinland, Kaiser, Roennau, Dillmann
+    year: 2019
+    doi: 10.3389/fnbot.2019.00028
+  - title: Dynamic obstacle avoidance for quadrotors with event cameras
+    authors: Falanga, Kleber, Scaramuzza
+    year: 2020
+    doi: 10.1126/scirobotics.aaz9712
+tags: [stereo-vision, event-camera, motion-detection, low-compute]
+relatedSlugs:
+  - jumping-spider-defocus-depth
+referencesVerified: true
+reviewed: false
+---

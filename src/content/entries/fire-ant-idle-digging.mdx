@@ -1,0 +1,64 @@
+---
+schemaVersion: 2
+slug: fire-ant-idle-digging
+commonName: Fire ant
+scientificName: Solenopsis invicta
+organism: animal
+summary: Fire ants digging a narrow tunnel leave most of the work to a few and turn back when it is crowded, which stops the tunnel from jamming.
+explanation: >
+  A new fire ant tunnel is only wide enough for a few ants at once. If every ant
+  tried to dig, they would block each other. In one study, about 30 percent of
+  the ants did 70 percent of the digging, while the others mostly stayed idle.
+  Ants that met a jam sometimes just turned round and left. Both habits kept the
+  traffic moving. Computer models suggested that the group digs faster this way
+  than if everyone worked equally hard.
+mechanisms:
+  - decentralized-control
+insights:
+  - subfield: swarm-collective
+    principle: In a tight space, a group gets more done when most members hold back and anyone who meets a jam gives up and turns round.
+    roboticApplication: >
+      Teams of robots working in tunnels, narrow aisles or collapsed buildings
+      could be given uneven workloads and a rule to turn back when blocked. The
+      same researchers built digging robots and found that idling and turning
+      back also helped the robots avoid jams.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The tests used a handful of robots in one narrow channel, digging plastic
+      balls with magnets inside that clump like damp soil. With three robots,
+      having all of them dig hard worked best. Idling and turning back only paid
+      off when a fourth robot was added and the tunnel jammed. The best share of
+      idle robots depends on the width of the space and the size of the team. In
+      a 2022 follow-up, robots learned from their own collisions when to turn
+      back, and an uneven workload appeared by itself, but again only in a small
+      lab tunnel.
+    exampleSystems:
+      - name: Tunnel-digging robots
+        org: Georgia Institute of Technology
+        year: 2018
+        ref:
+          title: "Collective clog control: Optimizing traffic flow in confined biological and robophysical excavation"
+          authors: Aguilar, Monaenkova, Linevich, Savoie, Dutta, Kuan, Betterton, Goodisman, Goldman
+          year: 2018
+          doi: 10.1126/science.aan3891
+      - name: Digging robots that learn when to turn back
+        org: Georgia Institute of Technology
+        year: 2022
+        ref:
+          title: "Toward Task Capable Active Matter: Learning to Avoid Clogging in Confined Collectives via Collisions"
+          authors: Aina, Avinery, Kuan, Betterton, Goodisman, Goldman
+          year: 2022
+          doi: 10.3389/fphy.2022.735667
+references:
+  - title: "Collective clog control: Optimizing traffic flow in confined biological and robophysical excavation"
+    authors: Aguilar, Monaenkova, Linevich, Savoie, Dutta, Kuan, Betterton, Goodisman, Goldman
+    year: 2018
+    doi: 10.1126/science.aan3891
+tags: [traffic, congestion, excavation, idleness]
+relatedSlugs:
+  - ant-colony
+  - harvester-ant-foraging-feedback
+referencesVerified: true
+reviewed: false
+---

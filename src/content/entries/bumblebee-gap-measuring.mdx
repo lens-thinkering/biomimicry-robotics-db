@@ -1,0 +1,79 @@
+---
+schemaVersion: 2
+slug: bumblebee-gap-measuring
+commonName: Bumblebee
+scientificName: Bombus terrestris
+organism: animal
+summary: A bumblebee swings from side to side in front of a gap to judge it, then turns sideways if the gap is narrower than its own wings.
+explanation: >
+  Bumblebees of one species vary a lot in size, so the same gap can be easy for
+  one and tight for another. In tests, bees meeting a narrow gap first flew from
+  side to side in front of it. The authors think the bees judge the gap by how
+  fast its edges sweep across their eyes as they move. The tighter the gap was
+  for that bee's own wingspan, the longer it looked and the more it turned. In
+  extreme cases bees went through fully sideways.
+mechanisms: []
+insights:
+  - subfield: sensing
+    principle: Moving on purpose while looking makes the edges of a gap stand out, so one simple camera can be enough.
+    roboticApplication: >
+      Small drones can find openings without a map or a depth sensor. GapFlyt, a
+      drone with a single camera, moves and compares pictures, because the edges
+      of a gap shift more than the scene behind it. It flew through unknown gaps
+      of different shapes in 85 percent of trials at up to 2.5 metres per
+      second, with as little as 5 centimetres to spare.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      In the main flights the walls were covered with newspaper to give the
+      camera something to see. Extra tests found gaps in leaves, cloth and
+      nearly plain walls, but the drone still needed some marks near the gap to
+      follow it. Blank walls, glass and poor light would be harder. The work
+      drew on fruit flies and on flying insects and birds in general, not on
+      bumblebees, and came out before the bumblebee study.
+    exampleSystems:
+      - name: GapFlyt
+        org: University of Maryland
+        year: 2018
+        ref:
+          title: "GapFlyt: Active Vision Based Minimalist Structure-Less Gap Detection For Quadrotor Flight"
+          authors: Sanket, Singh, Ganguly, Fermuller, Aloimonos
+          year: 2018
+          doi: 10.1109/lra.2018.2843445
+  - subfield: control
+    principle: Judging a gap against your own size and shape, not in metres, tells you directly whether to go straight, turn or stay out.
+    roboticApplication: >
+      A robot could learn what it can fit through in terms of its own body, and
+      update that when it carries a load or loses a part. Pieces of this exist.
+      In a 2023 simulation, robots learned to tell by touch whether their own
+      bodies would fit through an opening. In 2022 a real robot arm learned a
+      model of the space its body fills and could detect damage to itself.
+      Joining the two in a flying robot is our suggestion, drawn from the bee
+      study.
+    maturity: concept
+    lineage: analogous
+    transferGap: >
+      Some research drones can already tilt through a narrow gap when its size
+      and position are known. We found no drone that senses a change in its own
+      shape and then judges gaps differently. Bees also survive light bumps with
+      the edge of a gap, while many drones do not.
+references:
+  - title: Bumblebees perceive the spatial layout of their environment in relation to their body size and form to minimize inflight collisions
+    authors: Ravi, Siesenop, Bertrand, Li, Doussot, Warren, Combes, Egelhaaf
+    year: 2020
+    doi: 10.1073/pnas.2016872117
+  - title: Morphology Choice Affects the Evolution of Affordance Detection in Robots
+    authors: Pigozzi, Woodman, Medvet, Kramer-Bottiglio, Bongard
+    year: 2023
+    doi: 10.1145/3583131.3590505
+  - title: Fully body visual self-modeling of robot morphologies
+    authors: Chen, Kwiatkowski, Vondrick, Lipson
+    year: 2022
+    doi: 10.1126/scirobotics.abn1944
+tags: [active-vision, drones, narrow-gaps, body-size]
+relatedSlugs:
+  - praying-mantis-motion-stereo
+  - wasp-wing-crumple-hinge
+referencesVerified: true
+reviewed: false
+---

@@ -1,0 +1,61 @@
+---
+schemaVersion: 2
+slug: jumping-spider-defocus-depth
+commonName: Jumping spider
+scientificName: Hasarius adansoni
+organism: animal
+summary: A jumping spider appears to judge distance from blur, comparing a sharp and an out-of-focus image on stacked layers inside one eye.
+explanation: >
+  Jumping spiders must judge a leap accurately, with a brain about the size of a
+  poppy seed. Their main eyes have four light-sensing layers stacked in depth.
+  Green light is in focus on the deepest layer, yet the next layer up also
+  detects green, so it always sees a blurred copy. How blurred it is depends on
+  how far away the object is. Under red light, which changes the blur, the
+  spiders jumped about 10 percent short.
+mechanisms:
+  - morphological-computation
+insights:
+  - subfield: sensing
+    principle: Comparing two images of the same scene with different focus gives distance from one eye with very little computation.
+    roboticApplication: >
+      A tiny camera with a patterned flat lens can form two differently focused
+      images side by side in one shot. Turning them into a depth map takes
+      little computing, which suits robots too small for stereo cameras or laser
+      scanners.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The flat-lens prototype covered only about 10 centimetres and worked in a
+      narrow band of green light, so most of the available light was thrown
+      away. A 2026 camera using the same idea covers about half a metre on under
+      1 watt, but uses ordinary lenses and is still power hungry for an
+      insect-sized robot. Blur needs visible texture to compare, so blank walls
+      give no reading. We found no test on a moving robot.
+    exampleSystems:
+      - name: Metalens depth sensor
+        org: Harvard University
+        year: 2019
+        ref:
+          title: Compact single-shot metalens depth sensors inspired by eyes of jumping spiders
+          authors: Guo, Shi, Huang, Alexander, Qiu, Capasso, Zickler
+          year: 2019
+          doi: 10.1073/pnas.1912154116
+      - name: SpiderCam
+        org: Northwestern University, Georgia Institute of Technology and Purdue University
+        year: 2026
+        ref:
+          title: "SpiderCam: Low-Power Snapshot Depth from Differential Defocus"
+          authors: Ferreira, Li, Mamish, Hester, Sangar, Guo, Alexander
+          year: 2026
+          doi: 10.1109/cvpr54509.2026.03887
+references:
+  - title: Depth Perception from Image Defocus in a Jumping Spider
+    authors: Nagata, Koyanagi, Tsukamoto, Saeki, Isono, Shichida, Tokunaga, Kinoshita, Arikawa, Terakita
+    year: 2012
+    doi: 10.1126/science.1211667
+tags: [depth-from-defocus, metalens, monocular-depth, microrobots]
+relatedSlugs:
+  - cuttlefish
+referencesVerified: true
+reviewed: false
+---

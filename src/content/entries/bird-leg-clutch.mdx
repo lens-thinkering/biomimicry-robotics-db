@@ -1,0 +1,58 @@
+---
+schemaVersion: 2
+slug: bird-leg-clutch
+commonName: Emu and other running birds
+organism: animal
+summary: "A running bird's leg locks itself when the foot lands and folds itself when it lifts, using linked tendons and not constant brain control."
+explanation: >
+  Long tendons in a bird's leg cross several joints, from above the ankle down
+  to the toes. When the foot lands, the toes bend, the tendon tightens and the
+  whole leg becomes a springy strut. When the foot lifts off, the tendon
+  slackens and the leg folds out of the way. The switch is built into the leg,
+  so the bird does not have to time each joint separately.
+mechanisms:
+  - elastic-energy-storage
+  - latching
+  - morphological-computation
+insights:
+  - subfield: actuation
+    principle: One tendon that links foot and leg can switch the leg between a stiff spring and a loose swing with no motor doing the switching.
+    roboticApplication: >
+      Two-legged robots can use a tendon that tightens when the foot lands, so
+      the leg carries weight with little motor effort and simple control.
+      BirdBot moves with gaits similar to walking and running, using four motors
+      and no sensors telling it when each foot lands.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      BirdBot was tested on a treadmill and needs a harness for balance. It
+      moves forwards and backwards but not sideways, so it does not balance
+      freely like a real bird. We did not find tests of turning or getting up.
+      The clutch is also a walking trick. When the same group built a paddling
+      leg, clutching made almost no difference, although another bird-style
+      tendon link roughly doubled its efficiency.
+    exampleSystems:
+      - name: BirdBot
+        org: Max Planck Institute for Intelligent Systems
+        year: 2022
+        ref:
+          title: BirdBot achieves energy-efficient gait with minimal control using avian-inspired leg clutching
+          authors: Badri-Spröwitz, Aghamaleki Sarvestani, Sitti, Daley
+          year: 2022
+          doi: 10.1126/scirobotics.abg4055
+references:
+  - title: "Understanding the agility of running birds: Sensorimotor and mechanical factors in avian bipedal locomotion"
+    authors: Daley
+    year: 2018
+    doi: 10.1093/icb/icy058
+  - title: Bird-Inspired Tendon Coupling Improves Paddling Efficiency by Shortening Phase Transition Times
+    authors: Lin, Guo, Badri-Spröwitz
+    year: 2025
+    doi: 10.1109/icra55743.2025.11128691
+tags: [legged-robots, tendon, passive-clutch, energy-efficiency]
+relatedSlugs:
+  - kangaroo
+  - raptor-talon
+referencesVerified: true
+reviewed: false
+---

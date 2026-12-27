@@ -1,0 +1,54 @@
+---
+schemaVersion: 2
+slug: dung-beetle-milky-way-compass
+commonName: Nocturnal dung beetle
+scientificName: Scarabaeus satyrus
+organism: animal
+summary: On moonless nights this beetle rolls its dung ball in a straight line by the glow of the Milky Way, comparing how bright one part is with another.
+explanation: >
+  A dung beetle has to roll its prize away quickly in a straight line, before a
+  rival steals it. Its small eyes see too poorly in the dark to pick out most
+  individual stars. The Milky Way is different, since it is a broad band of
+  light that is brighter at one end. Laboratory tests suggest the beetle
+  compares the brightness of different parts of that band to hold its heading.
+mechanisms: []
+insights:
+  - subfield: sensing
+    principle: A large, dim, blurry landmark can still give a usable heading when the viewer is too small, shaky or poorly sighted to pick out single stars.
+    roboticApplication: >
+      Night-flying drones and field robots could take a compass heading from the
+      Milky Way as a backup where satellite positioning and magnetic compasses
+      fail. A vision method based on this idea held its accuracy when images
+      were blurred by movement.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The method was tested on computer-made images and on photos taken from the
+      roof of a moving car. We found no robot or drone that steers by it. Cloud
+      hides the Milky Way, and moonlight and city glow make it harder to pick
+      out, though newer software copes better. It gives direction, not position,
+      and the sky turns through the night, so longer trips need a clock to
+      correct for it.
+references:
+  - title: Dung Beetles Use the Milky Way for Orientation
+    authors: Dacke, Baird, Byrne, Scholtz, Warrant
+    year: 2013
+    doi: 10.1016/j.cub.2012.12.034
+  - title: "Stellar performance: mechanisms underlying Milky Way orientation in dung beetles"
+    authors: Foster, El Jundi, Smolka, Khaldy, Nilsson, Byrne, Dacke
+    year: 2017
+    doi: 10.1098/rstb.2016.0079
+  - title: Computer Vision Techniques Demonstrate Robust Orientation Measurement of the Milky Way Despite Image Motion
+    authors: Tao, Perera, Teague, McIntyre, Warrant, Chahl
+    year: 2024
+    doi: 10.3390/biomimetics9070375
+  - title: A Deep Learning Biomimetic Milky Way Compass
+    authors: Tao, Lucas, Perera, Teague, McIntyre, Ogunwa, Warrant, Chahl
+    year: 2024
+    doi: 10.3390/biomimetics9100620
+tags: [navigation, celestial-compass, gps-denied, low-light]
+relatedSlugs:
+  - silkmoth
+referencesVerified: true
+reviewed: false
+---

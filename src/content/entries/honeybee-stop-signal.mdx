@@ -1,0 +1,60 @@
+---
+schemaVersion: 2
+slug: honeybee-stop-signal
+commonName: Honeybee
+scientificName: Apis mellifera
+organism: collective
+summary: Scout bees silence dancers for rival nest sites with a stop signal, which models suggest keeps a swarm from getting stuck between two equally good homes.
+explanation: >
+  The waggle dance is famous for saying "go here". Less known is the signal that
+  says "stop". When a swarm is choosing a new home, scouts who favour one site
+  give stop signals to bees dancing for a different one, which makes them quit
+  dancing. This cross-inhibition matters most when two sites are equally good.
+  In a mathematical model, a swarm without it can stay split. With it, one side
+  wins. Models of decision-making in brains use the same kind of mutual
+  suppression.
+mechanisms:
+  - decentralized-control
+  - social-signaling
+insights:
+  - subfield: swarm-collective
+    principle: Suppressing rival options, not only promoting your own, lets a group break ties and settle on one choice.
+    roboticApplication: >
+      Very simple robots can agree on the best of several options with one rule.
+      A robot that hears a conflicting opinion becomes undecided instead of
+      switching sides. In models, simulations and a small set of robot trials,
+      swarms using this rule stayed fast and cohesive when outside influences
+      skewed opinions, while copying-based swarms often stalled.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The robot trials used 50 coin-sized robots on a one-metre smart floor that
+      broadcast information about each option to them. Real tasks need onboard
+      sensors that can judge real options. Another robot study reached agreement
+      with no stop signal at all, so cross-inhibition is one route, not the only
+      one.
+    exampleSystems:
+      - name: Kilobot swarm with cross-inhibition
+        org: Université Libre de Bruxelles
+        year: 2026
+        ref:
+          title: Bio-inspired decision making in robot swarms under biases
+          authors: Zakir, Carletti, Dorigo, Reina
+          year: 2026
+          doi: 10.1038/s41467-026-76408-4
+references:
+  - title: Honeybee-like collective decision making in a kilobot swarm
+    authors: March-Pons, Múgica, Ferrero, Miguel
+    year: 2024
+    doi: 10.1103/physrevresearch.6.033149
+  - title: Stop Signals Provide Cross Inhibition in Collective Decision-Making by Honeybee Swarms
+    authors: Seeley, Visscher, Schlegel, Hogan, Franks, Marshall
+    year: 2012
+    doi: 10.1126/science.1210361
+tags: [cross-inhibition, best-of-n, consensus, nest-site-selection]
+relatedSlugs:
+  - honeybee-waggle
+  - ant-colony
+referencesVerified: true
+reviewed: false
+---

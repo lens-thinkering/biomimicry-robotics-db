@@ -1,0 +1,75 @@
+---
+schemaVersion: 2
+slug: insect-stretch-activated-flight
+commonName: Tobacco hawkmoth and other flying insects
+scientificName: Manduca sexta
+organism: animal
+summary: Many insects beat their wings faster than their nerves could trigger each beat, because their flight muscles pull back automatically when stretched.
+explanation: >
+  A fly's wings beat too fast for a nerve signal to trigger every stroke.
+  Instead, its flight muscles have a trick. When one muscle is stretched, it
+  pulls back slightly later. Two opposing muscles that stretch each other
+  therefore keep the wings beating on their own, and the nerves only keep the
+  system switched on. Hawkmoths do use one nerve signal per stroke, yet their
+  muscle still shows this delayed pull, too weakly to drive the wings by itself.
+  That hints the two styles of flight are two ends of one range, not separate
+  designs.
+mechanisms:
+  - flapping-flight
+  - elastic-energy-storage
+insights:
+  - subfield: actuation
+    principle: An actuator that pulls back a moment after being stretched can start and sustain its own rhythm, if the delay and strength suit the wing.
+    roboticApplication: >
+      Tiny flapping robots can drive their wings from feedback on wing speed
+      instead of a fixed drive signal. The wingbeat then finds its own frequency
+      as the wing or load changes.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The delayed pull is still computed, not built into the actuator. In the
+      insect-scale tests, a sensor, a computer and an amplifier off the robot
+      drove a wing fixed to a bench. A 2026 preprint reports a 5-gram robot that
+      flies this way, but a computer still works out the delay and controls it
+      through thin wires. We found no artificial muscle with this delayed pull
+      built in. A different design, not based on insect muscle, flaps by itself
+      between charged plates on a steady voltage, and a 5-centimetre version has
+      flown untethered.
+    exampleSystems:
+      - name: Self-excited robobee-style wing
+        org: Georgia Institute of Technology and UC San Diego
+        year: 2023
+        ref:
+          title: Bridging two insect flight modes in evolution, physiology and robophysics
+          authors: Gau, Lynch, Aiello, Wold, Gravish, Sponberg
+          year: 2023
+          doi: 10.1038/s41586-023-06606-3
+      - name: Autonomously actuated flapping wing
+        org: UC San Diego
+        year: 2022
+        ref:
+          title: Autonomous Actuation of Flapping Wing Robots Inspired by Asynchronous Insect Muscle
+          authors: Lynch, Gau, Sponberg, Gravish
+          year: 2022
+          doi: 10.1109/icra46639.2022.9812028
+references:
+  - title: Bridging two insect flight modes in evolution, physiology and robophysics
+    authors: Gau, Lynch, Aiello, Wold, Gravish, Sponberg
+    year: 2023
+    doi: 10.1038/s41586-023-06606-3
+  - title: Untethered Flight of a 5 cm Micro Vehicle Powered by an Onboard Capacitor
+    authors: Yun, Zhou, Wang, Bao, Zhou
+    year: 2025
+    doi: 10.3390/engproc2024080008
+  - title: Self-excited actuation enables adaptive and resilient flapping-wing flight
+    authors: Yang, Wold, Liu, Lynch, Zhou, Jankauski, Sponberg, Gravish
+    year: 2026
+    url: https://arxiv.org/abs/2609.19480
+tags: [asynchronous-muscle, self-excited-oscillation, micro-air-vehicle, resonance]
+relatedSlugs:
+  - fruit-fly-haltere
+  - hummingbird
+  - skeletal-muscle
+referencesVerified: true
+reviewed: false
+---

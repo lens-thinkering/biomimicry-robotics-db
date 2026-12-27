@@ -1,0 +1,81 @@
+---
+schemaVersion: 2
+slug: rock-ant-tandem-running
+commonName: Rock ant
+scientificName: Temnothorax albipennis
+organism: animal
+summary: One ant leads another to food or a new nest and moves on only when the follower taps it, so the pupil sets the pace of the lesson.
+explanation: >
+  The leader knows the way and the follower does not. They walk as a pair. The
+  follower often stops to look around and learn landmarks, and the leader waits.
+  When the follower is ready, it taps the leader with its antennae and they move
+  on. This is slower than carrying the follower there, but afterwards the
+  follower knows the route and can lead others. Researchers have described it as
+  teaching.
+mechanisms:
+  - social-signaling
+insights:
+  - subfield: swarm-collective
+    principle: Leading one follower at its own pace is slow, but it creates another member who knows the way.
+    roboticApplication: >
+      A robot that has found something useful could lead another to it in
+      person, without a shared map or long-range radio. In a small 2026 test
+      with real 3-centimetre robots, led pairs tended to find the target sooner
+      than robots searching alone, mostly in the largest arena. The difference
+      was not statistically significant in the direct trials, only after the
+      same runs were recombined.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The leader robot followed one to three fixed beacon robots across an arena
+      about 30 centimetres long, and the robots it was compared with wandered at
+      random. Neither robot in the pair learned the route, so the ant's main
+      benefit, a follower who can lead others, has not been tested. In computer
+      simulation the trend went the other way, so results from simulation alone
+      should be treated with care. If robots can share a map by radio, sending
+      the location is much faster than walking there together.
+    exampleSystems:
+      - name: Kilobot tandem pairs
+        org: University of Aberdeen
+        year: 2026
+        ref:
+          title: Comparing simulation and physical kilobots performance in two ant-inspired foraging behaviours
+          authors: Ellis, Kelly, Caravaggio, Young, Manfredini, Giannaccini
+          year: 2026
+          doi: 10.3389/frobt.2026.1828495
+  - subfield: human-robot-interaction
+    principle: A guide that waits for a signal from the learner lets the learner build their own memory of the route.
+    roboticApplication: >
+      Robots that show people around could wait until the person signals they
+      are ready, so that the person can find the way alone next time. Guide
+      robots that stop and wait for a person who falls behind have been built,
+      but not from ants. Using the ant's rule to help people learn a route is
+      our suggestion.
+    maturity: concept
+    lineage: analogous
+    transferGap: >
+      Existing guide robots wait so as not to lose the person, not to teach the
+      route. We found no test of whether people led by a robot remember a route
+      better when they control the pauses. People in a hurry may only want to
+      arrive.
+references:
+  - title: Teaching in tandem-running ants
+    authors: Franks, Richardson
+    year: 2006
+    doi: 10.1038/439153a
+  - title: Robotic communication with ants
+    authors: Franks, Podesta, Jarvis, Worley, Sendova-Franks
+    year: 2022
+    doi: 10.1242/jeb.244106
+  - title: An Adaptive and Proactive Human-Aware Robot Guide
+    authors: Fiore, Khambhaita, Milliez, Alami
+    year: 2015
+    doi: 10.1007/978-3-319-25554-5_20
+tags: [teaching, recruitment, guiding, route-learning]
+relatedSlugs:
+  - desert-ant-path-integration
+  - honeyguide-human-guiding
+  - honeybee-waggle
+referencesVerified: true
+reviewed: false
+---

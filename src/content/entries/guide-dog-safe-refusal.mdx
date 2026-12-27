@@ -1,0 +1,89 @@
+---
+schemaVersion: 2
+slug: guide-dog-safe-refusal
+commonName: Guide dog
+scientificName: Canis familiaris
+organism: animal
+summary: Guide dogs are trained to obey, and also to refuse a command that would put their handler in danger, such as stepping in front of a car.
+explanation: >
+  A person with a guide dog decides where to go, and the dog handles how to get
+  there safely. If the handler says "forward" when it is not safe, the dog is
+  taught to stay put or insist on another way. Trainers call this intelligent
+  disobedience. It works because the refusal is rare and clear, and is always
+  about safety. The handler then checks what is wrong and makes the next
+  decision.
+mechanisms:
+  - social-signaling
+insights:
+  - subfield: human-robot-interaction
+    principle: A helper is more useful when it can refuse an unsafe order in a clear way, then hand the decision back to the person.
+    roboticApplication: >
+      Robot guides and assistants can be designed to stop, show why and wait,
+      instead of following every command. Japan's MELDOG guide robot, begun in
+      1977, was designed to stop obeying and warn its user when it detected
+      danger. Separately, a small humanoid robot told to walk off a ledge said
+      there was no support ahead, and went on only after the person promised to
+      catch it.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      We found no test in which a robot openly refused an unsafe command from a
+      blind user. The humanoid robot was not modelled on guide dogs, and its
+      demonstration covered a few scripted situations. A robot has to be right
+      about the danger. If it refuses too often, people will stop trusting it or
+      switch the feature off. It is also unclear who is responsible when a robot
+      refuses wrongly, or fails to refuse.
+    exampleSystems:
+      - name: Command-rejecting humanoid robot
+        org: Tufts University
+        year: 2015
+        ref:
+          title: "\"Sorry, I Can't Do That\": Developing Mechanisms to Appropriately Reject Directives in Human-Robot Interactions"
+          authors: Briggs, Scheutz
+          year: 2015
+          url: https://cdn.aaai.org/ocs/11709/11709-51307-1-PB.pdf
+      - name: MELDOG guide robot
+        org: Mechanical Engineering Laboratory, Japan
+        year: 1985
+        ref:
+          title: Electrocutaneous Communication in a Guide Dog Robot (MELDOG)
+          authors: Tachi, Tanie, Komoriya, Abe
+          year: 1985
+          doi: 10.1109/tbme.1985.325561
+  - subfield: human-robot-interaction
+    principle: The person chooses the destination and the guide handles the immediate path, so each does what it does best.
+    roboticApplication: >
+      Four-legged robot guides can learn a route when a sighted person steers
+      them along it by remote control, then lead a blind person along it. A
+      system designed from interviews with guide dog handlers and trainers
+      followed outdoor routes of up to about two kilometres using a single
+      camera.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      This system has no separate planner for avoiding obstacles, which is a
+      central part of a guide dog's work. In user tests people had to step in
+      six times over 4.9 kilometres. One guide dog trainer said the robot gives
+      fewer body cues than a dog does. It also has to be shown each route first.
+    exampleSystems:
+      - name: GuideNav
+        org: University of Massachusetts Amherst
+        year: 2026
+        ref:
+          title: "GuideNav: User-Informed Development of a Vision-Only Robotic Navigation Assistant for Blind Travelers"
+          authors: Hwang, Yang, Monon, Giudice, Lee, Biswas, Kim
+          year: 2026
+          doi: 10.1145/3757279.3785625
+references:
+  - title: "The Seeing-Eye Robot Grand Challenge: Rethinking Automated Care"
+    authors: Mirsky, Stone
+    year: 2021
+    doi: 10.65109/sqki6856
+tags: [intelligent-disobedience, assistive-robots, trust, navigation]
+relatedSlugs:
+  - dog
+  - horse-rider-communication
+  - honeyguide-human-guiding
+referencesVerified: true
+reviewed: false
+---

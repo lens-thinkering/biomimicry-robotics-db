@@ -1,0 +1,77 @@
+---
+schemaVersion: 2
+slug: bacterial-spore-evaporation-engine
+commonName: Hay bacillus spores
+scientificName: Bacillus subtilis
+organism: microbe
+summary: Dormant bacterial spores swell in damp air and shrink in dry air, hard enough to drive small engines powered only by evaporating water.
+explanation: >
+  When food runs out, this soil bacterium packs itself into a tough, dormant
+  spore. The spore is not alive in any active sense, but it still takes in
+  moisture from the air and releases it again. Water squeezed into its tiny
+  spaces pushes with great force, so the spore visibly swells and shrinks.
+  Researchers coated thin plastic strips with spores. The strips lengthen in
+  damp air and shorten in dry air, much like a muscle, and still worked almost
+  as well after a million cycles.
+mechanisms:
+  - hygromorphic-actuation
+  - energy-harvesting
+insights:
+  - subfield: energy
+    principle: Water held in tiny spaces turns small changes in humidity into strong mechanical pushing and pulling.
+    roboticApplication: >
+      Machines that sit on water or damp ground could draw slow, steady power
+      from evaporation. Spore-coated strips have run a small generator floating
+      on gently warmed water, enough to flash small lights, and moved a 100-gram
+      toy car, with no battery.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The generator averaged only about two millionths of a watt, because water
+      has to move in and out of the material. The engines need a wet side and a
+      dry side, so they stop in saturated air or when the water runs out. The
+      car was a rolling demonstration, with no sensing or control.
+    exampleSystems:
+      - name: Evaporation-driven car and floating generator
+        org: Columbia University
+        year: 2015
+        ref:
+          title: Scaling up nanoscale water-driven energy conversion into evaporation-driven engines and generators
+          authors: Chen, Goodnight, Gao, Cavusoglu, Sabharwal, DeLay, Driks, Sahin
+          year: 2015
+          doi: 10.1038/ncomms8346
+  - subfield: actuation
+    principle: The stiff wall material of the bacterium changes size with humidity and packs a lot of work into little mass.
+    roboticApplication: >
+      Cell wall material taken from the bacterium can be mixed with glue and
+      coated onto thin films that bend or pull when the air changes. In the lab,
+      a small gripper made this way lifted a pencil, using a supply of damp and
+      dry air instead of motors.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The strongest results come from tiny samples of the pure wall material,
+      and practical mixtures with glue deliver less. Moving on command means
+      controlling the humidity around each muscle, which is harder than
+      switching a current.
+    exampleSystems:
+      - name: Peptidoglycan gripper and linear actuators
+        org: City University of New York
+        year: 2022
+        ref:
+          title: High Energy and Power Density Peptidoglycan Muscles through Super-Viscous Nanoconfined Water
+          authors: Wang, Liu, Lao, Zhang, Abzalimov, Wang, Chen
+          year: 2022
+          doi: 10.1002/advs.202104697
+references:
+  - title: Scaling up nanoscale water-driven energy conversion into evaporation-driven engines and generators
+    authors: Chen, Goodnight, Gao, Cavusoglu, Sabharwal, DeLay, Driks, Sahin
+    year: 2015
+    doi: 10.1038/ncomms8346
+tags: [evaporation, humidity, artificial-muscle, battery-free]
+relatedSlugs:
+  - pinecone
+  - skeletal-muscle
+referencesVerified: true
+reviewed: false
+---

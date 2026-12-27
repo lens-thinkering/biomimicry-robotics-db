@@ -1,0 +1,62 @@
+---
+schemaVersion: 2
+slug: nematode-kink-jumping
+commonName: Insect-hunting nematode
+scientificName: Steinernema carpocapsae
+organism: animal
+summary: A legless worm thinner than a hair bends into a loop until its body kinks, then springs open to jump about 20 body lengths high.
+explanation: >
+  This soil worm leaps at passing insects without any legs. It curls into a loop
+  shaped like the letter alpha, and a thin film of water holds the crossing
+  point shut. As the loop tightens, the body kinks, like a bent drinking straw.
+  A kink is usually a failure, but here it lets weak muscles store more elastic
+  energy. When the bending force beats the water film, the loop snaps open in a
+  tiny fraction of a millisecond. Shifting its head and weight lets the worm
+  jump forward or backward.
+mechanisms:
+  - jumping
+  - elastic-energy-storage
+  - snap-buckling
+  - latching
+insights:
+  - subfield: locomotion
+    principle: A reversible kink in a slender elastic body stores extra bending energy, and shifting the body's weight sets the jump direction.
+    roboticApplication: >
+      Limbless soft models, bent past the point of kinking and released by
+      researchers, have jumped forward, backward and off sand. Future robots
+      could use the same trick with very few parts.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The published soft jumper is a physical model for studying the jump, not a
+      self-contained robot. It still needs onboard power, a way to bend itself
+      back into the loop, and a latch that resets. Its direction was set by
+      attaching a head bent beforehand. A different legless soft robot already
+      jumps repeatedly and steers, but it needs a tether and does not use a
+      kink. The worm's water-film latch only works at tiny sizes, where surface
+      tension can hold back the spring.
+    exampleSystems:
+      - name: SoftJM soft jumping model
+        org: Georgia Institute of Technology
+        year: 2025
+        ref:
+          title: Reversible kink instability drives ultrafast jumping in nematodes and soft robots
+          authors: Kumar, Tiwari, Ortega-Jimenez, Dillman, He, Hu, Bhamla
+          year: 2025
+          doi: 10.1126/scirobotics.adq3121
+references:
+  - title: Reversible kink instability drives ultrafast jumping in nematodes and soft robots
+    authors: Kumar, Tiwari, Ortega-Jimenez, Dillman, He, Hu, Bhamla
+    year: 2025
+    doi: 10.1126/scirobotics.adq3121
+  - title: Legless soft robots capable of rapid, continuous, and steered jumping
+    authors: Chen, Yuan, Guo, Bai, Zhu, Liu, Pu, Xin, Peng, Luo, Wen, Sun
+    year: 2021
+    doi: 10.1038/s41467-021-27265-w
+tags: [limbless, capillary-latch, soft-robot, ultrafast-motion]
+relatedSlugs:
+  - kangaroo
+  - venus-flytrap
+referencesVerified: true
+reviewed: false
+---

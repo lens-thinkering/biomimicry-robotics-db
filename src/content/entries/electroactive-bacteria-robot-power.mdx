@@ -1,0 +1,78 @@
+---
+schemaVersion: 2
+slug: electroactive-bacteria-robot-power
+commonName: Electricity-making bacteria
+scientificName: Geobacter and Shewanella
+organism: microbe
+summary: Some bacteria breathe by passing electrons to solid metal, and robots have used that to turn dirty water and dead flies into electricity.
+explanation: >
+  Animals and many microbes finish breaking down food by handing electrons to
+  oxygen. Some bacteria can hand them to solid minerals outside the cell
+  instead. If the solid is an electrode, the result is an electric current. A
+  device that does this is called a microbial fuel cell. It can run on organic
+  waste such as sludge or dead insects, but it makes very little power for its
+  size. Geobacter and Shewanella are the best-studied examples. One early robot,
+  EcoBot-II, ran on mixed bacteria from sewage sludge, not on pure cultures of
+  these two.
+mechanisms:
+  - energy-harvesting
+insights:
+  - subfield: energy
+    principle: Bacteria that pass electrons to an electrode turn scattered organic matter directly into electric current.
+    roboticApplication: >
+      A robot can carry microbial fuel cells as an artificial stomach and refuel
+      itself from the pond, sludge or waste it works in, instead of returning to
+      a charger.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Power is the limit. These robots mostly sit still, storing energy until
+      there is enough for a short burst of action. Bigger stacks add weight and
+      plumbing, the bacteria need steady feeding and mild temperatures, and
+      leftover waste has to be cleared out. A later robot, EcoBot-III, fed
+      itself, dumped its own waste and ran for seven days before a mechanical
+      fault, but only inside a prepared enclosure. Row-bot's energy supply and
+      swimming were demonstrated separately. A 2024 robot that moves on the
+      water surface uses a tough, spore-forming bacterium to make its fuel cell
+      last longer, though it is a different species from the two named here.
+    exampleSystems:
+      - name: EcoBot-II
+        org: University of the West of England
+        year: 2005
+        ref:
+          title: "EcoBot-II: An Artificial Agent with a Natural Metabolism"
+          authors: Ieropoulos, Melhuish, Greenman, Horsfield
+          year: 2005
+          doi: 10.5772/5777
+      - name: Row-bot
+        org: University of Bristol and University of the West of England
+        year: 2015
+        ref:
+          title: "Row-bot: An energetically autonomous artificial water boatman"
+          authors: Philamore, Rossiter, Stinchcombe, Ieropoulos
+          year: 2015
+          doi: 10.1109/iros.2015.7353924
+references:
+  - title: Biofilm Biology and Engineering of Geobacter and Shewanella spp. for Energy Applications
+    authors: Hu, Wang, Han, Shan, Li, Shi
+    year: 2021
+    doi: 10.3389/fbioe.2021.786416
+  - title: Microbial fuel cells powering robots and beyond; historical perspective and future directions
+    authors: Ieropoulos, Zertuche Moreno
+    year: 2025
+    doi: 10.1016/j.bioelechem.2025.109010
+  - title: "EcoBot-III: a robot with guts"
+    authors: Ieropoulos, Greenman, Melhuish, Horsfield
+    year: 2010
+    url: https://uwe-repository.worktribe.com/output/976130
+  - title: "Revolutionizing Aquatic Robotics: Advanced Biomimetic Strategies for Self-Powered Mobility Across Water Surfaces"
+    authors: Elhadad, Gao, Choi
+    year: 2024
+    doi: 10.1002/admt.202400426
+tags: [microbial-fuel-cell, energy-autonomy, foraging-robots, water-monitoring]
+relatedSlugs:
+  - electric-eel
+  - leaf-photosynthesis
+referencesVerified: false
+reviewed: false
+---

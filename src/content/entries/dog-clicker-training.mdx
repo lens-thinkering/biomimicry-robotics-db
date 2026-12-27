@@ -1,0 +1,65 @@
+---
+schemaVersion: 2
+slug: dog-clicker-training
+commonName: Dog (clicker training)
+scientificName: Canis familiaris
+organism: animal
+summary: Trainers mark the exact moment a dog does something right with a click, then build complex tricks from small steps.
+explanation: >
+  A treat always comes a little late, so it is hard for a dog to know which
+  action earned it. A clicker solves this. The dog first learns that a click
+  means a treat is coming. After that, the click can mark the right moment
+  exactly. Trainers use it to reward small steps toward a bigger action the dog
+  would never do by chance. Recent studies did not find that a clicker is faster
+  than a spoken word or treats alone, so the lesson is in the timing and the
+  small steps, not the gadget.
+mechanisms:
+  - social-signaling
+insights:
+  - subfield: human-robot-interaction
+    principle: A clear signal that marks the right moment lets a teacher shape complex behaviour step by step, without explaining it.
+    roboticApplication: >
+      People without programming skills could teach robots by marking good
+      attempts as they happen. In 2002 researchers built this method into a
+      robot dog and argued it was a promising way to teach unusual actions and
+      action sequences. In 2026 another team borrowed a different dog-training
+      method, called luring. A person led a four-legged robot with a rod while
+      giving words and gestures, and it learned six tasks from less than an hour
+      of teaching.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Marking good attempts only works if the learner tries many things by
+      itself. A dog does that naturally, but a large robot trying random
+      movements is slow and can be unsafe. Showing the robot what to do may be
+      quicker for many tasks, and the 2026 system does this and then practises
+      in simulation. We found no recent robot trained with a clicker-style
+      signal alone.
+    exampleSystems:
+      - name: Clicker-trained AIBO
+        org: Sony Computer Science Laboratory Paris and Eötvös Loránd University
+        year: 2002
+        ref:
+          title: Robotic clicker training
+          authors: Kaplan, Oudeyer, Kubinyi, Miklósi
+          year: 2002
+          doi: 10.1016/s0921-8890(02)00168-9
+      - name: Robot taught by luring
+        year: 2026
+        ref:
+          title: "Teaching Robots Like Dogs: Learning Agile Navigation from Luring, Gesture, and Speech"
+          authors: Yoon, Kang, Cheng, Zargarbashi, Huang, Ahn, Coros, Choi
+          year: 2026
+          url: https://arxiv.org/abs/2601.08422
+references:
+  - title: Efficacy of clicker training novel behaviours in dogs
+    authors: Harris
+    year: 2026
+    doi: 10.18849/ve.v11i4.744
+tags: [robot-teaching, shaping, reinforcement, non-expert-users]
+relatedSlugs:
+  - dog
+  - guide-dog-safe-refusal
+referencesVerified: true
+reviewed: false
+---

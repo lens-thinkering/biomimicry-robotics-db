@@ -1,0 +1,90 @@
+---
+schemaVersion: 2
+slug: sheepdog-herding
+commonName: Sheepdog
+scientificName: Canis familiaris
+organism: animal
+summary: One sheepdog can steer a whole flock by switching between two jobs, gathering strays and driving the group, while using the sheep's own reactions.
+explanation: >
+  A sheepdog moves many animals that would rather not cooperate, mostly by where
+  it stands. Tracking data and a simple model suggest it switches between two
+  behaviours. If the flock is spread out, it circles to bring in the furthest
+  stray. Once the flock is tight, it moves behind and drives. Very small groups
+  are harder, because each sheep keeps wavering between fleeing the dog and
+  following the others. Skilled dog-and-handler teams seem to use that wavering
+  to gather a group or to split it.
+mechanisms:
+  - decentralized-control
+insights:
+  - subfield: swarm-collective
+    principle: A single outside agent can steer a large group by alternating between collecting outliers and pushing from behind.
+    roboticApplication: >
+      One robot or drone can guide many animals or simple robots without
+      controlling each one. A ground robot has herded ducks to a goal in an
+      arena, and in field tests a drone made wild bird flocks change course.
+      Steering a whole flock away from an airport was shown only in simulation.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The method depends on how the animals react, which changes with species,
+      mood and habit. In one trial twelve sheep quickly accepted being moved by
+      a drone, but we do not know if that lasts for months or works for other
+      species. The robot needs a reliable view of the whole flock, which the
+      duck experiment got from an overhead camera. Pushing too hard makes
+      animals panic, so animal welfare limits what can be tried.
+    exampleSystems:
+      - name: Robot Sheepdog
+        org: University of Oxford and Silsoe Research Institute
+        year: 2000
+        ref:
+          title: Experiments in automatic flock control
+          authors: Vaughan, Sumpter, Henderson, Frost, Cameron
+          year: 2000
+          doi: 10.1016/s0921-8890(99)00084-6
+      - name: Bird-herding drone
+        org: Imperial College London, Caltech and KAIST
+        year: 2018
+        ref:
+          title: Robotic Herding of a Flock of Birds Using an Unmanned Aerial Vehicle
+          authors: Paranjape, Chung, Kim, Shim
+          year: 2018
+          doi: 10.1109/tro.2018.2853610
+  - subfield: control
+    principle: Randomly switching attention between a leader and a neighbour can make a group easier to steer than averaging every signal.
+    roboticApplication: >
+      In simulation, some robots followed one signal at a time and kept
+      switching. They stayed on a set path with a much weaker steering signal
+      than robots that averaged everything around them. We found no physical
+      test of the random switching itself. In a related test, based on fish,
+      five robots each followed only their most influential neighbour and moved
+      much like real fish.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The benefit was shown for certain tasks and group sizes in a simplified
+      model. Real robots have delays, collisions and limited turning, so
+      constant switching could waste energy or cause crashes.
+references:
+  - title: "Solving the shepherding problem: heuristics for herding autonomous, interacting agents"
+    authors: Strömbom, Mann, Wilson, Hailes, Morton, Sumpter, King
+    year: 2014
+    doi: 10.1098/rsif.2014.0719
+  - title: "Controlling noisy herds: Temporal network restructuring improves control of indecisive collectives"
+    authors: Chakrabortty, Bhamla
+    year: 2026
+    doi: 10.1126/sciadv.adx6791
+  - title: "Drone approach parameters leading to lower stress sheep flocking and movement: sky shepherding"
+    authors: Yaxley, Joiner, Abbass
+    year: 2021
+    doi: 10.1038/s41598-021-87453-y
+  - title: Computational and robotic modeling reveal parsimonious combinations of interactions between individuals in schooling fish
+    authors: Lei, Escobedo, Sire, Theraulaz
+    year: 2020
+    doi: 10.1371/journal.pcbi.1007194
+tags: [shepherding, drones, animal-robot-interaction, crowd-control]
+relatedSlugs:
+  - dog
+  - fish-school
+referencesVerified: true
+reviewed: false
+---

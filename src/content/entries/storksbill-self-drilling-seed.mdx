@@ -1,0 +1,62 @@
+---
+schemaVersion: 2
+slug: storksbill-self-drilling-seed
+commonName: Stork's-bill
+scientificName: Erodium cicutarium
+organism: plant
+summary: Each stork's-bill seed has a corkscrew tail that winds up when dry and unwinds when wet, slowly drilling the seed into the soil.
+explanation: >
+  The seed carries a long bristle called an awn. Its layers swell by different
+  amounts in damp air, so it coils as it dries and straightens as it gets wet.
+  If the free end catches on the ground or a plant, the turning tail pushes the
+  seed downward. Each cycle of damp and dry works it a little deeper. The plant
+  spends no energy doing this, since the tail is dead tissue driven by the
+  weather.
+mechanisms:
+  - hygromorphic-actuation
+insights:
+  - subfield: actuation
+    principle: Dead, layered plant tissue can turn daily changes in humidity into a drilling motion.
+    roboticApplication: >
+      Seeds dropped from the air can bury themselves, and an earlier version was
+      proposed for carrying small soil sensors. Wood veneer carriers modelled on
+      a close relative of this plant, but with three tails, were tested on flat
+      soil. After two wet and dry cycles 80 percent of them had anchored.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      It works on the weather's schedule, so a dry spell stops it. Outdoors the
+      share that anchored fell to about 66 percent, and only about 39 percent
+      became fully established. Heavy rain can wash the carriers loose, and the
+      effect of different soils is not yet well measured. Three tails helped
+      because a natural one-tailed seed failed on flat bare ground, which
+      suggests the plant relies on cracks and litter that a field may not have.
+    exampleSystems:
+      - name: Self-drilling seed carrier
+        org: Carnegie Mellon University
+        year: 2023
+        ref:
+          title: Autonomous self-burying seed carriers for aerial seeding
+          authors: Luo, Maheshwari, Danielescu, Li, Yang, Tao, Sun, Patel, Wang, Yang, Zhang, Yao
+          year: 2023
+          doi: 10.1038/s41586-022-05656-3
+references:
+  - title: The mechanics of explosive dispersal and self-burial in the seeds of the filaree, Erodium cicutarium (Geraniaceae)
+    authors: Evangelista, Hotton, Dumais
+    year: 2011
+    doi: 10.1242/jeb.050567
+  - title: Self-burial Mechanics of Hygroscopically Responsive Awns
+    authors: Jung, Kim, Kim
+    year: 2014
+    doi: 10.1093/icb/icu026
+  - title: E-seed
+    authors: Luo, Gu, Qin, Wang, Yao
+    year: 2020
+    doi: 10.1145/3379337.3415855
+tags: [aerial-seeding, burrowing, reforestation, battery-free]
+relatedSlugs:
+  - pinecone
+  - bacterial-spore-evaporation-engine
+referencesVerified: true
+reviewed: false
+---

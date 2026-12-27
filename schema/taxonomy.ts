@@ -61,7 +61,7 @@ export const MECHANISM_GROUPS = {
   },
   "passive-actuation": {
     label: "Stored-energy & passive actuation",
-    terms: ["elastic-energy-storage", "snap-buckling", "hygromorphic-actuation"],
+    terms: ["elastic-energy-storage", "snap-buckling", "latching", "hygromorphic-actuation"],
   },
   "sensing-modalities": {
     label: "Sensing modalities",
@@ -71,6 +71,7 @@ export const MECHANISM_GROUPS = {
       "thermoreception",
       "polarization-sensing",
       "tactile-sensing",
+      "vibration-sensing",
       "chemotaxis",
     ],
   },
@@ -80,7 +81,7 @@ export const MECHANISM_GROUPS = {
   },
   "coordination": {
     label: "Rhythm & distributed coordination",
-    terms: ["central-pattern-generator", "synchronization", "stigmergy"],
+    terms: ["central-pattern-generator", "synchronization", "stigmergy", "decentralized-control"],
   },
   "signaling": {
     label: "Signaling & display",

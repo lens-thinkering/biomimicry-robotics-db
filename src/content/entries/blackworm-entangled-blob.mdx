@@ -1,0 +1,89 @@
+---
+schemaVersion: 2
+slug: blackworm-entangled-blob
+commonName: California blackworm
+scientificName: Lumbriculus variegatus
+organism: collective
+summary: Blackworms knot themselves into a living blob that can crawl as one body, then untangle in milliseconds when threatened.
+explanation: >
+  These thin freshwater worms tangle together by the thousands into a soft ball
+  that keeps its members from drying out. The ball can also move. In small blobs
+  escaping heat, worms at the front stretch out and pull while worms at the back
+  coil up and wiggle. The wiggling appears to lift the blob and cut its drag. No
+  worm is in charge. The knot takes minutes to form but comes apart in
+  milliseconds, and both depend on how the worms wind. They twist in helical
+  waves that switch direction. Winding a long way before switching builds the
+  knot, and switching sooner undoes it.
+mechanisms:
+  - decentralized-control
+  - compliance
+insights:
+  - subfield: swarm-collective
+    principle: Physical tangling holds a group together, so members can take on different jobs and move as one without a leader.
+    roboticApplication: >
+      Simple robots that hook onto each other can travel as a group when some
+      pull and others wiggle to reduce friction, with no messages between them.
+      In tests, some robots also had to be switched off to act as floppy links
+      that held the group together.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The first tests used six rigid three-link robots in a narrow channel with
+      a mesh floor. Newer soft, air-powered worm robots do tangle in three
+      dimensions, but only up to 16 were tested, and they rely on air supplied
+      from outside. Thousands of self-powered bodies remain out of reach.
+    exampleSystems:
+      - name: Smarticle robot blob
+        org: Georgia Institute of Technology
+        year: 2021
+        ref:
+          title: Collective dynamics in entangled worm and robot blobs
+          authors: Ozkan-Aydin, Goldman, Bhamla
+          year: 2021
+          doi: 10.1073/pnas.2010542118
+      - name: Soft pneumatic worm collective
+        org: Harvard University and Georgia Institute of Technology
+        year: 2025
+        ref:
+          title: Individual and Collective Behaviors in Soft Robot Worms Inspired by Living Worm Blobs
+          authors: Kaeser, Kwon, Challita, Tuazon, Wood, Bhamla, Werfel
+          year: 2025
+          doi: 10.1109/icra55743.2025.11127959
+  - subfield: manipulation
+    principle: Many flexible strands that wrap around each other at random can hold on firmly without any strand being precisely placed.
+    roboticApplication: >
+      A gripper made of many thin inflatable filaments can tangle around
+      irregular objects, skipping detailed sensing and grasp planning.
+    maturity: lab-demo
+    lineage: analogous
+    transferGap: >
+      Letting go works differently. Worms untangle on purpose by changing how
+      they twist, while the filaments relax and slide free. The gripper's
+      authors suggest borrowing the worms' trick, but we found no gripper that
+      demonstrates it. Random tangling also gives little control over exactly
+      how an object is held.
+    exampleSystems:
+      - name: Entangling filament gripper
+        org: Harvard University
+        year: 2022
+        ref:
+          title: Active entanglement enables stochastic, topological grasping
+          authors: Becker, Teeple, Charles, Jung, Baum, Weaver, Mahadevan, Wood
+          year: 2022
+          doi: 10.1073/pnas.2209819119
+references:
+  - title: Collective dynamics in entangled worm and robot blobs
+    authors: Ozkan-Aydin, Goldman, Bhamla
+    year: 2021
+    doi: 10.1073/pnas.2010542118
+  - title: Ultrafast reversible self-assembly of living tangled matter
+    authors: Patil, Tuazon, Kaufman, Chakrabortty, Qin, Dunkel, Bhamla
+    year: 2023
+    doi: 10.1126/science.ade7759
+tags: [entanglement, active-matter, soft-gripper, thermotaxis]
+relatedSlugs:
+  - ant-colony
+  - octopus-arm
+referencesVerified: true
+reviewed: false
+---

@@ -1,0 +1,65 @@
+---
+schemaVersion: 2
+slug: razor-clam-quicksand-digging
+commonName: Atlantic razor clam
+scientificName: Ensis directus
+organism: animal
+summary: A razor clam is too weak to push deep into sand, so it opens and closes its shell to turn the sand around it into quicksand and pulls itself down through that.
+explanation: >
+  A razor clam's muscles are only strong enough to push it a few centimetres
+  into still, packed sand, yet it can reach 70 centimetres. It does this by
+  closing its shell quickly. The shrinking body loosens the sand and draws in
+  water, so the sand next to the clam flows like a thick liquid. This happens
+  only close to the shell. Moving through this soft pocket takes about a tenth
+  of the energy of pushing through still sand to the same depth.
+mechanisms: []
+insights:
+  - subfield: locomotion
+    principle: A digger that briefly loosens only the ground touching it needs far less force than one that pushes through packed ground.
+    roboticApplication: >
+      Anchors, sensors and small vehicles could dig themselves into the seabed
+      with little power. RoboClam, a robot shell that opens and closes like the
+      animal, matched the clam's low digging cost in glass beads and in a real
+      mudflat. Its developers suggested uses such as anchoring underwater
+      vehicles and laying cables.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      RoboClam was moved by a rod and compressed air from above, so it was not a
+      free digging robot. The same lab then built a version with its own drive
+      inside, sized to anchor underwater vehicles, and tested it in the
+      laboratory. We found no report of it digging on its own in a real seabed.
+      The timing has to suit the soil, because closing the shell too slowly does
+      not loosen the sand. The method has been shown only in ground soaked with
+      water. In a lab tank, a 2025 robot dug into loose grains under water and
+      worked its way out again, but it dug down with a water jet fed through a
+      tether. Only the way out, which swells a soft bladder, was untethered.
+    exampleSystems:
+      - name: RoboClam
+        org: Massachusetts Institute of Technology
+        year: 2014
+        ref:
+          title: "Razor clam to RoboClam: burrowing drag reduction mechanisms and their robotic adaptation"
+          authors: Winter, Deits, Dorsch, Slocum, Hosoi
+          year: 2014
+          doi: 10.1088/1748-3182/9/3/036009
+references:
+  - title: Localized fluidization burrowing mechanics of Ensis directus
+    authors: Winter, Deits, Hosoi
+    year: 2012
+    doi: 10.1242/jeb.058172
+  - title: Burrowing and unburrowing in submerged granular media through fluidization and shape-change
+    authors: Nayak, Seo, Gravish, Tolley
+    year: 2025
+    doi: 10.3389/frobt.2025.1546407
+  - title: Design of a Biologically Inspired Underwater Burrowing Robot That Utilizes Localized Fluidization
+    authors: Dorsch, Winter
+    year: 2015
+    doi: 10.1115/detc2015-47459
+tags: [burrowing, seabed, anchoring, granular-media]
+relatedSlugs:
+  - storksbill-self-drilling-seed
+  - sand-scorpion-vibration-localization
+referencesVerified: true
+reviewed: false
+---

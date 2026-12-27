@@ -1,0 +1,57 @@
+---
+schemaVersion: 2
+slug: fruit-fly-bristle-selection
+commonName: Fruit fly bristle cells
+scientificName: Drosophila melanogaster
+organism: animal
+summary: As a fly develops, identical cells sort out which will become bristles by one simple rule, so the chosen ones end up neatly spaced.
+explanation: >
+  The bristles on a fly are evenly spread, but no plan says where each should
+  go. In a patch of identical cells, any cell may start to become a bristle at a
+  random moment. When one does, it signals its direct neighbours to stop trying.
+  In the end every cell is either chosen or next to a chosen one, and no two
+  chosen cells touch. Computer scientists had worked on the same puzzle for
+  networks of computers for three decades.
+mechanisms:
+  - decentralized-control
+  - social-signaling
+insights:
+  - subfield: swarm-collective
+    principle: "Random self-promotion plus \"stop\" signals to neighbours can pick evenly spaced leaders with very little information."
+    roboticApplication: >
+      Large groups of simple robots or field sensors could choose local leaders,
+      such as group heads or charging spots, using only one-word messages and no
+      count of their neighbours. No two leaders are neighbours, so a relay
+      network would need extra robots to link them. The method was published as
+      a general algorithm for networks, with wireless sensors as one suggested
+      use. Using it on robots is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The original method assumes that messages arrive, everyone acts in step,
+      each member knows roughly how large the group could be, and each can hear
+      others while sending. Many cheap radios cannot do the last one. Later
+      versions relax some of these rules. Moving robots also lose messages and
+      change neighbours, so the choice would have to be repeated. Being chosen
+      drains a battery faster, and the basic rule does not share that burden. We
+      found no test on physical robots.
+references:
+  - title: A Biological Solution to a Fundamental Distributed Computing Problem
+    authors: Afek, Alon, Barad, Hornstein, Barkai, Bar-Joseph
+    year: 2011
+    doi: 10.1126/science.1193210
+  - title: Beeping a maximal independent set
+    authors: Afek, Alon, Bar-Joseph, Cornejo, Haeupler, Kuhn
+    year: 2012
+    doi: 10.1007/s00446-012-0175-7
+  - title: Feedback from nature
+    authors: Scott, Jeavons, Xu
+    year: 2013
+    doi: 10.1145/2484239.2484247
+tags: [leader-election, sensor-networks, distributed-algorithms]
+relatedSlugs:
+  - honeybee-stop-signal
+  - firefly-synchronization
+referencesVerified: true
+reviewed: false
+---

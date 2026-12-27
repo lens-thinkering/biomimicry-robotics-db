@@ -1,0 +1,71 @@
+---
+schemaVersion: 2
+slug: mussel-catch-muscle
+commonName: Blue mussel
+scientificName: Mytilus edulis
+organism: animal
+summary: Some mussel muscles can lock under load and hold tension for hours, using about a tenth of the energy that active contraction needs for the same force.
+explanation: >
+  Holding a weight tires our muscles because they keep burning energy even when
+  nothing moves. Mussels and some other shellfish have muscles with a second
+  mode, called catch. After contracting, the muscle stays stiff and resists
+  being pulled open while using very little energy. A well-supported explanation
+  is a giant protein, twitchin, that ties the muscle's sliding filaments
+  together like a tether. A chemical signal, serotonin, starts the process that
+  frees the tether and lets the muscle relax quickly.
+mechanisms:
+  - latching
+insights:
+  - subfield: actuation
+    principle: Separating the job of moving from the job of holding lets a muscle keep its force without paying continuously for it.
+    roboticApplication: >
+      Actuators that stay put when switched off let a robot hold a posture or a
+      grip cheaply. Insect-sized soft robots have been driven by a magnetic
+      actuator that keeps its position with no current, a feature its makers
+      compare to catch muscle. A wearable fabric does something similar with
+      electrostatic clutches.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The magnetic actuator holds without power only at a few positions built
+      into its shape. Catch muscle can hold at many lengths because it locks at
+      the scale of its filaments. Clutches can hold at more positions, but they
+      add layers and electronics, and the fabric was developed without reference
+      to mussels.
+    exampleSystems:
+      - name: Untethered insect-scale robots with elasto-electromagnetic actuators
+        org: Westlake University
+        year: 2025
+        ref:
+          title: Muscle-inspired elasto-electromagnetic mechanism in autonomous insect robots
+          authors: Xu, Cao, Zhao, Cao, Huang, Lin, Wang, Zhang, Jiang
+          year: 2025
+          doi: 10.1038/s41467-025-62182-2
+      - name: Clutchable fabric actuator
+        org: EPFL
+        year: 2024
+        ref:
+          title: Clutchable Fabric Actuator for Energy‐Efficient Wearable Robots
+          authors: Zhang, Shea
+          year: 2024
+          doi: 10.1002/adfm.202415099
+references:
+  - title: "Mechanism of Catch Force: Tethering of Thick and Thin Filaments by Twitchin"
+    authors: Butler, Siegman
+    year: 2010
+    doi: 10.1155/2010/725207
+  - title: Unphosphorylated twitchin forms a complex with actin and myosin that may contribute to tension maintenance in catch
+    authors: Funabara, Hamamoto, Yamamoto, Inoue, Ueda, Osawa, Kanoh, Hartshorne, Suzuki, Watabe
+    year: 2007
+    doi: 10.1242/jeb.008722
+  - title: "The unique biology of catch muscles: insights into structure, function, and robotics innovations"
+    authors: Vyatchin, Dyachuk
+    year: 2025
+    doi: 10.3389/fbioe.2025.1478626
+tags: [variable-stiffness, holding-force, energy-saving, clutch, twitchin]
+relatedSlugs:
+  - skeletal-muscle
+  - mussel-wet-adhesion
+referencesVerified: true
+reviewed: false
+---

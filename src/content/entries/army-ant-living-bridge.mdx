@@ -1,0 +1,65 @@
+---
+schemaVersion: 2
+slug: army-ant-living-bridge
+commonName: Army ant
+scientificName: Eciton hamatum
+organism: collective
+summary: Army ants build bridges out of their own bodies, then move or dissolve them as traffic changes, with no ant seeing the whole plan.
+explanation: >
+  When a raiding trail meets a gap, some ants stop and let others walk over
+  them. More join until the gap is spanned. The bridge is not fixed. It widens
+  with traffic, creeps along the gap to shorten the route, and breaks up when
+  traffic stops. It also stops short of the shortest route, apparently because
+  every ant in a bridge is one fewer carrying food. One simple explanation is
+  that an ant freezes when it is stepped on and leaves when the footsteps stop.
+  Later field work suggests joining and leaving have different triggers, which
+  keeps the bridge steady through brief changes.
+mechanisms:
+  - decentralized-control
+  - adhesion
+insights:
+  - subfield: swarm-collective
+    principle: If each member holds still while others walk over it and leaves when they stop, a group builds structures only where and while they are needed.
+    roboticApplication: >
+      Soft climbing robots could cross rough ground by becoming the bridge
+      themselves, using only touch or vibration from the robots above to decide
+      when to stay and when to go.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Bridges that grow and dissolve with traffic have been shown only in
+      simulation. The hardware consisted of two working robots and two passive
+      ones. The working robots cannot steer, move inside a flat box and grip a
+      Velcro surface. One robot has climbed over another that stayed still, but
+      the robots have not yet built a bridge together. Other robot groups have
+      crossed real gaps by locking together under a controller, not by reacting
+      to footsteps. Real ground would need a grip that works on anything.
+    exampleSystems:
+      - name: Eciton robotica
+        org: Harvard University
+        year: 2020
+        ref:
+          title: "Eciton robotica: Design and Algorithms for an Adaptive Self-Assembling Soft Robot Collective"
+          authors: Malley, Haghighat, Houel, Nagpal
+          year: 2020
+          doi: 10.1109/icra40945.2020.9196565
+references:
+  - title: Army ants dynamically adjust living bridges in response to a cost-benefit trade-off
+    authors: Reid, Lutz, Powell, Kao, Couzin, Garnier
+    year: 2015
+    doi: 10.1073/pnas.1512241112
+  - title: Hysteresis stabilizes dynamic control of self-assembled army ant constructions
+    authors: McCreery, Gemayel, Pais, Garnier, Nagpal
+    year: 2022
+    doi: 10.1038/s41467-022-28773-z
+  - title: Reconfigurable robot swarms for terrain traversal with passive coupling mechanisms
+    authors: Yi, Singh, Seo, St. Pierre, Sycara, Temel
+    year: 2025
+    doi: 10.1007/s10514-025-10205-8
+tags: [self-assembly, modular-robots, soft-robots, division-of-labor]
+relatedSlugs:
+  - ant-colony
+  - weaver-ant-pulling-chains
+referencesVerified: true
+reviewed: false
+---

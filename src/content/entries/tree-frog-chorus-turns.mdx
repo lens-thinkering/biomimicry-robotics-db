@@ -1,0 +1,60 @@
+---
+schemaVersion: 2
+slug: tree-frog-chorus-turns
+commonName: Japanese tree frog
+scientificName: Hyla japonica
+organism: animal
+summary: Neighbouring frogs take turns to call so they do not drown each other out, then fall silent at about the same time to rest.
+explanation: >
+  A male frog calls to attract a mate, and a call that overlaps with a
+  neighbour's is hard to pick out. So each frog adjusts its timing to fall
+  between the calls of those nearby. Over a longer time the frogs also start and
+  stop as a group, which gives everyone a rest between bouts. No frog is in
+  charge of either pattern.
+mechanisms:
+  - synchronization
+  - decentralized-control
+insights:
+  - subfield: swarm-collective
+    principle: Avoid your neighbours in the short term and match them in the long term, and a group can share a channel and rest together.
+    roboticApplication: >
+      Groups of robots or sensors that share one radio or sonar channel can take
+      turns to send, with no central schedule. In 2013 researchers used a
+      frog-call rule to share out sending times in a swarm of underwater robots,
+      first in simulation and then with real robots. A later computer model of
+      sensor nodes added the frogs' shared rest, which avoided clashes and saved
+      energy. We found no robots that use the shared rest as well.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      We know the real robot test only from its summary, and the version with
+      shared rest has only been simulated, with fixed nodes. Moving robots
+      change neighbours all the time, so the turns have to be worked out again
+      and again. Sleeping together also means nobody is listening, so urgent
+      news has to wait. Ordinary radio systems already have good ways of sharing
+      a channel, and the frog rule would need to beat them on simplicity or
+      battery life.
+    exampleSystems:
+      - name: Frog-call time slots for an underwater robot swarm
+        year: 2013
+        ref:
+          title: A bio-inspired TDMA scheduling algorithm for underwater robotic swarms
+          authors: Sutantyo, Levi
+          year: 2013
+          doi: 10.1109/robio.2013.6739612
+references:
+  - title: Mathematical modelling and application of frog choruses as an autonomous distributed communication system
+    authors: Aihara, Kominami, Hirano, Murata
+    year: 2019
+    doi: 10.1098/rsos.181117
+  - title: Frog call-inspired self-organizing anti-phase synchronization for wireless sensor networks
+    authors: Mutazono, Sugano, Murata
+    year: 2009
+    doi: 10.1109/inds.2009.5227977
+tags: [turn-taking, wireless, duty-cycling, timing]
+relatedSlugs:
+  - firefly-synchronization
+  - electric-fish-jamming-avoidance
+referencesVerified: true
+reviewed: false
+---

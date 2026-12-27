@@ -1,0 +1,87 @@
+---
+schemaVersion: 2
+slug: elephantnose-fish-electric-sense
+commonName: Elephantnose fish
+scientificName: Gnathonemus petersii
+organism: animal
+summary: In muddy rivers at night this fish surrounds itself with a weak electric field and feels objects by the way they bend it.
+explanation: >
+  An organ in the tail gives off short, weak electric pulses, far too weak to
+  stun anything. Thousands of sensors in the skin measure the field. A stone, a
+  plant or an insect larva changes the field in its own way, and leaves a kind
+  of electric shadow on the skin. The fish can judge how far away an object is
+  and tell different materials apart. It only works at close range, up to about
+  12 centimetres.
+mechanisms:
+  - bioelectrogenesis
+insights:
+  - subfield: sensing
+    principle: A weak electric field around the body gives touch-like sensing at a short distance, with no light and no sound.
+    roboticApplication: >
+      Underwater robots working in mud, silt or tight tanks, where cameras see
+      nothing and sonar gets confusing echoes, can feel their way with
+      electrodes. In lab tanks, probes have followed walls, avoided obstacles
+      and circled objects to inspect them using simple reactions to the field. A
+      French company now sells sensors based on this idea, and in 2023 one was
+      chosen for an underwater robot to look for buried explosives at an
+      offshore wind site.
+    maturity: deployed
+    lineage: inspired
+    transferGap: >
+      The range in research robots is short, from about half the robot's length
+      to one and a half times the length of the sensor, so it helps close to
+      objects and not with long-distance navigation. The signal depends on how
+      well the water conducts electricity, so the robot has to allow for salt,
+      although one lab test did work in water as salty as the sea. The
+      performance figures we found for the commercial sensor come from its maker
+      and not from independent tests.
+    exampleSystems:
+      - name: Reflex navigation with electric sense
+        org: IRCCyN and École des Mines de Nantes
+        year: 2013
+        ref:
+          title: Underwater Reflex Navigation in Confined Environment Based on Electric Sense
+          authors: Boyer, Lebastard, Chevallereau, Servagent
+          year: 2013
+          doi: 10.1109/tro.2013.2255451
+      - name: Active electrosense robot
+        org: Northwestern University
+        year: 2015
+        ref:
+          title: Finding and identifying simple objects underwater with active electrosense
+          authors: Bai, Snyder, Peshkin, MacIver
+          year: 2015
+          doi: 10.1177/0278364915569813
+      - name: Octopulse electric-sense survey sensor
+        org: ELWAVE
+        year: 2023
+        ref:
+          title: ELWAVE Deploys Its 'Octopulse' Subsea Electromagnetics Sensor for a Buried UXO Survey
+          authors: ECO Magazine
+          year: 2023
+          url: https://ecomagazine.com/news/industry/elwave-deploys-its-octopulse-subsea-electromagnetics-sensor-for-a-buried-uxo-survey/
+references:
+  - title: Active electrolocation of objects in weakly electric fish
+    authors: von der Emde
+    year: 1999
+    doi: 10.1242/jeb.202.10.1205
+  - title: Reactive underwater object inspection based on artificial electric sense
+    authors: Lebastard, Boyer, Lanneau
+    year: 2016
+    doi: 10.1088/1748-3190/11/4/045003
+  - title: Active Electrolocation for Underwater Target Localization
+    authors: Solberg, Lynch, MacIver
+    year: 2008
+    doi: 10.1177/0278364908090538
+  - title: "Electro-SLAM: Distributed underwater multi-robot SLAM via bio-inspired active and passive electro-sensing"
+    authors: Yang, Zheng, Wang, Xiong, Xie
+    year: 2026
+    doi: 10.1177/02783649251414426
+tags: [electrosense, turbid-water, underwater-inspection, close-range]
+relatedSlugs:
+  - electric-fish-jamming-avoidance
+  - blind-cavefish
+  - electric-eel
+referencesVerified: true
+reviewed: false
+---
