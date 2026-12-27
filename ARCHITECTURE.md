@@ -9,7 +9,7 @@ A browsable, searchable site mapping biological examples to robotics subfields. 
 | Framework | **Astro** (static site gen) | Content Collections give schema-validated Markdown/MDX with typed frontmatter — perfect for a curated DB; ships zero JS by default (fast, content-heavy friendly). Free on GitHub Pages/Netlify. |
 | Data format | **MDX-per-entry with Zod-validated frontmatter** (+ generated `entries.json`) | One file per entry = clean git diffs, easy PRs, agent-writable. Build publishes a flat JSON data export at `/entries.json` (not consumed by the site). |
 | Search | **In-page filter** over server-rendered cards (`src/pages/index.astro`) | No dependency, no index to keep in sync; fine at hundreds of entries. Pagefind was scaffolded originally but never wired to a UI, so it was removed. Revisit only if full-text search over MDX bodies becomes necessary. |
-| Styling | Tailwind | Fast, agent-friendly. |
+| Styling | Plain CSS | One small stylesheet with its own tokens; rules in DESIGN.md. |
 | Images | Local `/public`, linked via `url()` (applies `base`) | Policy still open — see decision #5. Only one entry has media today. |
 
 **Static-vs-backend tradeoff (decided: static):** No backend needed — content is curated, low write frequency, read-heavy. A backend/CMS only pays off if you want non-technical web editing or user submissions. If that emerges later, migrate frontmatter → a headless CMS (Sanity/Directus); the Zod schema ports directly. Flagged as decision #2.
@@ -41,9 +41,9 @@ biomimicry-robotics-db/
     ├── lib/
     │   └── site.ts            # url() base-path helper, heroMedia(), relatedEntries()
     ├── components/
-    │   ├── EntryCard.astro    # grid card: thumb, name, subfield chips
-    │   ├── SubfieldNav.astro  # taxonomy sidebar/filter
-    │   └── InsightTag.astro   # renders engineering-insight tags
+    │   ├── EntryRow.astro     # index row: name, summary, subfields
+    │   ├── SubfieldNav.astro  # subfield list with counts
+    │   └── InsightTag.astro   # one engineering insight
     └── pages/
         ├── index.astro        # landing: subfield grid + search
         ├── subfield/[slug].astro   # entries in a subfield

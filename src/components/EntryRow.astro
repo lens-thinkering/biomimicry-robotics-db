@@ -1,0 +1,24 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { SUBFIELD_META } from "../../schema/taxonomy";
+import { url } from "../lib/site";
+
+interface Props {
+  entry: CollectionEntry<"entries">;
+  /** Lower-cased text the index search matches against. */
+  search?: string;
+}
+
+const { entry, search } = Astro.props;
+const d = entry.data;
+---
+
+<li class="row" data-search={search}>
+  <a href={url(`entry/${entry.slug}`)}>
+    <span class="row__name">{d.commonName}</span>
+    <span class="row__summary">
+      {d.summary}
+      <span class="row__fields">{d.subfields.map((s) => SUBFIELD_META[s].label).join(", ")}</span>
+    </span>
+  </a>
+</li>

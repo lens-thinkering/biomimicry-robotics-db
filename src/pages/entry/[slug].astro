@@ -16,137 +16,91 @@ export async function getStaticPaths() {
 const { entry, related } = Astro.props;
 const d = entry.data;
 const { Content } = await entry.render();
-
 const hero = heroMedia(d.media);
+const readable = (term: string) => term.replaceAll("-", " ");
 ---
 
-<Layout title={`${d.commonName} — Biomimicry → Robotics`} description={d.summary}>
-  <a href={url()} class="text-sm text-moss-600 hover:text-moss-900">&larr; Back</a>
-
-  <article class="mt-3">
-    <header class="mb-6">
-      <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <h1 class="text-3xl font-bold text-moss-900">{d.commonName}</h1>
-        {d.scientificName && <span class="italic text-moss-600">{d.scientificName}</span>}
-        {!d.reviewed && (
-          <span class="text-[10px] uppercase tracking-wide text-amber-700 bg-amber-100 rounded px-1.5 py-0.5">
-            draft — unreviewed
-          </span>
-        )}
-      </div>
-      <p class="mt-2 text-lg text-moss-700">{d.summary}</p>
-
-      <div class="mt-3 flex flex-wrap gap-1.5">
-        {d.subfields.map((s) => (
-          <a
-            href={url(`subfield/${s}`)}
-            class="text-xs bg-moss-100 text-moss-700 rounded-full px-2 py-0.5 hover:bg-moss-200"
-          >
-            {SUBFIELD_META[s as keyof typeof SUBFIELD_META]?.label ?? s}
-          </a>
-        ))}
-        {d.mechanisms.map((m) => (
-          <span class="text-xs border border-moss-200 text-moss-600 rounded-full px-2 py-0.5">
-            {m}
-          </span>
-        ))}
-      </div>
-    </header>
+<Layout title={d.commonName} description={d.summary}>
+  <article class="entry">
+    <h1>{d.commonName}</h1>
+    {d.scientificName && <p class="entry__latin">{d.scientificName}</p>}
+    <p class="entry__summary">{d.summary}</p>
 
     {hero && (
-      <figure class="mb-6">
-        <img
-          src={url(hero.src)}
-          alt={hero.alt}
-          class="w-full max-h-96 object-cover rounded-xl border border-moss-200"
-        />
-        <figcaption class="mt-1 text-xs text-moss-600">
-          {hero.credit} · {hero.license}
-          {hero.sourceUrl && (
-            <>
-              {" · "}
-              <a href={hero.sourceUrl} class="underline" rel="noopener">source</a>
-            </>
-          )}
+      <figure>
+        <img src={url(hero.src)} alt={hero.alt} />
+        <figcaption>
+          {hero.credit}, {hero.license}
+          {hero.sourceUrl && <>, <a href={hero.sourceUrl}>source</a></>}
         </figcaption>
       </figure>
     )}
 
-    <section class="mb-8 prose-entry max-w-none text-moss-800">
-      <p class="text-moss-800">{d.explanation}</p>
+    <div class="prose">
+      <p>{d.explanation}</p>
       <Content />
-    </section>
+    </div>
 
-    <section class="mb-8">
-      <h2 class="text-sm font-semibold uppercase tracking-wide text-moss-600 mb-3">
-        Engineering insights
-      </h2>
-      <div class="grid gap-3 sm:grid-cols-2">
-        {d.insights.map((insight) => (
-          <InsightTag insight={insight} />
-        ))}
-      </div>
+    <section>
+      <h2>What robots can borrow</h2>
+      {d.insights.map((insight) => <InsightTag insight={insight} />)}
     </section>
 
     {d.references.length > 0 && (
-      <section class="mb-8">
-        <div class="flex items-center gap-2 mb-3">
-          <h2 class="text-sm font-semibold uppercase tracking-wide text-moss-600">
-            References
-          </h2>
-          {d.referencesVerified ? (
-            <span class="text-[10px] uppercase tracking-wide text-emerald-700 bg-emerald-100 rounded px-1.5 py-0.5">
-              ✓ verified
-            </span>
-          ) : (
-            <span class="text-[10px] uppercase tracking-wide text-amber-700 bg-amber-100 rounded px-1.5 py-0.5">
-              unverified
-            </span>
-          )}
-        </div>
-        <ul class="space-y-2 text-sm text-moss-700">
+      <section>
+        <h2>Sources</h2>
+        <ul class="refs">
           {d.references.map((r) => {
             const href = r.doi ? `https://doi.org/${r.doi}` : r.url;
+            const by = [r.authors, r.year].filter(Boolean).join(", ");
             return (
               <li>
-                {href ? (
-                  <a href={href} class="underline hover:text-moss-900" rel="noopener">
-                    {r.title}
-                  </a>
-                ) : (
-                  <span>{r.title}</span>
-                )}
-                {r.authors && <span> — {r.authors}</span>}
-                {r.year && <span> ({r.year})</span>}
+                {href ? <a href={href}>{r.title}</a> : r.title}
+                {by && <span class="quiet"> {by}</span>}
               </li>
             );
           })}
         </ul>
       </section>
     )}
+  </article>
+
+  <Fragment slot="facts">
+    <p class="note">
+      {d.reviewed ? "Reviewed by a person." : "Draft, not yet reviewed by a person."}
+      {d.referencesVerified ? " Citations checked." : " Some citations are unconfirmed."}
+    </p>
+
+    <div class="fact">
+      <h2>Subfields</h2>
+      <ul>
+        {d.subfields.map((s) => (
+          <li><a href={url(`subfield/${s}`)}>{SUBFIELD_META[s].label}</a></li>
+        ))}
+      </ul>
+    </div>
+
+    {d.mechanisms.length > 0 && (
+      <div class="fact">
+        <h2>Mechanisms</h2>
+        <ul>{d.mechanisms.map((m) => <li>{readable(m)}</li>)}</ul>
+      </div>
+    )}
 
     {related.length > 0 && (
-      <section class="mb-8">
-        <h2 class="text-sm font-semibold uppercase tracking-wide text-moss-600 mb-3">
-          See also
-        </h2>
-        <ul class="flex flex-wrap gap-2">
+      <div class="fact">
+        <h2>See also</h2>
+        <ul>
           {related.map((r) => (
             <li>
-              <a
-                href={url(`entry/${r.entry.slug}`)}
-                title={r.curated ? "Curated link" : `Shares: ${r.shared.join(", ")}`}
-                class="block text-sm bg-white border border-moss-200 rounded-lg px-3 py-1.5 hover:border-moss-400"
-              >
-                <span class="text-moss-900">{r.entry.data.commonName}</span>
-                {!r.curated && (
-                  <span class="block text-[11px] text-moss-600">{r.shared.slice(0, 2).join(" · ")}</span>
-                )}
-              </a>
+              <a href={url(`entry/${r.entry.slug}`)}>{r.entry.data.commonName}</a>
+              {!r.curated && (
+                <span class="quiet small"> {r.shared.slice(0, 2).map(readable).join(", ")}</span>
+              )}
             </li>
           ))}
         </ul>
-      </section>
+      </div>
     )}
-  </article>
+  </Fragment>
 </Layout>

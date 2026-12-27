@@ -1,9 +1,8 @@
 ---
 import { getCollection } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
-import EntryCard from "../../components/EntryCard.astro";
-import { SUBFIELDS, SUBFIELD_META } from "../../../schema/taxonomy";
-import { url, heroMedia } from "../../lib/site";
+import EntryRow from "../../components/EntryRow.astro";
+import { SUBFIELDS, SUBFIELD_META, MATURITY, MATURITY_META } from "../../../schema/taxonomy";
 
 export async function getStaticPaths() {
   const all = await getCollection("entries");
@@ -19,35 +18,33 @@ export async function getStaticPaths() {
 }
 
 const { subfield, entries } = Astro.props;
-const meta = SUBFIELD_META[subfield as keyof typeof SUBFIELD_META];
+const meta = SUBFIELD_META[subfield];
+
+const insights = entries.flatMap((e) => e.data.insights).filter((i) => i.subfield === subfield);
+const stages = MATURITY.map((m) => ({
+  ...MATURITY_META[m],
+  count: insights.filter((i) => i.maturity === m).length,
+}));
 ---
 
-<Layout title={`${meta.label} — Biomimicry → Robotics`} description={meta.blurb}>
-  <a href={url()} class="text-sm text-moss-600 hover:text-moss-900">&larr; All subfields</a>
-
-  <header class="mt-2 mb-8">
-    <h1 class="text-3xl font-bold text-moss-900">{meta.label}</h1>
-    <p class="mt-1 text-moss-700">{meta.blurb}</p>
-    <p class="mt-2 text-sm text-moss-600">
-      {entries.length} entr{entries.length === 1 ? "y" : "ies"}
-    </p>
-  </header>
+<Layout title={meta.label} description={meta.blurb} current={subfield}>
+  <h1>{meta.label}</h1>
+  <p class="lede">{meta.blurb}</p>
 
   {entries.length === 0 ? (
-    <p class="text-moss-600">No entries yet in this subfield.</p>
+    <p class="lede">No entries yet.</p>
   ) : (
-    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {entries.map((e) => (
-        <EntryCard
-          slug={e.slug}
-          commonName={e.data.commonName}
-          scientificName={e.data.scientificName}
-          summary={e.data.summary}
-          subfields={e.data.subfields}
-          thumb={heroMedia(e.data.media)?.src}
-          reviewed={e.data.reviewed}
-        />
-      ))}
-    </div>
+    <ul class="rows">
+      {entries.map((e) => <EntryRow entry={e} />)}
+    </ul>
   )}
+
+  <Fragment slot="facts">
+    <div class="note">
+      <p>How far the {meta.label.toLowerCase()} ideas here have got:</p>
+      <ul>
+        {stages.map((s) => <li>{s.count} {s.label.toLowerCase()}</li>)}
+      </ul>
+    </div>
+  </Fragment>
 </Layout>

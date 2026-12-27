@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Schematic of hierarchical gecko setae">
-  <rect width="640" height="360" fill="#e2ecdd" />
-  <text x="24" y="40" font-family="Inter, sans-serif" font-size="18" fill="#3d5a32" font-weight="600">Hierarchical fibrillar adhesion (schematic)</text>
+  <rect width="640" height="360" fill="#ffffff" />
+  <text x="24" y="40" font-family="Inter, sans-serif" font-size="18" fill="#000000" font-weight="600">Hierarchical fibrillar adhesion (schematic)</text>
   <!-- toe pad -->
-  <rect x="40" y="70" width="560" height="40" rx="8" fill="#4f7440" />
-  <text x="48" y="96" font-family="Inter, sans-serif" font-size="13" fill="#f3f7f1">lamella</text>
+  <rect x="40" y="70" width="560" height="40" fill="#000000" />
+  <text x="48" y="96" font-family="Inter, sans-serif" font-size="13" fill="#ffffff">lamella</text>
   <!-- setae -->
-  <g stroke="#3d5a32" stroke-width="2" fill="none">
+  <g stroke="#000000" stroke-width="2" fill="none">
     <path d="M80 110 L80 190" />
     <path d="M160 110 L160 190" />
     <path d="M240 110 L240 190" />
@@ -15,7 +15,7 @@
     <path d="M560 110 L560 190" />
   </g>
   <!-- spatulae fan -->
-  <g stroke="#7fa96b" stroke-width="1.5" fill="none">
+  <g stroke="#555555" stroke-width="1.5" fill="none">
     <path d="M80 190 L60 250 M80 190 L72 255 M80 190 L88 255 M80 190 L100 250" />
     <path d="M160 190 L140 250 M160 190 L152 255 M160 190 L168 255 M160 190 L180 250" />
     <path d="M240 190 L220 250 M240 190 L232 255 M240 190 L248 255 M240 190 L260 250" />
@@ -24,7 +24,7 @@
     <path d="M480 190 L460 250 M480 190 L472 255 M480 190 L488 255 M480 190 L500 250" />
     <path d="M560 190 L540 250 M560 190 L552 255 M560 190 L568 255 M560 190 L580 250" />
   </g>
-  <line x1="40" y1="270" x2="600" y2="270" stroke="#22321c" stroke-width="3" />
-  <text x="40" y="292" font-family="Inter, sans-serif" font-size="13" fill="#22321c">substrate — van der Waals contact across millions of spatulae</text>
-  <text x="40" y="330" font-family="Inter, sans-serif" font-size="12" fill="#4f7440">seta → spatula branching multiplies real contact area</text>
+  <line x1="40" y1="270" x2="600" y2="270" stroke="#000000" stroke-width="3" />
+  <text x="40" y="292" font-family="Inter, sans-serif" font-size="13" fill="#000000">substrate — van der Waals contact across millions of spatulae</text>
+  <text x="40" y="330" font-family="Inter, sans-serif" font-size="12" fill="#000000">seta → spatula branching multiplies real contact area</text>
 </svg>
