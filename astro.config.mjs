@@ -2,10 +2,10 @@ import { defineConfig } from "astro/config";
 import mdx from "@astrojs/mdx";
 import tailwind from "@astrojs/tailwind";
 
-// If deploying to GitHub Pages under a repo path, set `site` and `base`.
-// For a user/org root or Netlify, leave `base` as "/".
+// GitHub Pages project site: https://lens-thinkering.github.io/biomimicry-robotics-db/
+// Moving to a custom domain or user/org root? Update `site` and set `base` to "/".
 export default defineConfig({
-  site: "https://example.github.io",
-  base: "/",
+  site: "https://lens-thinkering.github.io",
+  base: "/biomimicry-robotics-db",
   integrations: [mdx(), tailwind()],
 });

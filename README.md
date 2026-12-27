@@ -57,9 +57,14 @@ Crossref so DOI checks use its faster "polite pool".
    `taxonomy.ts` if needed.
 3. `npm run validate` must pass. Leave `reviewed: false` until human sign-off.
 
-## Deploying under a sub-path
+## Deployment
 
-Set `site` and `base` in [`astro.config.mjs`](astro.config.mjs) (e.g.
-`base: "/biomimicry-robotics-db"` for a GitHub Pages project site). All internal
-links and local media go through `url()` in [`src/lib/site.ts`](src/lib/site.ts),
-which applies `base` — use it for any new link or `/public` asset.
+[`deploy.yml`](.github/workflows/deploy.yml) builds and publishes the site to
+GitHub Pages on every push to `main`. It needs **Settings → Pages → Source** set
+to "GitHub Actions" once.
+
+The site is served from a sub-path, so `site` and `base` are set in
+[`astro.config.mjs`](astro.config.mjs), and the dev server also runs under
+`/biomimicry-robotics-db/`. All internal links and local media go through
+`url()` in [`src/lib/site.ts`](src/lib/site.ts), which applies `base` — use it
+for any new link or `/public` asset.
