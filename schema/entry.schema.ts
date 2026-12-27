@@ -5,15 +5,8 @@ import { SUBFIELDS, MATURITY, LINEAGE, ORGANISMS, type Subfield } from "./taxono
 // Used by Astro content collection (build-time) AND scripts/validate.ts.
 // Keep entry.schema.json in sync (mirror for non-TS agents).
 //
-// SCHEMA VERSIONS — migration is "expand / contract":
-//   v1 (default)  original shape. Still accepted while entries are migrated.
-//   v2            entry declares `schemaVersion: 2` and gets the stricter rules
-//                 in `versionRules` below (lineage, transferGap, cited systems,
-//                 derived subfields, review metadata).
-// Once every entry is v2, delete the v1 branch and make the v2 fields required
-// in the object schema itself (the "contract" step).
-
-export const CURRENT_SCHEMA_VERSION = 2;
+// Every entry is schema v2 and says so with `schemaVersion: 2`. The field is
+// kept so that a future v3 can be told apart while entries are converted.
 
 const media = z.object({
   src: z.string(),                     // /public path or external URL
@@ -32,7 +25,7 @@ const reference = z.object({
   url: z.string().url().optional(),
 });
 
-// v2: a named robot system plus the citation that backs the robotics claim.
+// A named robot system plus the citation that backs the robotics claim.
 const exampleSystem = z.object({
   name: z.string(),
   org: z.string().optional(),          // lab or company
@@ -46,14 +39,13 @@ const engineeringInsight = z.object({
   principle: z.string(),               // the biological principle, 1 sentence
   roboticApplication: z.string(),      // how it maps to a robot, 1-2 sentences
   maturity: z.enum(MATURITY),          // how far the robot tech has got
-  lineage: z.enum(LINEAGE).optional(), // v2 required: direct | inspired | analogous
-  transferGap: z.string().optional(),  // v2 required: why it hasn't (fully) transferred
-  // v1: plain names. v2: exampleSystem objects only.
-  exampleSystems: z.array(z.union([z.string(), exampleSystem])).optional(),
+  lineage: z.enum(LINEAGE),            // how directly the tech descends from this organism
+  transferGap: z.string().regex(/\S/, "must not be empty"), // why it hasn't (fully) transferred
+  exampleSystems: z.array(exampleSystem).default([]),
 });
 
 export const entryObject = z.object({
-  schemaVersion: z.union([z.literal(1), z.literal(2)]).default(1),
+  schemaVersion: z.literal(2),
 
   slug: z.string().regex(/^[a-z0-9-]+$/),
   commonName: z.string(),
@@ -63,8 +55,7 @@ export const entryObject = z.object({
   summary: z.string().max(280),        // one-liner for cards
   explanation: z.string(),             // plain-language MDX body may extend this
 
-  // v1: required (>=1). v2: OMIT — derived from insights[].subfield.
-  subfields: z.array(z.enum(SUBFIELDS)).optional(),
+  // No `subfields` field: it is derived from insights[].subfield (see below).
   // Soft vocab: kept as strings so unknown terms don't hard-fail the build.
   // scripts/validate.ts warns when a term is outside taxonomy.ts MECHANISM_GROUPS.
   mechanisms: z.array(z.string()).default([]),
@@ -87,55 +78,34 @@ export const entryObject = z.object({
   //    paper — including exampleSystems[].ref — and systems are real).
   //  - reviewed: Landon has read the full entry end-to-end. Independent of the
   //    above — an entry can have verified references but still be an unread draft.
-  //    v2: reviewed: true also requires reviewedBy + reviewedAt.
+  //    reviewed: true also requires reviewedBy + reviewedAt.
   referencesVerified: z.boolean().default(false),
   reviewed: z.boolean().default(false),
   reviewedBy: z.string().optional(),
   reviewedAt: z.coerce.date().optional(),      // YYYY-MM-DD
-});
+}).strict(); // unknown top-level fields (e.g. a hand-written `subfields`) are errors
 
-type EntryInputShape = z.output<typeof entryObject>;
-type VersionedFields = Pick<
-  EntryInputShape,
-  "schemaVersion" | "subfields" | "insights" | "reviewed" | "reviewedBy" | "reviewedAt"
+type RuleFields = Pick<
+  z.output<typeof entryObject>,
+  "insights" | "reviewed" | "reviewedBy" | "reviewedAt"
 >;
 
-/** Per-version rules that can't be expressed in the object shape alone. */
-export function versionRules(e: VersionedFields, ctx: z.RefinementCtx): void {
+/** Rules that can't be expressed in the object shape alone. */
+export function entryRules(e: RuleFields, ctx: z.RefinementCtx): void {
   const issue = (path: (string | number)[], message: string) =>
     ctx.addIssue({ code: z.ZodIssueCode.custom, path, message });
 
-  if (e.schemaVersion === 1) {
-    if (!e.subfields || e.subfields.length === 0) {
-      issue(["subfields"], "v1 entries need at least one subfield");
-    }
-    return;
-  }
-
-  // ── v2 ──
-  if (e.subfields !== undefined) {
-    issue(["subfields"], "v2 derives subfields from insights[].subfield — remove this field");
-  }
-
   e.insights.forEach((ins, i) => {
     const at = (k: string, ...rest: (string | number)[]) => ["insights", i, k, ...rest];
-    if (!ins.lineage) issue(at("lineage"), "v2 requires lineage (direct | inspired | analogous)");
-    if (!ins.transferGap?.trim()) issue(at("transferGap"), "v2 requires transferGap");
 
-    const systems = ins.exampleSystems ?? [];
-    systems.forEach((s, j) => {
-      if (typeof s === "string") {
-        issue(at("exampleSystems", j), `v2 exampleSystems must be objects ({ name, org, year, ref }), got "${s}"`);
-      } else if (e.reviewed && !s.ref) {
+    ins.exampleSystems.forEach((s, j) => {
+      if (e.reviewed && !s.ref) {
         issue(at("exampleSystems", j, "ref"), `reviewed entries need a citation for "${s.name}"`);
       }
     });
 
-    if (ins.maturity === "deployed") {
-      const cited = systems.some((s) => typeof s !== "string" && s.ref);
-      if (!cited) {
-        issue(at("maturity"), "deployed requires at least one exampleSystem with a ref");
-      }
+    if (ins.maturity === "deployed" && !ins.exampleSystems.some((s) => s.ref)) {
+      issue(at("maturity"), "deployed requires at least one exampleSystem with a ref");
     }
   });
 
@@ -145,24 +115,19 @@ export function versionRules(e: VersionedFields, ctx: z.RefinementCtx): void {
   }
 }
 
-/** Fill `subfields` from insights for v2 (order of first appearance). */
-export function deriveSubfields<E extends { subfields?: Subfield[]; insights: { subfield: Subfield }[] }>(
+/** Add `subfields`, derived from the insights (order of first appearance). */
+export function deriveSubfields<E extends { insights: { subfield: Subfield }[] }>(
   e: E
 ): E & { subfields: Subfield[] } {
   return {
     ...e,
-    subfields: e.subfields ?? [...new Set(e.insights.map((i) => i.subfield))],
+    subfields: [...new Set(e.insights.map((i) => i.subfield))],
   };
 }
 
-export const entrySchema = entryObject.superRefine(versionRules).transform(deriveSubfields);
+export const entrySchema = entryObject.superRefine(entryRules).transform(deriveSubfields);
 
 export type Entry = z.output<typeof entrySchema>;
 export type Insight = Entry["insights"][number];
 export type ExampleSystem = z.output<typeof exampleSystem>;
 export type Reference = z.output<typeof reference>;
-
-/** Normalise v1 string systems and v2 objects to one shape for rendering. */
-export function systemsOf(ins: Pick<Insight, "exampleSystems">): ExampleSystem[] {
-  return (ins.exampleSystems ?? []).map((s) => (typeof s === "string" ? { name: s } : s));
-}

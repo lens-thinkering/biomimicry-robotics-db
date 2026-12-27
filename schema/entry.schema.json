@@ -7,11 +7,7 @@
       "properties": {
         "schemaVersion": {
           "type": "number",
-          "enum": [
-            1,
-            2
-          ],
-          "default": 1
+          "const": 2
         },
         "slug": {
           "type": "string",
@@ -41,23 +37,6 @@
         },
         "explanation": {
           "type": "string"
-        },
-        "subfields": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "enum": [
-              "manipulation",
-              "locomotion",
-              "sensing",
-              "control",
-              "structures-materials",
-              "actuation",
-              "energy",
-              "swarm-collective",
-              "human-robot-interaction"
-            ]
-          }
         },
         "mechanisms": {
           "type": "array",
@@ -108,67 +87,64 @@
                 ]
               },
               "transferGap": {
-                "type": "string"
+                "type": "string",
+                "pattern": "\\S"
               },
               "exampleSystems": {
                 "type": "array",
                 "items": {
-                  "anyOf": [
-                    {
+                  "type": "object",
+                  "properties": {
+                    "name": {
                       "type": "string"
                     },
-                    {
+                    "org": {
+                      "type": "string"
+                    },
+                    "year": {
+                      "type": "integer"
+                    },
+                    "ref": {
                       "type": "object",
                       "properties": {
-                        "name": {
+                        "title": {
                           "type": "string"
                         },
-                        "org": {
+                        "authors": {
                           "type": "string"
                         },
                         "year": {
                           "type": "integer"
                         },
-                        "ref": {
-                          "type": "object",
-                          "properties": {
-                            "title": {
-                              "type": "string"
-                            },
-                            "authors": {
-                              "type": "string"
-                            },
-                            "year": {
-                              "type": "integer"
-                            },
-                            "doi": {
-                              "type": "string"
-                            },
-                            "url": {
-                              "type": "string",
-                              "format": "uri"
-                            }
-                          },
-                          "required": [
-                            "title"
-                          ],
-                          "additionalProperties": false
+                        "doi": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
                         }
                       },
                       "required": [
-                        "name"
+                        "title"
                       ],
                       "additionalProperties": false
                     }
-                  ]
-                }
+                  },
+                  "required": [
+                    "name"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
               }
             },
             "required": [
               "subfield",
               "principle",
               "roboticApplication",
-              "maturity"
+              "maturity",
+              "lineage",
+              "transferGap"
             ],
             "additionalProperties": false
           },
@@ -295,6 +271,7 @@
         }
       },
       "required": [
+        "schemaVersion",
         "slug",
         "commonName",
         "organism",

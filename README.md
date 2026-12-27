@@ -34,10 +34,9 @@ Crossref so DOI checks use its faster "polite pool".
 - **Source of truth:** [`schema/entry.schema.ts`](schema/entry.schema.ts) (Zod).
   [`entry.schema.json`](schema/entry.schema.json) is a generated mirror for
   non-TS tooling.
-- **Schema versions:** entries with `schemaVersion: 2` get stricter rules
-  (lineage, transfer gap, cited robot systems, derived subfields). v1 entries
-  are still accepted while the migration runs — see
-  [MIGRATION_V2.md](MIGRATION_V2.md).
+- **Schema version:** every entry is `schemaVersion: 2`. Each insight needs a
+  lineage and a transfer gap, and `deployed` needs a cited robot system.
+  `subfields` is derived from the insights, so don't set it.
 - **Controlled vocab:** [`schema/taxonomy.ts`](schema/taxonomy.ts). `subfields`,
   `maturity`, `lineage` and `organism` are strict enums. `mechanisms` is soft
   and grouped into categories (`MECHANISM_GROUPS`). Unknown terms *warn* (they
@@ -52,8 +51,8 @@ Crossref so DOI checks use its faster "polite pool".
 
 ## Adding an entry
 
-1. Copy `_TEMPLATE.mdx` → `src/content/entries/<slug>.mdx` (slug = kebab-case of
-   the common name; filename must equal the `slug` field).
+1. Copy `_TEMPLATE.mdx` → `src/content/entries/<slug>.mdx` (slug =
+   `<organism>-<strategy>`; filename must equal the `slug` field).
 2. Fill every required field. Use taxonomy terms; add new mechanisms to
    `taxonomy.ts` if needed.
 3. `npm run validate` must pass. Leave `reviewed: false` until human sign-off.

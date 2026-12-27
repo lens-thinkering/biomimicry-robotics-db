@@ -1,13 +1,13 @@
 ---
 import { SUBFIELD_META, LINEAGE_META, MATURITY_META } from "../../schema/taxonomy";
-import { systemsOf, type Insight } from "../../schema/entry.schema";
+import type { Insight } from "../../schema/entry.schema";
 import { url } from "../lib/site";
 
 const { insight } = Astro.props as { insight: Insight };
 
 const maturity = MATURITY_META[insight.maturity];
-const lineage = insight.lineage ? LINEAGE_META[insight.lineage] : undefined;
-const systems = systemsOf(insight).map((s) => ({
+const lineage = LINEAGE_META[insight.lineage];
+const systems = insight.exampleSystems.map((s) => ({
   name: s.name,
   detail: [s.org, s.year].filter(Boolean).join(", "),
   href: s.ref?.doi ? `https://doi.org/${s.ref.doi}` : s.ref?.url,
@@ -25,19 +25,11 @@ const systems = systemsOf(insight).map((s) => ({
     <dt>Maturity</dt>
     <dd>{maturity.label}. <span class="quiet">{maturity.blurb}</span></dd>
 
-    {lineage && (
-      <>
-        <dt>Lineage</dt>
-        <dd>{lineage.label}. <span class="quiet">{lineage.blurb}</span></dd>
-      </>
-    )}
+    <dt>Lineage</dt>
+    <dd>{lineage.label}. <span class="quiet">{lineage.blurb}</span></dd>
 
-    {insight.transferGap && (
-      <>
-        <dt>Still hard</dt>
-        <dd>{insight.transferGap}</dd>
-      </>
-    )}
+    <dt>Still hard</dt>
+    <dd>{insight.transferGap}</dd>
 
     {systems.length > 0 && (
       <>
