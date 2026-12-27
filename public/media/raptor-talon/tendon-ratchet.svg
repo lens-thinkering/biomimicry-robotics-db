@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 294" role="img" aria-label="Bumps on a toe tendon and ridges on its sheath slide apart when loose and lock together when gripping">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="294" fill="#fff"/>
+<path class="h" d="M320 20L320 250"/>
+<text class="t k" x="24" y="34">Toes loose</text>
+<text class="t k" x="344" y="34">Toes gripping</text>
+<path class="p" d="M24 84L296 84L296 112L254 112L232 126L228 112L228 112L206 126L202 112L202 112L180 126L176 112L176 112L154 126L150 112L150 112L128 126L124 112L124 112L102 126L98 112L98 112L76 126L72 112L24 112Z"/>
+<path class="mid" d="M24 180L296 180L296 146L254 132L232 146L228 132L228 132L206 146L202 132L202 132L180 146L176 132L176 132L154 146L150 132L150 132L128 146L124 132L124 132L102 146L98 132L98 132L76 146L72 132L24 146Z"/>
+<path class="p" d="M344 84L616 84L616 112L574 112L552 126L548 112L548 112L526 126L522 112L522 112L500 126L496 112L496 112L474 126L470 112L470 112L448 126L444 112L444 112L422 126L418 112L418 112L396 126L392 112L344 112Z"/>
+<path class="mid" d="M344 161L616 161L616 127L574 113L552 127L548 113L548 113L526 127L522 113L522 113L500 127L496 113L496 113L474 127L470 113L470 113L448 127L444 113L444 113L422 127L418 113L418 113L396 127L392 113L344 127Z"/>
+<text class="t" x="160" y="74" text-anchor="middle">tendon that curls the toe</text>
+<text class="t" x="160" y="206" text-anchor="middle">sheath around it</text>
+<text class="t k" x="160" y="236" text-anchor="middle">slides freely</text>
+<path class="l b a" d="M430 64L350 64"/>
+<text class="t" x="444" y="70">prey pulls back</text>
+<text class="t" x="480" y="190" text-anchor="middle">bumps and ridges mesh</text>
+<text class="t k" x="480" y="220" text-anchor="middle">holds without slipping</text>
+<text class="t q" x="24" y="278">The muscle does not have to pull as hard to keep the grip. Simplified.</text>
+</svg>
