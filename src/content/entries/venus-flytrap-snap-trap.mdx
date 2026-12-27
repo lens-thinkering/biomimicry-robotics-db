@@ -1,0 +1,97 @@
+---
+schemaVersion: 2
+slug: venus-flytrap-snap-trap
+commonName: Venus flytrap
+scientificName: Dionaea muscipula
+organism: plant
+summary: "A Venus flytrap shuts in about a tenth of a second without muscles: the curved leaf stores strain, then flips. A real flytrap has even been used as a robot's gripper."
+explanation: >
+  The trap's two lobes are curved and under strain, like a jar lid ready to pop.
+  When an insect touches the trigger hairs twice in quick succession, the plant
+  shifts water between layers of the leaf. That pushes the lobes past a tipping
+  point, and they flip to the opposite curve in about a tenth of a second. The
+  plant must be well watered for this to work. The rule of two touches helps it
+  ignore raindrops and other false alarms.
+mechanisms:
+  - snap-buckling
+  - elastic-energy-storage
+insights:
+  - subfield: actuation
+    principle: A curved sheet with two stable shapes needs only a small push to flip quickly from one to the other.
+    roboticApplication: Fast grippers made of curved carbon-fibre sheets that snap shut after a small pull from a wire, closing within about a tenth of a second.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      A snap is all or nothing, so grip force and closing speed are hard to
+      adjust. The gripper must be opened again before the next catch, and the
+      heated wires that trigger it need time to cool.
+    exampleSystems:
+      - name: Flytrap-inspired robot
+        org: Seoul National University
+        year: 2014
+        ref:
+          title: Flytrap-inspired robot using structurally integrated actuation based on bistability and a developable surface
+          authors: Kim, Koh, Lee, Ryu, Cho, Cho
+          year: 2014
+          doi: 10.1088/1748-3182/9/3/036004
+  - subfield: control
+    principle: Sensing and closing can be built into one part, so the trap reacts without a separate controller.
+    roboticApplication: A tiny gripper on the end of an optical fibre that closes by itself when an object reflects light back onto it.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      It is very small and responds to how much light an object reflects, so
+      dark objects or bright surroundings could fool it. Unlike the plant, it
+      does not wait for a second signal before closing.
+    exampleSystems:
+      - name: Light-driven artificial flytrap
+        org: Tampere University of Technology
+        year: 2017
+        ref:
+          title: A light-driven artificial flytrap
+          authors: Wani, Zeng, Priimagi
+          year: 2017
+          doi: 10.1038/ncomms15546
+  - subfield: manipulation
+    principle: The living trap is already a gentle gripper that can be set off by an electrical signal.
+    roboticApplication: A cut flytrap leaf fixed to a robot arm, closed on command through a soft electrode. It picked up a wire half a millimetre thick.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The trap takes hours to reopen, so it gets one try, and a cut leaf does
+      not last long. It is a striking test of linking plants to machines, not a
+      practical gripper.
+    exampleSystems:
+      - name: Robot arm with a living flytrap gripper
+        org: Nanyang Technological University
+        year: 2021
+        ref:
+          title: An on-demand plant-based actuator created using conformable electrodes
+          authors: Li, Matsuhisa, Liu, Wang, Luo, Cai, Chen, Zhang, Li, Liu, Lv, Zhang, Chen
+          year: 2021
+          doi: 10.1038/s41928-020-00530-4
+references:
+  - title: How the Venus flytrap snaps
+    authors: Forterre, Skotheim, Dumais, Mahadevan
+    year: 2005
+    doi: 10.1038/nature03185
+  - title: Snapping mechanics of the Venus flytrap (Dionaea muscipula)
+    authors: Sachse, Westermeier, Mylo, Nadasdi, Bischoff, Speck, Poppinga
+    year: 2020
+    doi: 10.1073/pnas.2002707117
+  - title: The Venus Flytrap Dionaea muscipula Counts Prey-Induced Action Potentials to Induce Sodium Uptake
+    authors: Böhm, Scherzer, Krol, Kreuzer, von Meyer, Lorey, Mueller, Shabala, Monte, Solano, Al-Rasheid, Rennenberg, Shabala, Neher, Hedrich
+    year: 2016
+    doi: 10.1016/j.cub.2015.11.057
+  - title: A robot arm toting a Venus flytrap can grab delicate objects
+    authors: Science News
+    year: 2021
+    url: https://www.sciencenews.org/article/robot-arm-venus-flytrap-can-grab-delicate-objects
+tags: [bistable, fast-actuation, gripper, plant-robot]
+relatedSlugs:
+  - earwig-wing-folding
+  - click-beetle-snap-jump
+  - passionflower-tendril-turgor
+referencesVerified: true
+reviewed: false
+---

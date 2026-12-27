@@ -1,0 +1,79 @@
+---
+schemaVersion: 2
+slug: harbor-seal-whiskers
+commonName: Harbor seal
+scientificName: Phoca vitulina
+organism: animal
+summary: A blindfolded harbor seal can follow the trail of something that swam past many seconds earlier. Its wavy whiskers stay quiet in smooth water and shake when they cross a wake.
+explanation: >
+  Moving fish leave swirls in the water that can last for minutes. Harbor seals
+  follow these trails with their whiskers, even when blindfolded, and one seal
+  could tell apart paddles of different sizes and shapes by the wakes they left.
+  The whiskers are not smooth. Their wavy outline breaks up the swirls that
+  would normally make a rod vibrate as it is dragged through water. The seal's
+  own swimming therefore causes little shaking, and a wake stands out.
+mechanisms:
+  - flow-sensing
+  - vibration-sensing
+insights:
+  - subfield: sensing
+    principle: A wavy whisker barely vibrates in smooth water but swings strongly inside a wake, so its shape filters out self-made noise.
+    roboticApplication: Whisker-shaped sensors that let an underwater vehicle measure flow, and later perhaps notice and follow the wake of a fish, diver or other vehicle.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The sensor has worked at sea for measuring flow, but wake detection was
+      shown in controlled tests with a known wake. Natural water is full of
+      other swirls, and we found no vehicle that tracks a wake by whisker as a
+      seal does.
+    exampleSystems:
+      - name: Seal-whisker flow sensor
+        org: Massachusetts Institute of Technology
+        year: 2013
+        ref:
+          title: Calibration and validation of a harbor seal whisker-inspired flow sensor
+          authors: Beem, Hildner, Triantafyllou
+          year: 2013
+          doi: 10.1088/0964-1726/22/1/014012
+  - subfield: sensing
+    principle: Comparing several whiskers at once gives more information about a wake than any single whisker.
+    roboticApplication: Arrays of whisker-like sensors for tracking moving objects underwater. One prototype was carried by a trained seal beside its own whiskers while it chased a small submarine.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      In that test the seal did the tracking and the device only recorded.
+      Turning whisker signals into steering decisions, in real time and on a
+      moving vehicle, is the missing step.
+    exampleSystems:
+      - name: WIDTS (Wake Information Detection and Tracking System)
+        org: University of Virginia / University of California, Santa Cruz
+        year: 2016
+        ref:
+          title: Development of an artificial sensor for hydrodynamic detection inspired by a seal’s whisker array
+          authors: Eberhardt, Wakefield, Murphy, Casey, Shakhsheer, Calhoun, Reichmuth
+          year: 2016
+          doi: 10.1088/1748-3190/11/5/056011
+references:
+  - title: Harbor seal vibrissa morphology suppresses vortex-induced vibrations
+    authors: Hanke, Witte, Miersch, Brede, Oeffner, Michael, Hanke, Leder, Dehnhardt
+    year: 2010
+    doi: 10.1242/jeb.043216
+  - title: Hydrodynamic Trail-Following in Harbor Seals (Phoca vitulina)
+    authors: Dehnhardt, Mauck, Hanke, Bleckmann
+    year: 2001
+    doi: 10.1126/science.1060514
+  - title: Hydrodynamic discrimination of wakes caused by objects of different size or shape in a harbour seal (Phoca vitulina)
+    authors: Wieskotten, Mauck, Miersch, Dehnhardt, Hanke
+    year: 2011
+    doi: 10.1242/jeb.053926
+  - title: Wake-induced ‘slaloming’ response explains exquisite sensitivity of seal whisker-like sensors
+    authors: Beem, Triantafyllou
+    year: 2015
+    doi: 10.1017/jfm.2015.513
+tags: [whiskers, vibrissae, wake-tracking, underwater-sensing]
+relatedSlugs:
+  - cavefish-lateral-line
+  - trout-vortex-slalom
+referencesVerified: true
+reviewed: false
+---

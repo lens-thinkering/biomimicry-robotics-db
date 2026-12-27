@@ -1,0 +1,76 @@
+---
+schemaVersion: 2
+slug: mantis-shrimp-polarization-vision
+commonName: Mantis shrimp
+scientificName: Stomatopoda (e.g. Odontodactylus scyllarus)
+organism: animal
+summary: Mantis shrimp see polarized light, a property of light that people barely notice, and roll their eyes to make polarized objects stand out from the background.
+explanation: >
+  Light waves can vibrate in a particular direction, which is called
+  polarization. Many animals sense this, but some mantis shrimp also see
+  circular polarization, where the direction turns like a corkscrew. Their eyes
+  move separately, and they roll them to the angle that gives the strongest
+  contrast between an object and what lies behind it. Some species have 12 types
+  of colour receptor, yet they are surprisingly poor at telling similar colours
+  apart. They seem to recognise colours quickly by scanning instead of comparing
+  them finely.
+mechanisms:
+  - polarization-sensing
+insights:
+  - subfield: sensing
+    principle: Seeing polarization adds information that brightness and colour miss, especially underwater where other cues are weak.
+    roboticApplication: Cameras that record polarization in every pixel, to improve contrast underwater or to estimate position from the pattern of light in the water.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The underwater positioning test was accurate only to about 61 kilometres,
+      so for now it could support other navigation, not replace it. It depends
+      on daylight. The filters over the pixels also block some light and cut
+      image detail.
+    exampleSystems:
+      - name: Bio-inspired colour and polarization camera
+        org: Washington University in St. Louis / University of Illinois Urbana-Champaign
+        year: 2017
+        ref:
+          title: Bio-inspired color-polarization imager for real-time in situ imaging
+          authors: Garcia, Edmiston, Marinov, Vail, Gruev
+          year: 2017
+          doi: 10.1364/optica.4.001263
+      - name: Underwater positioning from polarized light
+        org: University of Illinois Urbana-Champaign / University of Queensland
+        year: 2018
+        ref:
+          title: Bioinspired polarization vision enables underwater geolocalization
+          authors: Powell, Garnett, Marshall, Rizk, Gruev
+          year: 2018
+          doi: 10.1126/sciadv.aao6841
+  - subfield: sensing
+    principle: Rolling the eye to the best angle increases the contrast between an object and its background.
+    roboticApplication: A robot could roll a simple polarized camera to the angle that makes a target stand out most, before trying to identify it. This is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      Turning a camera takes time and adds moving parts, while a sensor that
+      records several angles at once avoids the problem. Rolling would be worth
+      it only if the simpler sensor were cheaper, sharper or better in low
+      light.
+references:
+  - title: Dynamic polarization vision in mantis shrimps
+    authors: Daly, How, Partridge, Temple, Marshall, Cronin, Roberts
+    year: 2016
+    doi: 10.1038/ncomms12140
+  - title: Circular Polarization Vision in a Stomatopod Crustacean
+    authors: Chiou, Kleinlogel, Cronin, Caldwell, Loeffler, Siddiqi, Goldizen, Marshall
+    year: 2008
+    doi: 10.1016/j.cub.2008.02.066
+  - title: A Different Form of Color Vision in Mantis Shrimp
+    authors: Thoen, How, Chiou, Marshall
+    year: 2014
+    doi: 10.1126/science.1245824
+tags: [polarization, color-vision, compound-eye, active-vision]
+relatedSlugs:
+  - dung-beetle-milky-way-compass
+  - desert-ant-path-integration
+referencesVerified: true
+reviewed: false
+---

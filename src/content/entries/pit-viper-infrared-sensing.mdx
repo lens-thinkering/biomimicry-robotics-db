@@ -1,0 +1,65 @@
+---
+schemaVersion: 2
+slug: pit-viper-infrared-sensing
+commonName: Pit viper
+scientificName: Crotalinae
+organism: animal
+summary: Pit vipers feel the warmth of prey with a thin membrane inside a pit on each side of the face. The heat image is blurry, and the brain combines it with sight.
+explanation: >
+  A pit viper has a small pit between the eye and nostril on each side of its
+  head, with a thin membrane stretched inside. Warmth from an animal heats the
+  membrane very slightly, and nerve endings packed with heat-sensitive proteins
+  respond. The pit opening works a little like a pinhole camera, but modelling
+  suggests the picture is badly focused and has low contrast, so a snake cannot
+  simply strike at the brightest spot. In the rattlesnake brain, some nerve
+  cells combine heat and sight, and a few respond only when both are present.
+mechanisms:
+  - thermoreception
+insights:
+  - subfield: sensing
+    principle: A thin material that reacts strongly to tiny changes in warmth can sense a warm body without touching it.
+    roboticApplication: Flexible temperature-sensing layers for robot skin and artificial limbs, able to feel surface temperature and notice a warm hand nearby.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The film maps temperature on a flexible sheet but has not been shown as a
+      full robot skin in use. Moisture, bending and changes in room temperature
+      can all disturb a sensor this sensitive.
+    exampleSystems:
+      - name: Pectin film modelled on the pit membrane
+        org: ETH Zurich / California Institute of Technology
+        year: 2017
+        ref:
+          title: Biomimetic temperature-sensing layer for artificial skins
+          authors: Di Giacomo, Bonanomi, Costanza, Maresca, Daraio
+          year: 2017
+          doi: 10.1126/scirobotics.aai9251
+  - subfield: sensing
+    principle: Some brain cells respond only when heat and sight agree, which may help a snake pick out what matters.
+    roboticApplication: Robots already combine thermal and ordinary cameras. A snake-like version could use a very cheap, blurry heat sensor that only confirms or rejects what the main camera sees. This is our suggestion.
+    maturity: concept
+    lineage: inspired
+    transferGap: >
+      Demanding that both senses agree would miss a warm animal hidden from the
+      camera, or a person whose clothing is at room temperature. The rule would
+      need to change with the situation.
+references:
+  - title: Molecular basis of infrared detection by snakes
+    authors: Gracheva, Ingolia, Kelly, Cordero-Morales, Hollopeter, Chesler, Sánchez, Perez, Weissman, Julius
+    year: 2010
+    doi: 10.1038/nature08943
+  - title: The imaging properties and sensitivity of the facial pits of pitvipers as determined by optical and heat-transfer analysis
+    authors: Bakken, Krochmal
+    year: 2007
+    doi: 10.1242/jeb.006965
+  - title: Integration of Visual and Infrared Information in Bimodal Neurons in the Rattlesnake Optic Tectum
+    authors: Newman, Hartline
+    year: 1981
+    doi: 10.1126/science.7256281
+tags: [infrared, thermal-sensing, robot-skin, sensor-fusion]
+relatedSlugs:
+  - fire-beetle-infrared-sensing
+  - crocodile-skin-pressure-domes
+referencesVerified: true
+reviewed: false
+---

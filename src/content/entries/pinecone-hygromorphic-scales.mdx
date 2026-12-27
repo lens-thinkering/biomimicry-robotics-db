@@ -1,0 +1,89 @@
+---
+schemaVersion: 2
+slug: pinecone-hygromorphic-scales
+commonName: Pinecone
+scientificName: Pinus spp.
+organism: plant
+summary: Pinecone scales open in dry air and close when wet, using dead tissue and no energy from the tree. They move so slowly that the motion is hard to see.
+explanation: >
+  Each scale has layers that swell by different amounts when they take up water.
+  As the cone gets wet, the outer layer lengthens more than the inner one and
+  the scale bends shut. As it dries, the scale opens and the seeds can blow
+  away. The tissue is already dead, so all the energy comes from changes in the
+  air. The movement is extremely slow. A 2022 study traced this to bundles of
+  spring-shaped and square tubes that pull the scale, and to a neighbouring
+  tissue that holds on to its water.
+mechanisms:
+  - hygromorphic-actuation
+insights:
+  - subfield: actuation
+    principle: Layers that swell by different amounts bend when the humidity changes, and slow-drying tissue sets the pace.
+    roboticApplication: Soft actuators that move too slowly to be noticed, for camouflage or for robots that must not disturb what is around them.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Movement this slow suits only a few jobs, and it depends on moisture that
+      a robot cannot easily control outdoors. The force and lifetime under real
+      loads would need to be shown.
+    exampleSystems:
+      - name: Ultra-slow soft actuators
+        org: Technical Institute of Physics and Chemistry, Chinese Academy of Sciences / Beihang University
+        year: 2022
+        ref:
+          title: Unperceivable motion mimicking hygroscopic geometric reshaping of pine cones
+          authors: Zhang, Yang, Xu, Liu, Liu, Jiang, Wang
+          year: 2022
+          doi: 10.1038/s41563-022-01391-2
+  - subfield: structures-materials
+    principle: The direction of the fibres in a sheet decides how it will bend, so the movement is built into the material.
+    roboticApplication: 3D-printed panels that open and close with the weather without motors or wiring. A set was tested for more than a year and then fitted to a real building.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The panels follow the weather, not a command, so they cannot be opened on
+      demand. Sun, rain and dirt slowly change how the material responds. This
+      is a building part, and its use on robots is still an idea.
+    exampleSystems:
+      - name: 4D-printed weather-responsive shading
+        org: University of Stuttgart / University of Freiburg
+        year: 2024
+        ref:
+          title: Weather-responsive adaptive shading through biobased and bioinspired hygromorphic 4D-printing
+          authors: Cheng, Tahouni, Sahin, Ulrich, Lajewski, Bonten, Wood, Rühe, Speck, Menges
+          year: 2024
+          doi: 10.1038/s41467-024-54808-8
+  - subfield: locomotion
+    principle: Bending back and forth becomes forward travel if the feet slip in one direction only.
+    roboticApplication: Tiny robots that crawl on changes in humidity alone. One crossed a lab dish and sterilised a trail with no power supply.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The robot moves only while the humidity around it keeps changing, for
+      example as it bends towards and away from a damp surface. It cannot steer,
+      and it can carry very little.
+    exampleSystems:
+      - name: Hygrobot
+        org: Seoul National University
+        year: 2018
+        ref:
+          title: "Hygrobot: A self-locomotive ratcheted actuator powered by environmental humidity"
+          authors: Shin, Ha, Lee, Park, Park, Choi, Cho, Kim
+          year: 2018
+          doi: 10.1126/scirobotics.aar2629
+references:
+  - title: How pine cones open
+    authors: Dawson, Vincent, Rocca
+    year: 1997
+    doi: 10.1038/37745
+  - title: "Hygromorphs: from pine cones to biomimetic bilayers"
+    authors: Reyssat, Mahadevan
+    year: 2009
+    doi: 10.1098/rsif.2009.0184
+tags: [hygromorph, passive-actuation, bilayer, 4d-printing]
+relatedSlugs:
+  - storksbill-self-drilling-seed
+  - bacterial-spore-evaporation-engine
+  - dandelion-seed-flight
+referencesVerified: true
+reviewed: false
+---

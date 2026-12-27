@@ -1,46 +1,71 @@
 ---
+schemaVersion: 2
 slug: honeybee-waggle
 commonName: Honeybee (waggle dance)
 scientificName: Apis mellifera
 organism: collective
-summary: Forager honeybees encode the direction and distance of a food source in the angle and duration of a figure-eight "waggle" dance performed inside the dark hive.
+summary: "A returning honeybee dances to tell others where food is: the angle of the dance gives direction and its length gives distance. A robot bee has sent real bees flying."
 explanation: >
-  When a forager bee finds a good food source, she returns to the hive and
-  performs a repeated figure-eight dance on the vertical honeycomb. The
-  angle of the straight "waggle run" relative to straight-up encodes the
-  direction to the source relative to the sun, and the duration of the
-  waggle run encodes distance. Nearby bees follow along in the dark, sensing
-  the dance through vibration and touch, and use the decoded vector to fly
-  directly to the source without having seen it themselves. It is one of
-  the clearest known cases of a non-human animal using a symbolic, spatial
-  "language" to transfer information between individuals.
-subfields:
-  - human-robot-interaction
-  - swarm-collective
+  In the dark hive, a forager runs forward while shaking her body, circles back
+  and repeats. The angle of the run compared with straight up matches the
+  direction of the food compared with the sun, and a longer run means a greater
+  distance. Nearby bees follow the dancer closely and then fly out. The code is
+  useful but not exact. Each bee has her own way of turning distance into dance
+  time, so a follower could misjudge the distance by as much as half.
 mechanisms:
   - social-signaling
 insights:
   - subfield: swarm-collective
-    principle: A simple, low-bandwidth motion code (angle and duration) can transmit precise spatial vector information between agents without shared vision or language.
-    roboticApplication: Informs compact inter-robot signaling schemes for swarm robots that must share target locations using local, short-range cues (vibration, light pulses, movement) instead of radio.
+    principle: Direction and distance can be packed into one simple, repeated movement.
+    roboticApplication: Robots that talk to animals in their own signals. A dancing robot bee attracted followers in the hive, and radar tracking showed that the bees used its dance to adjust their flight.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The robot was a research tool worked by the experimenters, and the report
+      is a preprint, not a journal paper. It is still not clear which parts of
+      the dance matter most to the bees, so building a robot that recruits them
+      reliably is difficult.
     exampleSystems:
-      - RoboBee waggle-dance decoding studies (Michelsen robotic bee model)
-  - subfield: human-robot-interaction
-    principle: Encoding spatial information as a physical, repeatable motion pattern lets other agents "read" direction and distance intuitively through observation alone.
-    roboticApplication: Suggests using structured robot motion (not just lights or sound) as a legible communication channel for indicating direction or target location to co-located humans or robots.
-    maturity: concept
-media: []
+      - name: RoboBee (dancing honeybee robot)
+        org: Freie Universität Berlin
+        year: 2018
+        ref:
+          title: Dancing Honey bee Robot Elicits Dance-Following and Recruits Foragers
+          authors: Landgraf, Bierbach, Kirbach, Cusing, Oertel, Lehmann, Greggers, Menzel, Rojas
+          year: 2018
+          url: https://arxiv.org/abs/1803.07126
+  - subfield: swarm-collective
+    principle: A movement that others can see works as a message when no other channel is available.
+    roboticApplication: Robots that pass on a location by driving or flying a set shape for another robot's camera to read, for places where radio is blocked.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      Moving in a pattern takes far more time and energy than a radio message,
+      and the watching robot needs a clear view. In the physical test, shapes
+      were read correctly 90 percent of the time, so messages would need
+      repeating or checking.
+    exampleSystems:
+      - name: Robots that signal by moving in shapes
+        org: University of Maryland / Indian Institute of Science
+        year: 2022
+        ref:
+          title: Bio-Inspired Vision and Gesture-Based Robot-Robot Interaction for Human-Cooperative Package Delivery
+          authors: Joshi, Roy Chowdhury
+          year: 2022
+          doi: 10.3389/frobt.2022.915884
 references:
-  - title: "The Dance Language and Orientation of Bees"
-    authors: von Frisch
-    year: 1967
-  - title: "How honeybees perceive communication dances, studied by means of a mechanical model"
+  - title: How honeybees perceive communication dances, studied by means of a mechanical model
     authors: Michelsen, Andersen, Storm, Kirchner, Lindauer
     year: 1992
-    doi: 10.1007/BF00166696
-tags: [waggle-dance, spatial-communication, swarm-signaling]
-relatedSlugs: []
-reviewed: false
+    doi: 10.1007/bf00166696
+  - title: "Dancing to her own beat: honey bee foragers communicate via individually calibrated waggle dances"
+    authors: Schürch, Ratnieks, Samuelson, Couvillon
+    year: 2016
+    doi: 10.1242/jeb.134874
+tags: [waggle-dance, spatial-communication, animal-robot-interaction]
+relatedSlugs:
+  - honeybee-stop-signal
+  - rock-ant-tandem-running
 referencesVerified: true
+reviewed: false
 ---

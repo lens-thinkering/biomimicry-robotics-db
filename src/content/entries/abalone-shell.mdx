@@ -1,43 +1,47 @@
 ---
+schemaVersion: 2
 slug: abalone-shell
-commonName: Abalone (nacre / mother-of-pearl)
+commonName: Abalone (mother-of-pearl)
 scientificName: Haliotis spp.
 organism: animal
-summary: Abalone shell's inner nacre layer stacks microscopic mineral bricks in a protein mortar, making a ceramic composite thousands of times tougher than its mineral alone.
+summary: The shiny inner layer of an abalone shell is mostly brittle mineral, yet it is hard to break. Tiny stacked tiles slide a little and make cracks take the long way round.
 explanation: >
-  Nacre is built from flat hexagonal tablets of aragonite (a brittle calcium
-  carbonate mineral) stacked like bricks and glued together with thin layers
-  of elastic protein "mortar." When the shell is struck, cracks cannot
-  travel straight through this brick-and-mortar arrangement — they are
-  forced to zigzag around each tablet, and the protein layers stretch,
-  tablets slide past each other, and friction dissipates energy along the
-  way. This layered interlocking architecture makes nacre roughly 3,000
-  times tougher (harder to fracture) than pure aragonite crystal, despite
-  being built from over 95% brittle mineral by weight.
-subfields:
-  - structures-materials
+  Mother-of-pearl, or nacre, is built like a wall of microscopic tiles with a
+  very thin layer of soft protein between them. A crack cannot run straight
+  through. It has to wind around the tiles, and pulling the tiles apart makes
+  them slide and rub, which uses up energy. The tiles are also slightly wavy, so
+  they jam as they slide, and this spreads the damage over a wider area instead
+  of letting one crack grow. The result is far tougher than the plain mineral it
+  is made from.
 mechanisms:
   - interlocking-armor
-  - self-healing
 insights:
   - subfield: structures-materials
-    principle: Stacking stiff mineral tablets with thin compliant organic layers forces cracks to take a longer, energy-dissipating zigzag path instead of splitting the material cleanly.
-    roboticApplication: Nacre-inspired brick-and-mortar composite armor and structural panels for robot chassis and protective housings that need high toughness at low weight, using layered ceramic-polymer or glass-polymer laminates.
-    maturity: lab-demo
-    exampleSystems:
-      - Nacre-mimetic layered ceramic composites (Ritchie/Espinosa labs)
-      - 3D-printed brick-and-mortar armor plating
+    principle: Stiff tiles joined by a thin soft layer can slide slightly, so a hit is spread out instead of starting one fatal crack.
+    roboticApplication: Tough, light covers for robots, such as impact-resistant windows over cameras. Labs have already made see-through glass panels and ceramics on the same tile-and-glue plan. Using them on robots is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      We searched and found no robot that uses a nacre-like part. Copying the
+      structure in large or curved pieces is slow and costly, the soft layer can
+      weaken with heat, and ordinary tough plastic is often good enough.
 references:
-  - title: "Tough, Bio-Inspired Hybrid Materials"
-    authors: Munch, Launey, Alsem, Saiz, Tomsia, Ritchie
-    year: 2008
-    doi: 10.1126/science.1164865
   - title: "On the mechanics of mother-of-pearl: A key feature in the material hierarchical structure"
     authors: Barthelat, Tang, Zavattieri, Li, Espinosa
     year: 2007
     doi: 10.1016/j.jmps.2006.07.007
-tags: [nacre, composite, toughness, biomineral, brick-and-mortar]
-relatedSlugs: []
+  - title: Impact-resistant nacre-like transparent materials
+    authors: Yin, Hannard, Barthelat
+    year: 2019
+    doi: 10.1126/science.aaw8988
+  - title: Tough, Bio-Inspired Hybrid Materials
+    authors: Munch, Launey, Alsem, Saiz, Tomsia, Ritchie
+    year: 2008
+    doi: 10.1126/science.1164865
+tags: [nacre, composite, toughness, brick-and-mortar]
+relatedSlugs:
+  - ironclad-beetle-jigsaw-seam
+  - pangolin-overlapping-scales
 referencesVerified: true
 reviewed: false
 ---

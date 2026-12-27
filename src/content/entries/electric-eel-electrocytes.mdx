@@ -1,0 +1,61 @@
+---
+schemaVersion: 2
+slug: electric-eel-electrocytes
+commonName: Electric eel
+scientificName: Electrophorus spp.
+organism: animal
+summary: An electric eel stacks thousands of cells, each making a tiny voltage, to reach hundreds of volts. The record is 860 volts. Soft gel batteries copy the stacking.
+explanation: >
+  Each electric cell, or electrocyte, makes only a small voltage by letting
+  charged particles flow across its membrane. Thousands lined up in a row add up
+  to a powerful shock, much like batteries in a torch. One species has been
+  measured at 860 volts. Eels use this in clever ways. Short pairs or triplets
+  of pulses make a hidden fish twitch and give itself away, and a rapid volley
+  then freezes its muscles. With difficult prey, an eel curls its tail around to
+  at least double the electric field.
+mechanisms:
+  - bioelectrogenesis
+insights:
+  - subfield: energy
+    principle: Many weak cells stacked in a row and switched on together can give a high voltage from soft, wet materials.
+    roboticApplication: Soft, bendable power sources for soft robots or implants. A stack of thousands of gel compartments reached 110 volts when pressed together. Powering a robot this way is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The voltage is high but the power is very small, and we found no robot
+      that runs on one. The gels lose their charge difference as they are used
+      and must be recharged, while an eel keeps restoring its own using food.
+  - subfield: sensing
+    principle: A brief test pulse can make something hidden reveal itself before the full effort is spent.
+    roboticApplication: A robot could send a cheap, short probe, such as a light tap or a sound, and act fully only if something responds. This is our suggestion. It borrows the two-step strategy, not the shock.
+    maturity: concept
+    lineage: inspired
+    transferGap: >
+      The eel's trick works because the pulse directly triggers muscles in its
+      prey. Most objects a robot looks for do not react, so a probe would have
+      to be designed for each kind of target.
+references:
+  - title: An electric-eel-inspired soft power source from stacked hydrogels
+    authors: Schroeder, Guha, Lamoureux, VanRenterghem, Sept, Shtein, Yang, Mayer
+    year: 2017
+    doi: 10.1038/nature24670
+  - title: Unexpected species diversity in electric eels with a description of the strongest living bioelectricity generator
+    authors: de Santana, Crampton, Dillman, Frederico, Sabaj, Covain, Ready, Zuanon, de Oliveira, Mendes-Júnior, Bastos, Teixeira, Mol, Ohara, Castro, Peixoto, Nagamachi, Sousa, Montag, Ribeiro, Waddell, Piorsky, Vari, Wosiacki
+    year: 2019
+    doi: 10.1038/s41467-019-11690-z
+  - title: The shocking predatory strike of the electric eel
+    authors: Catania
+    year: 2014
+    doi: 10.1126/science.1260807
+  - title: Electric Eels Concentrate Their Electric Field to Induce Involuntary Fatigue in Struggling Prey
+    authors: Catania
+    year: 2015
+    doi: 10.1016/j.cub.2015.09.036
+tags: [soft-power-source, hydrogel, high-voltage, active-sensing]
+relatedSlugs:
+  - elephantnose-fish-electric-sense
+  - electric-fish-jamming-avoidance
+  - electroactive-bacteria-robot-power
+referencesVerified: true
+reviewed: false
+---

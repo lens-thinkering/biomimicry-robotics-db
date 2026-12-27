@@ -1,0 +1,79 @@
+---
+schemaVersion: 2
+slug: cavefish-lateral-line
+commonName: Blind cavefish
+scientificName: Astyanax mexicanus
+organism: animal
+summary: Eyeless cavefish sense walls by feeling how their own moving water is disturbed. It works at a few millimetres, and best when they stop beating their tails and glide.
+explanation: >
+  A swimming cavefish pushes water around its body, and a nearby wall distorts
+  that flow. The fish feels the change with its lateral line, a system of flow
+  and pressure sensors along the head and body. The range is very short: in one
+  study, fish heading straight at a wall reacted at about 4 millimetres. Their
+  own swimming also gets in the way. Fish that glided towards the wall hit it 11
+  percent of the time, while fish that were beating their tails hit it 73
+  percent of the time.
+mechanisms:
+  - flow-sensing
+insights:
+  - subfield: sensing
+    principle: A line of simple flow sensors along the body can reveal nearby objects and moving neighbours without light or sound.
+    roboticApplication: Underwater robots with rows of flow or pressure sensors, to sense walls, wakes and neighbouring robots in dark or murky water.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The sense only works close up, so it can add to sonar but not replace it.
+      A robot's own thrusters and body motion create strong flow that can hide
+      the signal, and tiny hair-like sensors are easily damaged or fouled in
+      natural water.
+    exampleSystems:
+      - name: Artificial lateral line
+        org: University of Illinois Urbana-Champaign / Bowling Green State University
+        year: 2006
+        ref:
+          title: Distant touch hydrodynamic imaging with an artificial lateral line
+          authors: Yang, Chen, Engel, Pandya, Chen, Tucker, Coombs, Jones, Liu
+          year: 2006
+          doi: 10.1073/pnas.0609274103
+      - name: Snookie
+        org: Technical University of Munich
+        year: 2014
+        ref:
+          title: "Snookie: An Autonomous Underwater Vehicle with Artificial Lateral-Line System"
+          authors: Vollmayr, Sosnowski, Urban, Hirche, van Hemmen
+          year: 2014
+          doi: 10.1007/978-3-642-41446-6_20
+      - name: Robotic fish that senses its neighbour's wake
+        org: Peking University
+        year: 2017
+        ref:
+          title: Artificial lateral line based local sensing between two adjacent robotic fish
+          authors: Zheng, Wang, Fan, Xie
+          year: 2017
+          doi: 10.1088/1748-3190/aa8f2e
+  - subfield: control
+    principle: Stopping your own movement for a moment makes a sensitive flow sense far more reliable.
+    roboticApplication: An underwater robot could swim in bursts and take its flow readings while gliding between them. This is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      Gliding costs steering control and time, and a heavy robot may drift into
+      an obstacle before it can react at such short range. The best mix of
+      pushing and gliding would have to be worked out for each vehicle.
+references:
+  - title: Swimming kinematics and hydrodynamic imaging in the blind Mexican cave fish (Astyanax fasciatus)
+    authors: Windsor, Tan, Montgomery
+    year: 2008
+    doi: 10.1242/jeb.020453
+  - title: Collision with and avoidance of obstacles by blind cave fish Anoptichthys jordani (Characidae)
+    authors: Teyke
+    year: 1985
+    doi: 10.1007/bf01350081
+tags: [lateral-line, obstacle-avoidance, underwater-sensing, glide]
+relatedSlugs:
+  - trout-vortex-slalom
+  - elephantnose-fish-electric-sense
+  - mosquito-surface-sensing
+referencesVerified: true
+reviewed: false
+---

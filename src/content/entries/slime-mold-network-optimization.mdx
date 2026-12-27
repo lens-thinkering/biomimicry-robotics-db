@@ -1,0 +1,81 @@
+---
+schemaVersion: 2
+slug: slime-mold-network-optimization
+commonName: Slime mold
+scientificName: Physarum polycephalum
+organism: protist
+summary: A slime mold is one giant cell with no brain, yet it links food sources with an efficient web of tubes. It has inspired a soft robot, and has even steered one itself.
+explanation: >
+  This organism spreads out as a sheet and then forms a network of tubes between
+  the food it finds. Fluid pulses back and forth through the tubes. Those that
+  carry more flow grow thicker, and those that carry little shrink away. When
+  food was laid out like the cities around Tokyo, the resulting web looked
+  rather like the real rail network. In another experiment it found the shortest
+  path through a maze. All of this comes from local reactions within a single
+  cell.
+mechanisms:
+  - decentralized-control
+  - synchronization
+insights:
+  - subfield: control
+    principle: Many pulsing parts that push fluid between them can coordinate one soft body without a central controller.
+    roboticApplication: Soft robots that ooze along and change shape, with each section running its own simple rhythm and reacting to the pressure it feels.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The robot is slow and crawls on flat ground. Local rules make it
+      adaptable, but it is hard to give such a robot a precise task or predict
+      exactly where it will go.
+    exampleSystems:
+      - name: Amoeba-like soft robot
+        org: Tohoku University / Hiroshima University / Hokkaido University
+        year: 2010
+        ref:
+          title: Fully decentralized control of a soft-bodied robot inspired by true slime mold
+          authors: Umedachi, Takeda, Nakagaki, Kobayashi, Ishiguro
+          year: 2010
+          doi: 10.1007/s00422-010-0367-9
+  - subfield: control
+    principle: Living cells already sense and respond, so they can act as part of a controller.
+    roboticApplication: A six-legged robot whose signals pass through living slime mold, which turns what the robot senses into its next movement.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Living controllers are slow, vary from sample to sample, and must be kept
+      moist and alive. This is a way to study how cells process information, not
+      a practical replacement for a chip.
+    exampleSystems:
+      - name: Slime mold-controlled hexapod
+        org: University of Southampton / Kobe University
+        year: 2007
+        ref:
+          title: Robot control with biological cells
+          authors: Tsuda, Zauner, Gunji
+          year: 2007
+          doi: 10.1016/j.biosystems.2006.09.016
+  - subfield: swarm-collective
+    principle: Strengthening busy links and dropping idle ones builds a network that is short but still has spare routes.
+    roboticApplication: "A spread-out robot team could choose which radio links or supply routes to keep using the same rule: reinforce the busy ones and let the rest fade. This is our suggestion for robots; the rule itself has been used to model transport networks."
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      Slime mold takes hours to settle, while robot teams move and lose links
+      within seconds. The rule could also drop a quiet link shortly before it is
+      needed, so some spare links would have to be protected.
+references:
+  - title: Rules for Biologically Inspired Adaptive Network Design
+    authors: Tero, Takagi, Saigusa, Ito, Bebber, Fricker, Yumiki, Kobayashi, Nakagaki
+    year: 2010
+    doi: 10.1126/science.1177894
+  - title: Maze-solving by an amoeboid organism
+    authors: Nakagaki, Yamada, Tóth
+    year: 2000
+    doi: 10.1038/35035159
+tags: [physarum, network-design, soft-robot, biohybrid]
+relatedSlugs:
+  - ant-pheromone-trails
+  - fungal-mycelium-electrical-sensing
+  - euglena-shape-change-crawling
+referencesVerified: true
+reviewed: false
+---

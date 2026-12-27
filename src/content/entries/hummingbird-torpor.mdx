@@ -1,0 +1,65 @@
+---
+schemaVersion: 2
+slug: hummingbird-torpor
+commonName: Hummingbird
+scientificName: Trochilidae
+organism: animal
+summary: Hummingbirds burn energy so fast that a night without food is a risk. Many let their bodies go cold and shut down for hours, then warm up again around dawn.
+explanation: >
+  Hovering takes a great deal of energy, and a hummingbird cannot feed at night.
+  To save fuel, many enter torpor, a deep rest in which body temperature and
+  energy use fall sharply. High in the Andes, one bird cooled to 3.3 degrees
+  Celsius. Torpor is not simply on or off. Some birds use both a shallow and a
+  deep form, often in the same night. The deep form saves more but may leave the
+  bird slower to react to danger. In one lab study, birds began to warm up
+  shortly before the end of the night without any outside signal.
+mechanisms:
+  - thermoregulation
+insights:
+  - subfield: energy
+    principle: Shutting down almost everything when no energy is coming in lets a small body last until it can refuel.
+    roboticApplication: Solar drones that go into deep hibernation through nights and cloudy spells, then wake and fly on. One ran a multi-day mission in the Nevada desert without human help.
+    maturity: lab-demo
+    lineage: analogous
+    transferGap: >
+      The drone's design was not taken from hummingbirds, so this is a parallel.
+      While it sleeps it cannot react to wind, rain or people, and it relies on
+      finding a safe place to land with good sun.
+    exampleSystems:
+      - name: Self-sustaining solar drone
+        org: University of Nevada, Reno
+        year: 2023
+        ref:
+          title: "Towards Multi-Day Field Deployment Autonomy: A Long-Term Self-Sustainable Micro Aerial Vehicle Robot"
+          authors: Carlson, Arora, Karakurt, Moore, Papachristos
+          year: 2023
+          doi: 10.1109/icra48891.2023.10161014
+  - subfield: energy
+    principle: Having more than one depth of sleep lets an animal balance saving energy against being ready to react.
+    roboticApplication: A field robot could choose between light sleep, with a few sensors on, and deep sleep, depending on battery level, weather forecast and risk. This is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      Many electronics already offer several sleep levels. The hard part is
+      choosing well with uncertain forecasts, since waking from deep sleep costs
+      energy and a wrong choice could leave the robot flat or caught out.
+references:
+  - title: Extreme and variable torpor among high-elevation Andean hummingbird species
+    authors: Wolf, McKechnie, Schmitt, Czenze, Johnson, Witt
+    year: 2020
+    doi: 10.1098/rsbl.2020.0428
+  - title: Facultative variation across a shallow to deep torpor spectrum in hummingbirds
+    authors: Shankar, Cisneros, Thompson, Graham, Powers
+    year: 2021
+    doi: 10.1101/2021.07.18.452827
+  - title: Energy Costs and Temporal Organization of Torpor in the Rufous Hummingbird (Selasphorus rufus)
+    authors: Hiebert
+    year: 1990
+    doi: 10.1086/physzool.63.6.30152634
+tags: [torpor, power-management, long-duration-autonomy, solar]
+relatedSlugs:
+  - sloth-slow-living
+  - soaring-bird-thermal-riding
+referencesVerified: true
+reviewed: false
+---

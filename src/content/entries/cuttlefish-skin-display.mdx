@@ -1,0 +1,94 @@
+---
+schemaVersion: 2
+slug: cuttlefish-skin-display
+commonName: Cuttlefish
+scientificName: Sepia officinalis
+organism: animal
+summary: Cuttlefish control the colour cells in their skin directly from the brain, changing pattern to hide or to signal. They reach a good match by a series of corrections.
+explanation: >
+  A cuttlefish's skin holds huge numbers of tiny sacs of pigment, each pulled
+  open by muscles that nerve cells in the brain control. The animal looks at its
+  surroundings, picks up the visual texture, and changes its skin to suit. For
+  years this was thought to mean choosing from a few set patterns. A 2023 study
+  of hundreds of thousands of images found far more variety. The skin did not go
+  straight to its final look either. It moved towards a match in steps, pausing
+  and correcting along the way.
+mechanisms:
+  - camouflage
+  - social-signaling
+insights:
+  - subfield: structures-materials
+    principle: A soft skin can change its appearance while it stretches and moves.
+    roboticApplication: Soft robots with a skin that changes colour or lights up, to blend in, to signal, or to sense touch through the same layer.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      These skins have far fewer controllable spots than a cuttlefish. One robot
+      changed colour by having dyed liquid pumped through channels, which is
+      slow and needs supplies. Glowing skins need high voltage and are harder to
+      see in sunlight.
+    exampleSystems:
+      - name: Colour-changing soft robot
+        org: Harvard University
+        year: 2012
+        ref:
+          title: Camouflage and Display for Soft Machines
+          authors: Morin, Shepherd, Kwok, Stokes, Nemiroski, Whitesides
+          year: 2012
+          doi: 10.1126/science.1222149
+      - name: Crawling soft robot with glowing, touch-sensing skin
+        org: Cornell University
+        year: 2016
+        ref:
+          title: Highly stretchable electroluminescent skin for optical signaling and tactile sensing
+          authors: Larson, Peele, Li, Robinson, Totaro, Beccai, Mazzolai, Shepherd
+          year: 2016
+          doi: 10.1126/science.aac5082
+  - subfield: human-robot-interaction
+    principle: Skin can be a way to communicate, separate from movement and sound.
+    roboticApplication: Social robots that show their state through their skin. In one study, people read consistent emotions into a robot covered with moving bumps and spikes.
+    maturity: lab-demo
+    lineage: analogous
+    transferGap: >
+      That robot used texture, not colour, and was modelled on reactions such as
+      goosebumps, so it is a parallel and not a copy of the cuttlefish. Whether
+      people would read changing colour patterns as reliably, and across
+      cultures, needs testing.
+    exampleSystems:
+      - name: Texture-changing social robot
+        org: Cornell University
+        year: 2019
+        ref:
+          title: Using Skin Texture Change to Design Emotion Expression in Social Robots
+          authors: Hu, Hoffman
+          year: 2019
+          doi: 10.1109/hri.2019.8673012
+  - subfield: control
+    principle: Matching a background by making a change, checking and correcting can work better than picking from a short list of patterns.
+    roboticApplication: A camouflaging robot could view its own skin against the background and adjust it in steps, instead of switching between stored patterns. This is our suggestion.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The robot would need to see itself from the viewer's position, which a
+      camera on its own body cannot do directly. How the cuttlefish judges its
+      own match is not fully understood either.
+references:
+  - title: The dynamics of pattern matching in camouflaging cuttlefish
+    authors: Woo, Liang, Evans, Fernandez, Kretschmer, Reiter, Laurent
+    year: 2023
+    doi: 10.1038/s41586-023-06259-2
+  - title: "Cephalopod dynamic camouflage: bridging the continuum between background matching and disruptive coloration"
+    authors: Hanlon, Chiao, Mäthger, Barbosa, Buresch, Chubb
+    year: 2008
+    doi: 10.1098/rstb.2008.0270
+  - title: Adaptive optoelectronic camouflage systems with designs inspired by cephalopod skins
+    authors: Yu, Li, Zhang, Huang, Malyarchuk, Wang, Shi, Gao, Su, Zhang, Xu, Hanlon, Huang, Rogers
+    year: 2014
+    doi: 10.1073/pnas.1410494111
+tags: [chromatophores, dynamic-display, soft-robot-skin, expressive-signaling]
+relatedSlugs:
+  - octopus-arm
+  - jumping-spider-defocus-depth
+referencesVerified: true
+reviewed: false
+---

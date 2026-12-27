@@ -1,50 +1,72 @@
 ---
+schemaVersion: 2
 slug: fruit-fly-haltere
 commonName: Fruit fly
 scientificName: Drosophila melanogaster
 organism: animal
-summary: Fruit flies replaced their hind wings with tiny vibrating club-shaped organs, halteres, that act as biological gyroscopes and let the fly stabilize flight in milliseconds.
+summary: Flies turned their hind wings into tiny beating clubs called halteres, which feel the body rotate and help the fly correct its flight very quickly.
 explanation: >
-  True flies evolved their rear wings into halteres, small dumbbell-shaped
-  structures that beat back and forth at the same high frequency as the front
-  wings but generate no lift. Because the halteres are vibrating rapidly, any
-  rotation of the fly's body twists them slightly out of their beat plane
-  through the Coriolis effect, and mechanosensory cells at their base detect
-  this twisting. That signal reaches the wing steering muscles through an
-  extremely short neural path, letting the fly detect and correct rotations
-  faster than it could by processing images from its eyes alone. Halteres are
-  essentially a biological rate gyroscope dedicated to fast flight
-  stabilization.
-subfields:
-  - control
-  - sensing
+  Halteres beat at the same rate as the wings but give no lift. When the fly's
+  body turns, the moving club is pushed slightly sideways, and sensors at its
+  base feel the strain. The signal reaches the wing-steering muscles by a very
+  short route, so the fly can react to a sudden turn faster than vision alone
+  would allow. Halteres are more than passive sensors. They have small steering
+  muscles of their own, and a 2019 study found that visual signals adjust these
+  muscles, which suggests that a fly may steer partly by changing what its
+  halteres report.
 mechanisms:
   - flapping-flight
-  - tactile-sensing
 insights:
   - subfield: sensing
-    principle: A rapidly oscillating mass senses body rotation through Coriolis-induced strain, functioning as a mechanical rate gyroscope.
-    roboticApplication: MEMS vibrating-structure gyroscopes and haltere-inspired sensors give micro-flying robots fast, lightweight rotation sensing without optical processing delay.
+    principle: A vibrating mass is pushed sideways when its support rotates, so it can measure turning.
+    roboticApplication: Vibrating chip gyroscopes, now standard in small drones, phones and many robots, measure rotation in the same basic way.
     maturity: deployed
+    lineage: analogous
+    transferGap: >
+      This is a parallel, not a copy: chip gyroscopes were not derived from
+      flies. They drift over time and pick up motor vibration, so drones have to
+      combine them with other sensors.
     exampleSystems:
-      - Haltere-inspired MEMS vibratory gyroscopes
-      - Harvard RoboBee (haltere-inspired stabilization concepts)
-  - subfield: control
-    principle: A dedicated fast-reflex sensor-actuator loop, bypassing higher-level processing, stabilizes body rotation on millisecond timescales.
-    roboticApplication: Low-latency inner-loop stabilization circuits in flapping-wing micro air vehicles mimic the haltere reflex arc to keep attitude control independent of slower vision-based control loops.
+      - name: Crazyflie 2.0 (small drone stabilised with a chip gyroscope)
+        org: Bitcraze
+        year: 2017
+        ref:
+          title: Crazyflie 2.0 quadrotor as a platform for research and education in robotics and control engineering
+          authors: Giernacki, Skwierczynski, Witwicki, Wronski, Kozierski
+          year: 2017
+          doi: 10.1109/mmar.2017.8046794
+  - subfield: sensing
+    principle: A beating club with strain sensors at its base can sense rotation using very little power.
+    roboticApplication: Tiny mechanical halteres for insect-sized flying robots, driven by the same kind of actuator as the wings.
     maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The devices measured rotation on the bench, not on a flying robot.
+      Commercial chip gyroscopes have since become very small and cheap, so a
+      mechanical haltere would need a clear advantage, such as lower power, to
+      be worth building.
     exampleSystems:
-      - Harvard RoboBee
-media: []
+      - name: Haltere sensors for the Micromechanical Flying Insect
+        org: University of California, Berkeley
+        year: 2002
+        ref:
+          title: Halteres for the micromechanical flying insect
+          authors: Wu, Wood, Fearing
+          year: 2002
+          doi: 10.1109/robot.2002.1013339
 references:
-  - title: "Haltere-mediated equilibrium reflexes of the fruit fly, Drosophila melanogaster"
-    authors: Dickinson, M.H.
+  - title: Haltere-mediated equilibrium reflexes of the fruit fly, Drosophila melanogaster
+    authors: Dickinson
     year: 1999
     doi: 10.1098/rstb.1999.0442
+  - title: Flies Regulate Wing Motion via Active Control of a Dual-Function Gyroscope
+    authors: Dickerson, de Souza, Huda, Dickinson
+    year: 2019
+    doi: 10.1016/j.cub.2019.08.065
 tags: [gyroscope, flight-stabilization, mechanosensing, halteres]
 relatedSlugs:
-  - lamprey-cpg-swimming
-  - bat-echolocation
-reviewed: false
+  - insect-stretch-activated-flight
+  - mosquito-surface-sensing
 referencesVerified: true
+reviewed: false
 ---

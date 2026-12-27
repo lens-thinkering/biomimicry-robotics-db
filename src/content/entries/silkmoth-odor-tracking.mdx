@@ -1,0 +1,79 @@
+---
+schemaVersion: 2
+slug: silkmoth-odor-tracking
+commonName: Silkmoth
+scientificName: Bombyx mori
+organism: animal
+summary: "A male silkmoth finds a female by walking: it surges forward when it smells her, then zigzags and circles when it loses the scent. Real moths have even driven robots this way."
+explanation: >
+  Smell in moving air arrives in scattered puffs, not as a smooth trail that
+  gets steadily stronger. A male silkmoth deals with this using a built-in
+  routine. Each puff of the female's scent sets off a short surge forward,
+  followed by zigzag turns and then a loop if no more scent arrives. The moth
+  also compares its two antennae and uses vision to stay on course. Unlike its
+  wild relatives, the domesticated silkmoth does not fly, so it does all of this
+  on foot.
+mechanisms:
+  - chemotaxis
+insights:
+  - subfield: control
+    principle: A fixed routine of surge, zigzag and loop, restarted by every puff of scent, can find the source without a map of the smell.
+    roboticApplication: Robots that search for the source of a smell or leak. In one test, a live silkmoth walking on a ball drove a wheeled robot to the scent, which showed how much of the skill lies in the routine.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The robot was driven by a real moth following its own species' scent.
+      Copying the routine with electronic sensors is harder, because most gas
+      sensors respond and recover much more slowly than an antenna, and swirling
+      wind can break the trail.
+    exampleSystems:
+      - name: Silkmoth-driven robot
+        org: University of Tokyo
+        year: 2013
+        ref:
+          title: Odour-tracking capability of a silkmoth driving a mobile robot with turning bias and time delay
+          authors: Ando, Emoto, Kanzaki
+          year: 2013
+          doi: 10.1088/1748-3182/8/1/016008
+  - subfield: sensing
+    principle: An insect antenna is a small, light and very fast chemical sensor tuned to particular smells.
+    roboticApplication: Small drones that carry a real insect antenna as their smell sensor and steer towards the source of an odour.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      A removed antenna lasts only a limited time, varies between insects, and
+      responds to the smells that matter to that insect. Finding gas leaks or
+      people would need antennae or cells altered to respond to other chemicals.
+    exampleSystems:
+      - name: Drone with silkmoth antennae
+        org: University of Tokyo
+        year: 2021
+        ref:
+          title: Real-time odor concentration and direction recognition for efficient odor source localization using a small bio-hybrid drone
+          authors: Terutsuki, Uchida, Fukui, Sukekawa, Okamoto, Kanzaki
+          year: 2021
+          doi: 10.1016/j.snb.2021.129770
+      - name: Smellicopter (uses a hawkmoth antenna)
+        org: University of Washington
+        year: 2020
+        ref:
+          title: A bio-hybrid odor-guided autonomous palm-sized air vehicle
+          authors: Anderson, Sullivan, Horiuchi, Fuller, Daniel
+          year: 2020
+          doi: 10.1088/1748-3190/abbd81
+references:
+  - title: A simple behaviour provides accuracy and flexibility in odour plume tracking—the robotic control of sensory-motor coupling in silkmoths
+    authors: Ando, Kanzaki
+    year: 2015
+    doi: 10.1242/jeb.124834
+  - title: Mechanisms of animal navigation in odor plumes
+    authors: Vickers
+    year: 2000
+    doi: 10.2307/1542524
+tags: [pheromone, plume-tracking, olfaction, biohybrid]
+relatedSlugs:
+  - sea-robin-tasting-legs
+  - desert-ant-path-integration
+referencesVerified: true
+reviewed: false
+---

@@ -1,45 +1,77 @@
 ---
+schemaVersion: 2
 slug: skeletal-muscle
-commonName: Skeletal Muscle
-scientificName: Homo sapiens (representative vertebrate striated muscle)
+commonName: Skeletal muscle
+scientificName: Vertebrata
 organism: animal
-summary: Skeletal muscle is a linear, chemically powered actuator that contracts along one axis while continuously and instantly varying its own stiffness.
+summary: Muscle can act as a motor, brake, spring or strut, and it repairs itself. Air-powered artificial muscles already help people lift at work.
 explanation: >
-  Skeletal muscle is made of bundles of fibers containing interleaved
-  filaments of the proteins actin and myosin. Nerve signals trigger myosin
-  "heads" to repeatedly grab, pull, and release the actin filaments in a
-  ratcheting cycle, sliding them past each other so the whole fiber
-  shortens — this is the sliding-filament mechanism. Unlike a simple motor,
-  muscle can hold a contracted position with variable resistance (its
-  stiffness), produce smooth force from zero up to a maximum by recruiting
-  more or fewer fibers, and absorb shocks elastically, all using one
-  compact, self-repairing, chemically fueled tissue.
-subfields:
-  - actuation
+  Muscle shortens when protein filaments inside each fibre slide past one
+  another. That is only part of the story. Studies of moving animals show that
+  muscles do several jobs. Some push the body along, others absorb energy, and
+  some mostly hold still so that a tendon can stretch and recoil. Muscles only
+  pull, so joints have them in opposing pairs. Tensing both sides at once makes
+  a joint stiffer without moving it. Damaged muscle can also mend itself, within
+  limits.
 mechanisms:
   - compliance
   - elastic-energy-storage
   - self-healing
 insights:
   - subfield: actuation
-    principle: A linear contractile actuator built from many parallel motor units can vary both output force and passive stiffness independently, rather than being fixed-impedance like a rigid motor.
-    roboticApplication: Variable-stiffness and pneumatic artificial-muscle actuators that mimic muscle's compliance for safer, more efficient legged and wearable robots, trading precise positioning for adaptable, shock-tolerant force output.
+    principle: A light actuator that pulls and gives a little can suit work close to the body better than a stiff motor.
+    roboticApplication: Wearable supports driven by artificial muscles, which are rubber tubes in a braided sleeve that shorten when filled with air. A Japanese back-support suit of this kind has shipped more than 20,000 units.
     maturity: deployed
+    lineage: inspired
+    transferGap: >
+      Air muscles need a pump or compressed air, shorten by only a fraction of
+      their length and are hard to control precisely. Users of the suit asked
+      for it to be smaller, lighter and easier to walk in.
     exampleSystems:
-      - McKibben pneumatic artificial muscles
-      - Dielectric elastomer actuators (DEAs)
-      - Festo Fluidic Muscle (DMSP)
+      - name: Muscle Suit Every
+        org: Tokyo University of Science / Innophys
+        year: 2023
+        ref:
+          title: "Improvement of Lower Back Support Exoskeleton: Muscle Suit \"Every\""
+          authors: Sato, Hashimoto, Matsumoto, Kobayashi
+          year: 2023
+          doi: 10.1109/robio58561.2023.10354763
+  - subfield: actuation
+    principle: An actuator that recovers from damage can be driven harder without failing for good.
+    roboticApplication: Electric artificial muscles filled with liquid. After an electrical spark, the liquid flows back and the muscle keeps working. They have powered a gentle gripper.
+    maturity: lab-demo
+    lineage: analogous
+    transferGap: >
+      The liquid heals electrical damage but not a torn pouch, which leaks.
+      These actuators need thousands of volts, so the electronics must be small,
+      safe and light before they suit everyday robots.
+    exampleSystems:
+      - name: HASEL actuators
+        org: University of Colorado Boulder
+        year: 2018
+        ref:
+          title: Hydraulically amplified self-healing electrostatic actuators with muscle-like performance
+          authors: Acome, Mitchell, Morrissey, Emmett, Benjamin, King, Radakovitz, Keplinger
+          year: 2018
+          doi: 10.1126/science.aao6139
 references:
+  - title: "How Animals Move: An Integrative View"
+    authors: Dickinson, Farley, Full, Koehl, Kram, Lehman
+    year: 2000
+    doi: 10.1126/science.288.5463.100
   - title: "Structural Changes in Muscle During Contraction: Interference Microscopy of Living Muscle Fibres"
     authors: Huxley, Niedergerke
     year: 1954
     doi: 10.1038/173971a0
-  - title: "Artificial Muscle Technology: Physical Principles and Naval Prospects"
-    authors: Madden, Vandesteeg, Anquetil, Madden, Takshi, Pytel, Lafontaine, Wieringa, Hunter
-    year: 2004
-    doi: 10.1109/JOE.2004.833135
-tags: [contractile-actuator, variable-stiffness, sliding-filament, artificial-muscle]
-relatedSlugs: []
+  - title: Measurement and modeling of McKibben pneumatic artificial muscles
+    authors: Chou, Hannaford
+    year: 1996
+    doi: 10.1109/70.481753
+tags: [artificial-muscle, exoskeleton, pneumatic, self-healing-actuator]
+relatedSlugs:
+  - mussel-catch-muscle
+  - kangaroo-tendon-hopping
+  - insect-stretch-activated-flight
 referencesVerified: true
 reviewed: false
 ---

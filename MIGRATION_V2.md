@@ -1,7 +1,7 @@
 # Schema v2 migration plan
 
-**Status:** plan approved 2026-12-26. v1 entries are still accepted while the
-migration runs. `npm run validate` prints progress.
+**Status:** plan approved 2026-12-26. All 124 entries are now v2. Only the
+contract step (last section) is left.
 
 - [x] Manipulation: `chameleon-tongue`, `elephant-trunk`, `gecko-adhesion`,
   `mussel-wet-adhesion`, `octopus-arm`, `raptor-talon`, `seahorse-tail`,
@@ -10,10 +10,20 @@ migration runs. `npm run validate` prints progress.
   `bacterial-flagellar-motor`, `kangaroo-tendon-hopping`, `lamprey-cpg-swimming`,
   `penguin-flipper-swimming`, `sidewinder-sand-locomotion`,
   `tuna-thunniform-swimming` (migrated; Landon's review pending)
-- [ ] Sensing
-- [ ] Control / swarm
-- [ ] Structures / actuation / energy
-- [ ] HRI
+- [x] Sensing: `bat-echolocation`, `cavefish-lateral-line`,
+  `harbor-seal-whiskers`, `mantis-shrimp-polarization-vision`,
+  `pit-viper-infrared-sensing`, `silkmoth-odor-tracking`,
+  `star-nosed-mole-touch` (migrated; Landon's review pending)
+- [x] Control / swarm: `ant-pheromone-trails`, `firefly-synchronization`,
+  `fish-schooling`, `fruit-fly-haltere`, `honeybee-waggle`,
+  `slime-mold-network-optimization`, `termite-mound` (migrated; Landon's review
+  pending)
+- [x] Structures / actuation / energy: `abalone-shell`, `bamboo-graded-culm`,
+  `electric-eel-electrocytes`, `hummingbird-torpor`, `leaf-photosynthesis`,
+  `pinecone-hygromorphic-scales`, `skeletal-muscle`, `spider-silk`,
+  `venus-flytrap-snap-trap` (migrated; Landon's review pending)
+- [x] HRI: `cuttlefish-skin-display`, `dog-social-gaze` (migrated; Landon's
+  review pending)
 
 Delete this file once the contract step (last section) is done.
 

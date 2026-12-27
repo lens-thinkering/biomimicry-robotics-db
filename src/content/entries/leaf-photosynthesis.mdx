@@ -1,43 +1,63 @@
 ---
+schemaVersion: 2
 slug: leaf-photosynthesis
 commonName: Leaf (photosynthesis)
-scientificName: n/a (plant process, e.g. Arabidopsis thaliana as model)
+scientificName: Plantae
 organism: plant
-summary: Leaves capture sunlight with layered light-harvesting pigments and convert it into stored chemical energy with near-unity quantum efficiency in the initial charge-separation step.
+summary: Leaves turn sunlight into stored fuel and keep replacing the parts that sunlight wears out. Living algae have moved a small underwater rover with the gas they give off.
 explanation: >
-  A leaf's cells contain chloroplasts packed with stacked membranes
-  (thylakoids) studded with chlorophyll and accessory pigments. These
-  pigments act as an antenna, funneling absorbed light energy to a reaction
-  center where the first charge-separation step converts photons into
-  electron flow with very high efficiency. That electron flow drives proton
-  pumping and ultimately stores energy in chemical bonds (sugars), which the
-  plant can use immediately or later. The overall system is self-repairing:
-  damaged reaction-center proteins are routinely swapped out and rebuilt
-  rather than left to degrade the whole layer.
-subfields:
-  - energy
+  Pigments in a leaf catch light and pass its energy to places where it is used
+  to split water and build sugar, and oxygen is given off along the way. As a
+  way to collect energy this is not very efficient: over a year, solar panels
+  making fuel do better. But plants do two things that panels do not. They store
+  the energy as fuel straight away, and they constantly take apart and rebuild
+  the proteins that strong light damages, so the system lasts.
 mechanisms:
   - energy-harvesting
   - self-healing
 insights:
   - subfield: energy
-    principle: Antenna pigments funnel diffuse light energy to a small number of reaction centers, decoupling light collection area from conversion machinery.
-    roboticApplication: Guides design of distributed light-harvesting surfaces (dye-sensitized or antenna-coupled photovoltaic skins) for energy-autonomous robots that need large collection area but compact conversion electronics.
-    maturity: concept
+    principle: Photosynthesis gives off oxygen, and gas trapped under water can lift and turn things.
+    roboticApplication: A cheap, quiet underwater rover with balls of living algae inside a shell. In light, the oxygen they give off gathers inside until it tips the shell over and rolls it along, with no motor or battery.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The rover uses algae, not leaves. It depends on light, so it needs water
+      shallow or clear enough for light to reach the bottom. It floats up past
+      obstacles by itself but does not follow a chosen route. Instruments on
+      board would still need their own power.
     exampleSystems:
-      - Artificial photosynthesis / dye-sensitized solar cell research
+      - name: MARS (Marimo Actuated Rover System)
+        org: University of the West of England
+        year: 2022
+        ref:
+          title: Marimo actuated rover systems
+          authors: Phillips, Draper, Mayne, Reynolds, Adamatzky
+          year: 2022
+          doi: 10.1186/s13036-021-00279-0
   - subfield: energy
-    principle: Continuous turnover and repair of damaged light-harvesting components maintains conversion efficiency over the system's lifetime instead of allowing irreversible degradation.
-    roboticApplication: Motivates self-repairing or modular-replacement strategies for solar-harvesting robot skins that degrade under UV and mechanical wear.
+    principle: Regularly swapping out the parts that light damages keeps a solar collector working for longer.
+    roboticApplication: Solar skins for long-lived robots that can be refreshed instead of replaced. Chemists have built a light-collecting material that comes apart and rebuilds itself, which made it last far longer. Using this on robots is our suggestion.
     maturity: concept
-media: []
+    lineage: direct
+    transferGap: >
+      The self-rebuilding material worked in liquid in the lab and makes much
+      less power than a normal solar cell. Ordinary panels already last for
+      years, so the idea matters mainly for thin, flexible or new materials that
+      wear out quickly.
 references:
-  - title: "Comparing Photosynthetic and Photovoltaic Efficiencies and Recognizing the Potential for Improvement"
-    authors: Blankenship et al.
+  - title: Comparing Photosynthetic and Photovoltaic Efficiencies and Recognizing the Potential for Improvement
+    authors: Blankenship, Tiede, Barber, Brudvig, Fleming, Ghirardi, Gunner, Junge, Kramer, Melis, Moore, Moser, Nocera, Nozik, Ort, Parson, Prince, Sayre
     year: 2011
     doi: 10.1126/science.1200165
-tags: [photosynthesis, light-harvesting, energy-storage]
-relatedSlugs: []
+  - title: Photoelectrochemical complexes for solar energy conversion that chemically and autonomously regenerate
+    authors: Ham, Choi, Boghossian, Jeng, Graff, Heller, Chang, Mattis, Bayburt, Grinkova, Zeiger, Van Vliet, Hobbie, Sligar, Wraight, Strano
+    year: 2010
+    doi: 10.1038/nchem.822
+tags: [photosynthesis, algae, solar, self-repair]
+relatedSlugs:
+  - sloth-slow-living
+  - electroactive-bacteria-robot-power
 referencesVerified: true
 reviewed: false
 ---

@@ -1,0 +1,81 @@
+---
+schemaVersion: 2
+slug: ant-pheromone-trails
+commonName: Ant colony
+scientificName: Linepithema humile (Argentine ant)
+organism: collective
+summary: Ants mark their paths with scent, and shorter paths are marked again sooner. The colony ends up on a short route that no single ant ever worked out.
+explanation: >
+  Argentine ants lay a scent trail as they walk and tend to follow stronger
+  trails. When two routes lead to the same food, ants on the shorter one get
+  back sooner, so its scent builds up faster and draws in more ants. Scent also
+  fades, which helps clear routes that are no longer used. This kind of
+  teamwork, where individuals leave marks that guide others, is called
+  stigmergy. The result is a good route found by the group, not a guarantee of
+  the best one.
+mechanisms:
+  - stigmergy
+  - decentralized-control
+insights:
+  - subfield: swarm-collective
+    principle: Marks left in the environment, strengthened by use and fading with time, can guide a group without a map or a leader.
+    roboticApplication: Robot teams that leave trails for one another, using alcohol sprayed on the floor or light drawn on a colour-changing surface. The same idea is widely used in software, as ant colony optimisation, but robots that leave real marks are still lab work.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      Alcohol evaporates and spreads unpredictably, and colour-changing floors
+      exist only in the lab. A trail that works outdoors, fades at the right
+      speed and causes no harm has not been settled. Groups can also stay stuck
+      on an old route after a better one opens.
+    exampleSystems:
+      - name: Robot swarm with alcohol trails
+        org: Hachinohe Institute of Technology / Kyoto University
+        year: 2014
+        ref:
+          title: "Designing pheromone communication in swarm robotics: Group foraging behavior mediated by chemical substance"
+          authors: Fujisawa, Dobata, Sugawara, Matsuno
+          year: 2014
+          doi: 10.1007/s11721-014-0097-z
+      - name: Phormica
+        org: Université libre de Bruxelles
+        year: 2020
+        ref:
+          title: "Phormica: Photochromic Pheromone Release and Detection System for Stigmergic Coordination in Robot Swarms"
+          authors: Salman, Garzón Ramos, Hasselmann, Birattari
+          year: 2020
+          doi: 10.3389/frobt.2020.591402
+  - subfield: control
+    principle: At a fork, simply carrying on in roughly the same direction can favour efficient routes, so an ant may not need to measure the angles.
+    roboticApplication: Very simple robots that find short routes through a network of corridors by following trails and avoiding walls, without measuring its geometry.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The trick depends on the shape of the network. It works where the useful
+      branch bends least from the direction of travel, as in many ant trails,
+      and could mislead robots in a building laid out differently.
+    exampleSystems:
+      - name: Ant-like robots following light trails
+        org: Université Toulouse III / CNRS
+        year: 2013
+        ref:
+          title: Do Ants Need to Estimate the Geometrical Properties of Trail Bifurcations to Find an Efficient Route? A Swarm Robotics Test Bed
+          authors: Garnier, Combe, Jost, Theraulaz
+          year: 2013
+          doi: 10.1371/journal.pcbi.1002903
+references:
+  - title: Self-organized shortcuts in the Argentine ant
+    authors: Goss, Aron, Deneubourg, Pasteels
+    year: 1989
+    doi: 10.1007/bf00462870
+  - title: Do Ants Need to Estimate the Geometrical Properties of Trail Bifurcations to Find an Efficient Route? A Swarm Robotics Test Bed
+    authors: Garnier, Combe, Jost, Theraulaz
+    year: 2013
+    doi: 10.1371/journal.pcbi.1002903
+tags: [pheromone, path-finding, self-organization, foraging]
+relatedSlugs:
+  - termite-mound
+  - slime-mold-network-optimization
+  - harvester-ant-foraging-feedback
+referencesVerified: true
+reviewed: false
+---

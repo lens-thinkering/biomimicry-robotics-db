@@ -1,43 +1,68 @@
 ---
+schemaVersion: 2
 slug: termite-mound
 commonName: Termite
 scientificName: Macrotermes
 organism: collective
-summary: Thousands of termites build meters-tall ventilated mounds with no blueprint and no foreman, coordinating only through changes they make to the shared structure.
+summary: Termites build tall, ventilated mounds with no plan and no foreman. Each one reacts to what has already been built, including its curves and possibly its moisture.
 explanation: >
-  No termite knows the plan for the mound. Each responds to local cues —
-  humidity, a pheromone-laced pellet, the shape of a wall — and modifies the
-  structure, which changes the cues other termites encounter. This indirect
-  coordination through the environment, called stigmergy, lets a swarm build
-  complex, self-ventilating architecture from purely local decisions.
-subfields:
-  - swarm-collective
-  - structures-materials
+  Termites coordinate through the structure itself: what one leaves behind
+  changes what the next one does. The classic explanation is a scent in freshly
+  placed soil that says 'build here'. Recent experiments question this. In
+  Macrotermes, digging and building followed the curve of the surface, and in
+  another species termites placed soil where the ground dried fastest, which is
+  also where it curves most. The finished mound works as a slow lung. Daily
+  warming and cooling drives air around it and flushes out carbon dioxide.
 mechanisms:
   - stigmergy
+  - decentralized-control
 insights:
   - subfield: swarm-collective
-    principle: Agents coordinate indirectly by sensing and modifying a shared environment (stigmergy), needing no central plan or direct messaging.
-    roboticApplication: Robot swarms that build or repair structures using only local sensing, scaling to many cheap units without a controller bottleneck.
+    principle: Builders can coordinate by reacting to the structure in front of them, without talking to each other.
+    roboticApplication: Teams of simple climbing robots that build a shape chosen by a person. Software turns the design into local rules, and each robot looks only at the blocks around it.
     maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      Three robots built with special interlocking blocks on a flat indoor
+      floor. Real sites have uneven ground, loose material and weather. Termites
+      also repair and rework their mound, while this system only follows a
+      finished design.
     exampleSystems:
-      - TERMES collective construction robots (Harvard)
+      - name: TERMES
+        org: Harvard University
+        year: 2014
+        ref:
+          title: Designing Collective Behavior in a Termite-Inspired Robot Construction Team
+          authors: Werfel, Petersen, Nagpal
+          year: 2014
+          doi: 10.1126/science.1245842
   - subfield: structures-materials
-    principle: Emergent architecture yields passive climate control from locally-placed material.
-    roboticApplication: Self-organizing construction of passively-ventilated or load-adaptive structures.
+    principle: A structure's shape can turn the daily swing in temperature into a flow of air, with no fan.
+    roboticApplication: Shelters or equipment housings built by robots could include channels that ventilate them using the change from day to night. This is our suggestion.
     maturity: concept
-media: []
+    lineage: direct
+    transferGap: >
+      The effect depends on size, material and climate, and gives gentle air
+      movement, not strong cooling. It would do little where the temperature
+      hardly changes, and there is no simple recipe yet for choosing the channel
+      shapes.
 references:
-  - title: "Designing Collective Behavior in a Termite-Inspired Robot Construction Team"
-    authors: Werfel, Petersen, Nagpal
-    year: 2014
-    doi: 10.1126/science.1245842
-  - title: "Termites as models of swarm cognition"
-    authors: Turner
-    year: 2010
-    doi: 10.1007/s11721-010-0049-1
-tags: [swarm, stigmergy, construction]
-relatedSlugs: []
+  - title: Surface curvature guides early construction activity in mound-building termites
+    authors: Calovi, Bardunias, Carey, Turner, Nagpal, Werfel
+    year: 2019
+    doi: 10.1098/rstb.2018.0374
+  - title: Substrate evaporation drives collective construction in termites
+    authors: Facchini, Rathery, Douady, Sillam-Dussès, Perna
+    year: 2024
+    doi: 10.7554/elife.86843
+  - title: Termite mounds harness diurnal temperature oscillations for ventilation
+    authors: King, Ocko, Mahadevan
+    year: 2015
+    doi: 10.1073/pnas.1423242112
+tags: [construction, swarm, passive-ventilation]
+relatedSlugs:
+  - ant-pheromone-trails
+  - fire-ant-idle-digging
 referencesVerified: true
 reviewed: false
 ---
