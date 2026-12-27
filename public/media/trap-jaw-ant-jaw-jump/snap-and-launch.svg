@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="An ant holds its jaws open, snaps them against the ground and is launched into the air">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="260" fill="#fff"/>
+<path class="l" d="M24 190L616 190"/>
+<g transform="translate(110 156) rotate(0) scale(1)"><ellipse class="fill" cx="-34" cy="0" rx="18" ry="12"/><ellipse class="fill" cx="-4" cy="0" rx="14" ry="7"/><ellipse class="fill" cx="24" cy="0" rx="14" ry="12"/><path class="l" d="M-11 4L-20 30"/><path class="l" d="M-4 4L-4 30"/><path class="l" d="M3 4L12 30"/></g>
+<g transform="translate(110 156) rotate(0) scale(1)"><path class="l b" d="M36 -5L44 -30"/><path class="l b" d="M36 5L44 30"/></g>
+<g transform="translate(306 160) rotate(24) scale(1)"><ellipse class="fill" cx="-34" cy="0" rx="18" ry="12"/><ellipse class="fill" cx="-4" cy="0" rx="14" ry="7"/><ellipse class="fill" cx="24" cy="0" rx="14" ry="12"/><path class="l" d="M-11 4L-20 30"/><path class="l" d="M-4 4L-4 30"/><path class="l" d="M3 4L12 30"/></g>
+<g transform="translate(306 160) rotate(24) scale(1)"><path class="l b" d="M36 -3L72 -2"/><path class="l b" d="M36 3L72 2"/></g>
+<g transform="translate(520 96) rotate(-18) scale(1)"><ellipse class="fill" cx="-34" cy="0" rx="18" ry="12"/><ellipse class="fill" cx="-4" cy="0" rx="14" ry="7"/><ellipse class="fill" cx="24" cy="0" rx="14" ry="12"/><path class="l" d="M-11 4L-20 30"/><path class="l" d="M-4 4L-4 30"/><path class="l" d="M3 4L12 30"/></g>
+<g transform="translate(520 96) rotate(-18) scale(1)"><path class="l b" d="M36 -3L72 -2"/><path class="l b" d="M36 3L72 2"/></g>
+<path class="l b a" d="M500 176L488 136"/>
+<path class="g d a" d="M372 150Q420 60 466 76"/>
+<text class="t" x="110" y="220" text-anchor="middle">1. Jaws latched</text><text class="t" x="110" y="243" text-anchor="middle">wide open</text>
+<text class="t" x="310" y="220" text-anchor="middle">2. Latch lets go, jaws</text><text class="t" x="310" y="243" text-anchor="middle">hit the ground</text>
+<text class="t" x="530" y="220" text-anchor="middle">3. Ant is thrown</text><text class="t" x="530" y="243" text-anchor="middle">clear</text>
+</svg>
