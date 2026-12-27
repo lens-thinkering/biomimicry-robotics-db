@@ -31,9 +31,10 @@ biomimicry-robotics-db/
 │   ├── _entries.ts            # shared frontmatter loader for the scripts below
 │   ├── validate.ts            # CI: validate every entry vs schema, check link/img refs
 │   ├── check-dois.ts          # resolve DOIs via Crossref/doi.org, flag title mismatches
+│   ├── check-videos.ts        # ask YouTube whether every video can still be played
 │   ├── gen-json-schema.ts     # regenerate entry.schema.json from the Zod schema
 │   ├── build-index.ts         # emit public/entries.json (data export)
-│   └── media/                 # find.ts: search; brief.ts: short entry notes for whoever picks; apply.ts: save picks
+│   └── media/                 # find.ts: search; brief.ts: short entry notes for whoever picks; apply.ts: save picks; apply-videos.ts: add videos
 └── src/
     ├── content/
     │   ├── config.ts          # Astro content collection -> imports Zod schema
@@ -47,6 +48,7 @@ biomimicry-robotics-db/
     │   ├── SubfieldNav.astro  # subfield list with counts
     │   ├── InsightTag.astro   # one engineering insight
     │   ├── Figure.astro       # one picture with its caption
+    │   ├── Video.astro        # one YouTube video, loaded only when played
     │   └── Credit.astro       # who made it and its license
     └── pages/
         ├── index.astro        # landing: subfield grid + search

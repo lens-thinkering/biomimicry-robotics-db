@@ -23,6 +23,18 @@ const media = z.object({
   sourceUrl: z.string().url().optional(), // page the image came from; only our own diagrams omit it
 });
 
+// A YouTube video played in the page. Nothing is copied: the maker's own upload
+// is embedded, and only once a reader presses play.
+const video = z.object({
+  youtube: z.string().regex(/^[\w-]{11}$/, "must be the 11-character YouTube id"),
+  title: z.string().regex(/\S/, "must not be empty"),    // as posted
+  caption: z.string().regex(/\S/, "must not be empty"),  // what the reader should notice
+  credit: z.string().regex(/\S/, "must not be empty"),   // the channel that posted it
+  seconds: z.number().int().positive(),
+  start: z.number().int().positive().optional(),         // skip ahead to the useful part
+  aspect: z.enum(["16:9", "4:3", "9:16"]).default("16:9"),
+});
+
 const reference = z.object({
   title: z.string(),
   authors: z.string().optional(),
@@ -50,6 +62,7 @@ const engineeringInsight = z.object({
   transferGap: z.string().regex(/\S/, "must not be empty"), // why it hasn't (fully) transferred
   exampleSystems: z.array(exampleSystem).default([]),
   media: z.array(media).default([]),   // pictures of this application, shown beside it
+  videos: z.array(video).default([]),  // videos of this application
 });
 
 export const entryObject = z.object({
@@ -70,6 +83,7 @@ export const entryObject = z.object({
   insights: z.array(engineeringInsight).min(1),
 
   media: z.array(media).default([]),   // first one leads the page; the rest follow the text
+  videos: z.array(video).default([]),  // videos of the organism, after its pictures
   references: z.array(reference).default([]),
 
   tags: z.array(z.string()).default([]),       // free tags (search only, uncontrolled)
@@ -140,8 +154,14 @@ export type Insight = Entry["insights"][number];
 export type ExampleSystem = z.output<typeof exampleSystem>;
 export type Reference = z.output<typeof reference>;
 export type Media = z.output<typeof media>;
+export type Video = z.output<typeof video>;
 
 /** Every picture in an entry, in page order. */
 export function allMedia(e: { media: Media[]; insights: { media: Media[] }[] }): Media[] {
   return [...e.media, ...e.insights.flatMap((i) => i.media)];
+}
+
+/** Every video in an entry, in page order. */
+export function allVideos(e: { videos: Video[]; insights: { videos: Video[] }[] }): Video[] {
+  return [...e.videos, ...e.insights.flatMap((i) => i.videos)];
 }

@@ -203,6 +203,56 @@
                   "additionalProperties": false
                 },
                 "default": []
+              },
+              "videos": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "youtube": {
+                      "type": "string",
+                      "pattern": "^[\\w-]{11}$"
+                    },
+                    "title": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "caption": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "credit": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "seconds": {
+                      "type": "integer",
+                      "exclusiveMinimum": 0
+                    },
+                    "start": {
+                      "type": "integer",
+                      "exclusiveMinimum": 0
+                    },
+                    "aspect": {
+                      "type": "string",
+                      "enum": [
+                        "16:9",
+                        "4:3",
+                        "9:16"
+                      ],
+                      "default": "16:9"
+                    }
+                  },
+                  "required": [
+                    "youtube",
+                    "title",
+                    "caption",
+                    "credit",
+                    "seconds"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
               }
             },
             "required": [
@@ -275,6 +325,56 @@
               "height",
               "credit",
               "license"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "videos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "youtube": {
+                "type": "string",
+                "pattern": "^[\\w-]{11}$"
+              },
+              "title": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "caption": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "credit": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "seconds": {
+                "type": "integer",
+                "exclusiveMinimum": 0
+              },
+              "start": {
+                "type": "integer",
+                "exclusiveMinimum": 0
+              },
+              "aspect": {
+                "type": "string",
+                "enum": [
+                  "16:9",
+                  "4:3",
+                  "9:16"
+                ],
+                "default": "16:9"
+              }
+            },
+            "required": [
+              "youtube",
+              "title",
+              "caption",
+              "credit",
+              "seconds"
             ],
             "additionalProperties": false
           },

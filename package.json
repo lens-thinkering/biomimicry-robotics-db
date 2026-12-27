@@ -8,6 +8,7 @@
     "preview": "astro preview",
     "validate": "tsx scripts/validate.ts",
     "check:dois": "tsx scripts/check-dois.ts",
+    "check:videos": "tsx scripts/check-videos.ts",
     "index": "tsx scripts/build-index.ts",
     "schema:json": "tsx scripts/gen-json-schema.ts",
     "check": "npm run validate && npm run index"

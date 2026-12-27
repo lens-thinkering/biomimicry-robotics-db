@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import Figure from "../../components/Figure.astro";
+import Video from "../../components/Video.astro";
 import InsightTag from "../../components/InsightTag.astro";
 import { SUBFIELD_META } from "../../../schema/taxonomy";
 import { url, relatedEntries } from "../../lib/site";
@@ -35,6 +36,7 @@ const readable = (term: string) => term.replaceAll("-", " ");
     </div>
 
     {more.map((m) => <Figure media={m} />)}
+    {d.videos.map((v) => <Video video={v} />)}
 
     <section>
       <h2>What robots can borrow</h2>

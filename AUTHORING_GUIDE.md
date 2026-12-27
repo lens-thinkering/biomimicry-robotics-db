@@ -71,6 +71,26 @@ short text version of the entry and the list. Write your choices to
 `npx tsx scripts/media/apply.ts <work folder> <slug>`. It saves the files and
 fills in size, credit, license and source, so don't type those by hand.
 
+## Videos
+Optional. Add one when movement is the point and a picture can't show it: the
+animal doing the thing, or the named robot working. One per place is usually
+enough.
+
+- **Source:** YouTube, posted by the people who made it (a lab, university,
+  journal, museum, company, news agency or the person who filmed it). Not
+  re-uploads or compilations. The video is embedded, never copied.
+- **Look first:** check its still frames
+  (`https://i.ytimg.com/vi/<id>/hq1.jpg`, `hq2`, `hq3`). Skip videos that are
+  mostly people talking. Prefer short ones; use `start` to skip an introduction.
+- **Place:** the entry's `videos` for the organism, an insight's `videos` for a
+  robot.
+- **Caption:** same rules as pictures.
+
+Write choices to `<work folder>/picks/<slug>.json`, then run
+`npx tsx scripts/media/apply-videos.ts <work folder> <slug>`. It fills in title,
+channel, length and shape from YouTube. `npm run check:videos` reports any that
+have been taken down.
+
 ## Batching
 Work one subfield at a time (all `manipulation` entries, then `locomotion`, ...),
 in batches small enough to review in one sitting (~5-8 entries).

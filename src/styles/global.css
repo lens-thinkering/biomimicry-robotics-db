@@ -132,6 +132,9 @@ h3 { font-size: 16px; line-height: 1.35; }
 .entry figure img.tall { width: auto; max-height: 640px; }
 .entry figcaption { font-size: 14px; line-height: 1.5; margin-top: 8px; }
 .entry .insight figure { margin: 18px 0 0; }
+.play { display: block; border: 1px solid var(--ink); padding: 14px 16px; font-weight: 700; }
+.player { display: block; width: 100%; border: 1px solid var(--ink); background: var(--ink); }
+.player.tall { width: auto; height: 640px; max-width: 100%; }
 .credit { display: block; color: var(--quiet); font-size: 13px; }
 .prose { margin-top: 28px; }
 .prose p + p, .prose p:not(:first-child) { margin-top: 16px; }

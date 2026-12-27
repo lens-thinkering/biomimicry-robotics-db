@@ -3,6 +3,7 @@ import { SUBFIELD_META, LINEAGE_META, MATURITY_META } from "../../schema/taxonom
 import type { Insight } from "../../schema/entry.schema";
 import { url } from "../lib/site";
 import Figure from "./Figure.astro";
+import Video from "./Video.astro";
 
 const { insight } = Astro.props as { insight: Insight };
 
@@ -21,6 +22,7 @@ const systems = insight.exampleSystems.map((s) => ({
   <p>{insight.roboticApplication}</p>
 
   {insight.media.map((m) => <Figure media={m} />)}
+  {insight.videos.map((v) => <Video video={v} />)}
 
   <dl>
     <dt>Subfield</dt>
