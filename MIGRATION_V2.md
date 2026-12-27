@@ -6,7 +6,10 @@ migration runs. `npm run validate` prints progress.
 - [x] Manipulation: `chameleon-tongue`, `elephant-trunk`, `gecko-adhesion`,
   `mussel-wet-adhesion`, `octopus-arm`, `raptor-talon`, `seahorse-tail`,
   `tree-frog-wet-adhesion` (migrated; Landon's review pending)
-- [ ] Locomotion
+- [x] Locomotion: `basilisk-water-running`, `cockroach-running`,
+  `bacterial-flagellar-motor`, `kangaroo-tendon-hopping`, `lamprey-cpg-swimming`,
+  `penguin-flipper-swimming`, `sidewinder-sand-locomotion`,
+  `tuna-thunniform-swimming` (migrated; Landon's review pending)
 - [ ] Sensing
 - [ ] Control / swarm
 - [ ] Structures / actuation / energy
@@ -31,7 +34,8 @@ Delete this file once the contract step (last section) is done.
 
 Rule: `<organism>-<strategy or specialised structure>`. Slugs that already
 name a structure (`octopus-arm`, `raptor-talon`, `fruit-fly-haltere` …) stay as
-they are. Nothing is deployed yet, so no public URLs break. `relatedSlugs`
+they are. The site is live, so every rename
+also needs a line in `renamedEntries` in `astro.config.mjs`. `relatedSlugs`
 pointing at a renamed slug get updated in the same batch.
 
 | Current | Proposed |

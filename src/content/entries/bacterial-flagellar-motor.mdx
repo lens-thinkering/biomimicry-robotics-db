@@ -1,0 +1,62 @@
+---
+schemaVersion: 2
+slug: bacterial-flagellar-motor
+commonName: E. coli bacterium
+scientificName: Escherichia coli
+organism: microbe
+summary: E. coli swims by spinning thin corkscrew filaments, each turned by a rotary motor about 45 nanometres wide. Corkscrews work at a scale where flapping back and forth goes nowhere.
+explanation: >
+  To a bacterium, water behaves like thick syrup. Coasting is impossible, and a
+  simple back-and-forth stroke just undoes itself. E. coli gets around this by
+  turning long corkscrew-shaped filaments called flagella. Each one is driven at
+  its base by a tiny motor that runs on a flow of ions, can spin several hundred
+  times a second, and can reverse. When the filaments turn together the cell
+  swims forward, and when motors reverse the cell tumbles and points a new way.
+  By tumbling less often when conditions are improving, it drifts toward better
+  places.
+mechanisms:
+  - rotary-propulsion
+insights:
+  - subfield: locomotion
+    principle: A turning corkscrew keeps making thrust in thick, syrupy conditions where any back-and-forth stroke cancels itself out.
+    roboticApplication: Microscopic swimmers with a corkscrew tail, turned by a rotating magnetic field, that could carry drugs or push tiny objects through fluid.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      These swimmers copy the corkscrew but not the motor. They have no power or
+      steering on board and depend on magnetic coils around the workspace. Working
+      inside a body also means tracking swimmers far smaller than a hair, keeping
+      a group together, and removing or safely breaking them down afterwards.
+    exampleSystems:
+      - name: Artificial bacterial flagella
+        org: ETH Zurich
+        year: 2009
+        ref:
+          title: "Artificial bacterial flagella: Fabrication and magnetic control"
+          authors: Zhang, Abbott, Dong, Kratochvil, Bell, Nelson
+          year: 2009
+          doi: 10.1063/1.3079655
+      - name: Swarm of magnetic corkscrew microswimmers steered inside a living animal
+        org: ETH Zurich / University College London / University of Manchester
+        year: 2015
+        ref:
+          title: Controlled In Vivo Swimming of a Swarm of Bacteria-Like Microrobotic Flagella
+          authors: Servant, Qiu, Mazza, Kostarelos, Nelson
+          year: 2015
+          doi: 10.1002/adma.201404444
+references:
+  - title: Life at low Reynolds number
+    authors: Purcell
+    year: 1977
+    doi: 10.1119/1.10903
+  - title: The Rotary Motor of Bacterial Flagella
+    authors: Berg
+    year: 2003
+    doi: 10.1146/annurev.biochem.72.121801.161737
+tags: [microswimmer, rotary-motor, low-reynolds-number, flagellum]
+relatedSlugs:
+  - magnetotactic-bacteria-steering
+  - euglena-shape-change-crawling
+referencesVerified: true
+reviewed: false
+---

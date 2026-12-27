@@ -1,45 +1,85 @@
 ---
+schemaVersion: 2
 slug: cockroach-running
-commonName: American Cockroach
-scientificName: Periplaneta americana
+commonName: Discoid cockroach
+scientificName: Blaberus discoidalis
 organism: animal
-summary: Sprawled-posture running stays stable over rough ground with almost no neural feedback — the leg springs and body geometry reject disturbances mechanically.
+summary: A cockroach can sprint over rough ground with almost no change in its nerve signals. Its springy, sprawled legs correct most stumbles mechanically.
 explanation: >
-  Fast-running cockroaches keep their footing on broken terrain faster than a
-  neural reflex loop could respond. Their sprawled legs and passively compliant
-  joints act like tuned springs, so a stumble is corrected by the mechanics of
-  the limb before the nervous system is even involved. Behaviour that looks
-  cleverly controlled is largely a property of the body's shape and materials.
-subfields:
-  - locomotion
-  - control
+  Researchers ran cockroaches over a track of random blocks up to three times
+  their hip height. The animals pitched, rolled and swerved, yet slowed by less
+  than 20 percent, and the signals to the leg muscles they recorded looked the
+  same as on flat ground. Only a very large stumble, or a leg missing its
+  foothold, produced a clear change in the nerve signals. A computer model of the
+  same species also steadied itself after a push with no feedback at all. The
+  wide stance and springy legs do much of the correcting that you might expect
+  the nervous system to do.
 mechanisms:
   - compliance
   - morphological-computation
-  - jumping
 insights:
   - subfield: locomotion
-    principle: Passive limb compliance and a sprawled posture reject terrain disturbances without active control.
-    roboticApplication: Legged robots with tuned leg springs that run fast over rubble on simple, low-bandwidth controllers.
-    maturity: deployed
-    exampleSystems:
-      - RHex
-      - iSprawl / DASH (UC Berkeley)
-  - subfield: control
-    principle: Offloading stabilization to mechanics ("preflexes") shrinks the control problem the brain must solve.
-    roboticApplication: Control architectures that exploit body dynamics instead of fighting them, cutting sensing and compute needs.
+    principle: A sprawled stance and springy legs absorb disturbances, so a steady running rhythm works on rough ground without reacting to each bump.
+    roboticApplication: Six-legged robots with tuned, flexible legs that run over broken ground on a simple repeating leg pattern, with no terrain sensing.
     maturity: lab-demo
-media: []
+    lineage: inspired
+    transferGap: >
+      Leg springs are tuned for a particular weight and speed, so a heavy payload
+      or a change of pace can undo the benefit. A robot that runs without sensing
+      the ground also cannot choose its footholds or avoid a gap that is too wide.
+    exampleSystems:
+      - name: RHex
+        org: University of Michigan / McGill University
+        year: 2001
+        ref:
+          title: "RHex: A Simple and Highly Mobile Hexapod Robot"
+          authors: Saranli, Buehler, Koditschek
+          year: 2001
+          doi: 10.1177/02783640122067570
+      - name: iSprawl
+        org: Stanford University
+        year: 2006
+        ref:
+          title: "iSprawl: Design and Tuning for High-speed Autonomous Open-loop Running"
+          authors: Kim, Clark, Cutkosky
+          year: 2006
+          doi: 10.1177/0278364906069150
+      - name: DASH
+        org: University of California, Berkeley
+        year: 2009
+        ref:
+          title: "DASH: A dynamic 16g hexapedal robot"
+          authors: Birkmeyer, Peterson, Fearing
+          year: 2009
+          doi: 10.1109/iros.2009.5354561
+  - subfield: control
+    principle: When the legs handle most disturbances mechanically, the nervous system has less to control.
+    roboticApplication: Improve a robot's rough-ground running by changing its legs, for example their angle or added spines, before adding sensors or a more complex controller.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The right leg shape depends on the ground, and a mechanical fix cannot be
+      switched off or updated like software. The example also drew on spiders and
+      crabs, and was tested on challenging lab surfaces such as wire mesh.
+    exampleSystems:
+      - name: RHex with angled legs and collapsible spines
+        org: University of California, Berkeley / University of Pennsylvania
+        year: 2007
+        ref:
+          title: Distributed mechanical feedback in arthropods and robots simplifies control of rapid running on challenging terrain
+          authors: Spagna, Goldman, Lin, Koditschek, Full
+          year: 2007
+          doi: 10.1088/1748-3182/2/1/002
 references:
   - title: "The role of the mechanical system in control: a hypothesis of self-stabilization in hexapedal runners"
-    authors: Kubow & Full
+    authors: Kubow, Full
     year: 1999
     doi: 10.1098/rstb.1999.0437
-  - title: "Fast and Robust: Hexapedal Robots via Shape Deposition Manufacturing"
-    authors: Cham et al.
-    year: 2002
-    doi: 10.1177/0278364902021010837
-tags: [legged, preflex, self-stabilization]
+  - title: Neuromechanical response of musculo-skeletal structures in cockroaches during rapid running on rough terrain
+    authors: Sponberg, Full
+    year: 2008
+    doi: 10.1242/jeb.012385
+tags: [legged, preflex, self-stabilization, hexapod]
 relatedSlugs:
   - gecko-adhesion
 referencesVerified: true

@@ -1,0 +1,94 @@
+---
+schemaVersion: 2
+slug: lamprey-cpg-swimming
+commonName: Lamprey
+scientificName: Petromyzon marinus
+organism: animal
+summary: Nerve circuits along a lamprey's spinal cord make the swimming rhythm by themselves. The brain sends simple commands and does not direct each muscle.
+explanation: >
+  A lamprey swims by sending a wave of bending from head to tail. The rhythm
+  comes from a central pattern generator, a chain of nerve circuits along the
+  spinal cord that can keep producing the swimming pattern even when the cord is
+  separated from the brain and body. The brain mainly tells it when to go, how
+  hard and which way to turn. Pressure and stretch sensors along the body also
+  feed into the spinal cord, and robot experiments suggest that this local
+  sensing can help hold the wave together when part of the cord is damaged.
+mechanisms:
+  - central-pattern-generator
+  - undulation
+  - decentralized-control
+insights:
+  - subfield: control
+    principle: A chain of linked rhythm-making circuits coordinates the whole body, so the brain only has to send a few simple commands.
+    roboticApplication: Controllers in which each joint has its own rhythm generator linked to its neighbours, while a supervisor sets only speed, direction and gait.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The rhythm has to be tuned for each body and surface, and the best settings
+      for swimming differ from those for crawling. It suits steady, repeating
+      movement and does not by itself decide where to step or how to avoid things.
+    exampleSystems:
+      - name: Lamprey-inspired swimming robot
+        org: Scuola Superiore Sant'Anna / Karolinska Institute
+        year: 2012
+        ref:
+          title: A novel autonomous, bioinspired swimming robot developed by neuroscientists and bioengineers
+          authors: Stefanini, Orofino, Manfredi, Mintchev, Marrazza, Assaf, Capantini, Sinibaldi, Grillner, Wallén, Dario
+          year: 2012
+          doi: 10.1088/1748-3182/7/2/025001
+      - name: Salamandra robotica
+        org: EPFL
+        year: 2007
+        ref:
+          title: From Swimming to Walking with a Salamander Robot Driven by a Spinal Cord Model
+          authors: Ijspeert, Crespi, Ryczko, Cabelguen
+          year: 2007
+          doi: 10.1126/science.1138353
+  - subfield: control
+    principle: Local pressure sensing and the spinal rhythm can each produce swimming, so having both makes the system harder to break.
+    roboticApplication: Long, segmented swimming robots that keep going when links between segments fail, because each segment also reacts to the water pressing on it.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The robot was built mainly to test an idea about animals. Every segment needs
+      its own force sensors, and the study looked only at pressure from the water,
+      not at stretch sensing inside the body.
+    exampleSystems:
+      - name: AgnathaX
+        org: EPFL / Tohoku University
+        year: 2021
+        ref:
+          title: Emergence of robust self-organized undulatory swimming based on local hydrodynamic force sensing
+          authors: Thandiackal, Melo, Paez, Herault, Kano, Akiyama, Boyer, Ryczko, Ishiguro, Ijspeert
+          year: 2021
+          doi: 10.1126/scirobotics.abf6354
+  - subfield: locomotion
+    principle: A wave of bending that travels down a long body pushes the animal forward without fins or legs.
+    roboticApplication: Chain-like robots that use one kind of body wave to swim and another to crawl, so a single machine can cross from water to land.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The best wave is very different in water and on land, and speed drops quickly
+      when the settings are slightly off, so the robot has to keep retuning itself.
+      Many sealed, motorised joints also add weight and places to leak.
+    exampleSystems:
+      - name: AmphiBot
+        org: EPFL
+        year: 2008
+        ref:
+          title: Online Optimization of Swimming and Crawling in an Amphibious Snake Robot
+          authors: Crespi, Ijspeert
+          year: 2008
+          doi: 10.1109/tro.2008.915426
+references:
+  - title: Central Pattern Generators for Locomotion, with Special Reference to Vertebrates
+    authors: Grillner, Wallén
+    year: 1985
+    doi: 10.1146/annurev.ne.08.030185.001313
+tags: [swimming, spinal-cord, robustness, modular-robot]
+relatedSlugs:
+  - sidewinder-sand-locomotion
+  - tuna-thunniform-swimming
+referencesVerified: true
+reviewed: false
+---

@@ -1,0 +1,66 @@
+---
+schemaVersion: 2
+slug: basilisk-water-running
+commonName: Basilisk lizard
+scientificName: Basiliscus basiliscus
+organism: animal
+summary: A basilisk lizard runs across water by slapping and stroking its feet fast enough to push itself up before it can sink. The trick gets much harder as the animal grows.
+explanation: >
+  Basilisk lizards are far too heavy for surface tension to hold them up, so
+  they stay above the water by running. Each foot slaps down on the surface,
+  pushes down and back through the water, and is pulled out before the pocket of
+  air it made closes. Most of the support comes in the first half of the step,
+  while the foot is moving mainly downwards. The feet also push strongly to the
+  side, which may help the lizard keep its balance. Size matters a great deal: a
+  2 gram lizard can make more than twice the upward push it needs, while a 200
+  gram lizard can barely support its own weight.
+mechanisms:
+  - impulsive-impact
+insights:
+  - subfield: locomotion
+    principle: Fast slaps and strokes push water down and back, and the reaction force holds the body up as long as each foot leaves before its air pocket closes.
+    roboticApplication: Small legged robots that run over the water surface on fast-cycling feet, with the long-term aim of using the same legs on land and water.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The robot gets less lift for each watt as it gets larger, so the idea suits
+      small machines, much as it suits small lizards. It must keep moving to stay
+      up. Two-legged versions were harder to stabilise than four-legged ones, and
+      the robot needed an added tail to stop it pitching over.
+    exampleSystems:
+      - name: Water Runner
+        org: Carnegie Mellon University
+        year: 2008
+        ref:
+          title: Design and Development of the Lifting and Propulsion Mechanism for a Biologically Inspired Water Runner Robot
+          authors: Floyd, Sitti
+          year: 2008
+          doi: 10.1109/tro.2008.924258
+      - name: Four-legged Water Runner with a stabilising tail
+        org: Carnegie Mellon University
+        year: 2009
+        ref:
+          title: Roll and Pitch Motion Analysis of a Biologically Inspired Quadruped Water Runner Robot
+          authors: Park, Floyd, Sitti
+          year: 2009
+          doi: 10.1177/0278364909354391
+references:
+  - title: A hydrodynamic model of locomotion in the Basilisk Lizard
+    authors: Glasheen, McMahon
+    year: 1996
+    doi: 10.1038/380340a0
+  - title: Size-dependence of water-running ability in basilisk lizards (Basiliscus basiliscus)
+    authors: Glasheen, McMahon
+    year: 1996
+    doi: 10.1242/jeb.199.12.2611
+  - title: "Running on water: Three-dimensional force generation by basilisk lizards"
+    authors: Hsieh, Lauder
+    year: 2004
+    doi: 10.1073/pnas.0405736101
+tags: [water-running, aquatic, legged-robot, air-cavity]
+relatedSlugs:
+  - ripple-bug-leg-fan
+  - springtail-water-landing
+referencesVerified: true
+reviewed: false
+---

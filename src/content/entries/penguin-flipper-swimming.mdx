@@ -1,0 +1,74 @@
+---
+schemaVersion: 2
+slug: penguin-flipper-swimming
+commonName: Penguin
+scientificName: Spheniscidae
+organism: animal
+summary: Penguins fly underwater, getting thrust from their wings on both the upstroke and the downstroke. Wing bending appears to make the stroke more efficient.
+explanation: >
+  Most flying birds in level flight get their thrust from the downstroke.
+  Swimming penguins push themselves forward on the upstroke too. Their wings
+  look like stiff paddles, but filming of gentoo penguins showed that they bend
+  noticeably, and calculations suggest the bent wing is about 1.8 times as
+  efficient as a flat one. Emperor penguins may have a second trick. Before
+  leaping onto the ice they release fine bubbles from their feathers, which may
+  cut drag and help them reach the speed they need. The researchers who proposed
+  this call it a hypothesis.
+mechanisms:
+  - hydrofoil-propulsion
+insights:
+  - subfield: locomotion
+    principle: A flapping wing that changes its angle and bends through the stroke can make thrust on both the upstroke and the downstroke.
+    roboticApplication: Underwater robots that swim with flapping wings instead of propellers, using wing angle to steer, turn tightly and manoeuvre at low speed.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Flapping wings need more moving parts and seals than a propeller. One
+      example here is a company demonstrator and the other is a single wing tested
+      while fixed in a water tunnel, so neither shows a free-swimming efficiency
+      gain over a propeller.
+    exampleSystems:
+      - name: AquaPenguin
+        org: Festo
+        year: 2009
+        ref:
+          title: Bionic penguins fly through water … and air
+          authors: Quick (New Atlas)
+          year: 2009
+          url: https://newatlas.com/bionic-penguins-fly-through-water--and-air/11545
+      - name: Penguin-like wing with three-way rotation
+        org: Tokyo Institute of Technology
+        year: 2019
+        ref:
+          title: Control of thrust by wing motion of a flapping propulsion mechanism mimicking a penguin
+          authors: Katagiri, Kayasuga, Tanaka
+          year: 2019
+          doi: 10.1299/jsmermd.2019.1p1-f08
+  - subfield: locomotion
+    principle: Fine bubbles released over the whole body may reduce drag during a short, fast climb to the surface.
+    roboticApplication: An underwater robot could store compressed air and release it through a porous skin for a brief sprint. This is our suggestion. Ships and torpedoes already use air layers to cut drag.
+    maturity: concept
+    lineage: analogous
+    transferGap: >
+      The effect in penguins was inferred from film and simple calculations, not
+      measured directly. A robot could carry only a little air, so it would suit
+      short bursts, and the released air would also change its buoyancy.
+references:
+  - title: Kinematics of swimming of penguins at the Detroit Zoo
+    authors: Clark, Bemis
+    year: 1979
+    doi: 10.1111/j.1469-7998.1979.tb03424.x
+  - title: "Kinematics and hydrodynamics analyses of swimming penguins: wing bending improves propulsion performance"
+    authors: Harada, Oura, Maeda, Shen, Kikuchi, Tanaka
+    year: 2021
+    doi: 10.1242/jeb.242140
+  - title: "Drag reduction by air release promotes fast ascent in jumping emperor penguins—a novel hypothesis"
+    authors: Davenport, Hughes, Shorten, Larsen
+    year: 2011
+    doi: 10.3354/meps08868
+tags: [swimming, underwater-flight, drag-reduction, flipper]
+relatedSlugs:
+  - tuna-thunniform-swimming
+referencesVerified: true
+reviewed: false
+---
