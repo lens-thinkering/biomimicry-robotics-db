@@ -1,0 +1,73 @@
+---
+schemaVersion: 2
+slug: mudskipper-blinking
+commonName: Mudskipper (blinking)
+scientificName: Periophthalmus barbarus
+organism: animal
+summary: This fish blinks without eyelids. It pulls its eye down into its head, and a loose fold of skin slides over it and wipes it clean.
+explanation: >
+  Most fish never blink, but mudskippers do, because they spend much of their
+  day out of water. The eye drops into a socket and pushes a stretchy cup of
+  skin up and over itself. The cup has no muscles of its own. In [a 2023
+  study](https://doi.org/10.1073/pnas.2220404120), one blink cleared about 97
+  percent of sand-sized grains from the eye. The fish also blinked more often
+  when the air dried its eyes, and within about 30 milliseconds of a touch. It
+  has no tear glands, so it probably spreads mucus and water picked up from its
+  surroundings.
+mechanisms:
+  - compliance
+insights:
+  - subfield: sensing
+    principle: Moving the eye instead of the eyelid lets one motion hide it, wipe it and wet it.
+    roboticApplication: >
+      A camera could drop into its housing past a soft lip that wipes the lens
+      on the way, so cleaning and shielding need only one motor. This is our
+      suggestion; we found no robot built this way. Eyelid-like wipers do exist.
+      [A soft surgical
+      camera](https://news.ufl.edu/2026/06/robotic-surgical-camera/) from the
+      University of Florida wipes and rinses its own lens, and is modelled on
+      the human eye.
+    maturity: concept
+    lineage: analogous
+    transferGap: >
+      The study cleared dry, loose grains from a wet, living eye. A dry lens
+      wiped with grit can scratch, so a robot would need its own fluid, and wet
+      mud or grease may smear. The soft lip would wear out and need replacing.
+      The camera also sees nothing during a blink, which takes the fish about
+      half a second.
+media:
+  - src: "/media/mudskipper-blinking/on-wet-mud.webp"
+    alt: "A brown speckled mudskipper lying on wet mud beside a root, with its eyes standing up on top of its head"
+    caption: "An Atlantic mudskipper out of the water. Its eyes sit high on its head."
+    kind: "photo"
+    width: 1280
+    height: 960
+    credit: "Jim Moore (Maryland)"
+    license: "CC-BY-4.0"
+    sourceUrl: "https://www.inaturalist.org/observations/327256969"
+  - src: "/media/mudskipper-blinking/eye-up-and-down.webp"
+    alt: "Two close-ups of a mudskipper's head: in the top one the round eye stands up, in the bottom one it has sunk and skin covers most of it"
+    caption: "A blink in a related species, the Indian mudskipper (Periophthalmodon septemradiatus): eye up, then eye down. The dots mark the top of the eye (blue) and the edge of the skin cup (pink)."
+    kind: "photo"
+    width: 362
+    height: 608
+    credit: "Aiello BR et al., 2023 (Fig. 2.)"
+    license: "CC-BY-4.0"
+    changes: "cropped"
+    sourceUrl: "https://doi.org/10.1073/pnas.2220404120"
+videos:
+  - youtube: "twhoSUvpB6U"
+    title: "Mudskipper Blinking"
+    caption: "A mudskipper blinks on land, followed by a scan of the muscles that move its eye."
+    credit: "Penn State University"
+references:
+  - title: The origin of blinking in both mudskippers and tetrapods is linked to life on land
+    authors: Aiello, Bhamla, Gau, Morris, Bomar, da Cunha, Fu, Laws, Minoguchi, Sripathi, Washington, Wong, Shubin, Sponberg, Stewart
+    year: 2023
+    doi: 10.1073/pnas.2220404120
+tags: [eye, cleaning, camera, wiper, blinking]
+relatedSlugs:
+  - mudskipper-tail-push
+referencesVerified: true
+reviewed: false
+---
