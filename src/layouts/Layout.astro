@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import SubfieldNav from "../components/SubfieldNav.astro";
+import ThemeSwitch from "../components/ThemeSwitch.astro";
 import { url } from "../lib/site";
 
 interface Props {
@@ -31,6 +32,13 @@ const {
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap"
       rel="stylesheet"
     />
+    {/* Runs before the page is drawn, so a saved choice never flashes the other colors. */}
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
     <title>{title ? `${title} | ${SITE}` : SITE}</title>
   </head>
   <body>
@@ -38,6 +46,7 @@ const {
     <div class="shell">
       <header class="head">
         <a class="wordmark" href={url()}>Biomimicry<br />→ Robotics</a>
+        <ThemeSwitch />
       </header>
 
       <nav class="nav" aria-label="Subfields">

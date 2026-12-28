@@ -9,8 +9,11 @@ Tokens are the custom properties at the top of
 
 ## Rules
 
-- **Color:** black on white. Grey is for secondary text. Blue means link, and
-  nothing else. No tints, gradients or shadows.
+- **Color:** black on white, or near-white on near-black in dark mode. Grey is
+  for secondary text. Blue means link, and nothing else. No tints, gradients or
+  shadows.
+- **Light and dark:** the site follows the device until the reader picks Light or
+  Dark under the title. Each color token holds both values.
 - **Type:** Inter in three weights: 400 for text, 700 for labels, 900 for
   headings. Monospace is only for the bordered note, counts and field names.
 - **Structure:** 1px black rules divide the page. Hairlines divide rows. No
@@ -26,7 +29,9 @@ Tokens are the custom properties at the top of
   player; nothing loads from YouTube before that.
 - **Diagrams:** 640 wide on white. Black 2px lines, two greys for secondary
   parts, 19px labels so they survive a phone. Few words, no decoration. Say so if
-  it isn't to scale.
+  it isn't to scale. Dark mode flips
+  them, so keep them to black, white and grey. Photos and other people's figures
+  are never recolored.
 - **Words:** say what a thing is. No slogans, no "not just X", no tooltips
   hiding information a reader needs. Be plain about what is unreviewed.
 

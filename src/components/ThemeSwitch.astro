@@ -1,0 +1,51 @@
+---
+// Light or dark, or whatever the device uses. Hidden until the script runs,
+// because without JavaScript the page can only follow the device.
+const choices = [
+  ["device", "Device"],
+  ["light", "Light"],
+  ["dark", "Dark"],
+];
+---
+
+<div class="theme" role="group" aria-label="Colors" hidden>
+  {choices.map(([value, label]) => <button type="button" data-theme-choice={value}>{label}</button>)}
+</div>
+
+<script>
+  const root = document.documentElement;
+  const group = document.querySelector<HTMLElement>(".theme")!;
+  const buttons = group.querySelectorAll<HTMLButtonElement>("button");
+
+  function show() {
+    const current = root.dataset.theme ?? "device";
+    for (const b of buttons) b.setAttribute("aria-pressed", String(b.dataset.themeChoice === current));
+  }
+
+  function choose(theme: string | null) {
+    if (theme === "light" || theme === "dark") root.dataset.theme = theme;
+    else delete root.dataset.theme;
+    show();
+  }
+
+  for (const b of buttons) {
+    b.addEventListener("click", () => {
+      const theme = b.dataset.themeChoice!;
+      choose(theme);
+      try {
+        if (theme === "device") localStorage.removeItem("theme");
+        else localStorage.setItem("theme", theme);
+      } catch {
+        // Storage can be blocked. The choice then lasts for this page only.
+      }
+    });
+  }
+
+  // Keep other open tabs in step.
+  window.addEventListener("storage", (e) => {
+    if (e.key === "theme" || e.key === null) choose(e.newValue);
+  });
+
+  show();
+  group.hidden = false;
+</script>
