@@ -1,0 +1,95 @@
+---
+schemaVersion: 2
+slug: salamander-swim-walk-switch
+commonName: Salamander
+scientificName: Pleurodeles waltl
+organism: animal
+summary: "The same spinal cord circuits let a salamander swim like an eel or walk on four legs, switching with a simple change of drive."
+explanation: >
+  In water, a salamander folds its legs back and sends waves down its body. On
+  land, it steps with its legs while its body bends from side to side in time
+  with them. The rhythms for both come from the spinal cord. [One
+  model](https://doi.org/10.1126/science.1138353) explains the switch simply.
+  A gentle signal from the brain runs the legs and the body together, which
+  gives walking. A stronger signal is too fast for the leg circuits, so they
+  drop out and the body swims.
+mechanisms: 
+  - undulation
+insights:
+  - subfield: control
+    principle: "One simple signal can choose both the speed and the style of movement if the body's rhythm makers have different speed limits."
+    roboticApplication: >
+      An amphibious robot could go from land to water without a separate
+      program for each. [Salamandra
+      robotica](https://doi.org/10.1126/science.1138353) at EPFL in
+      Switzerland did this, driven by a model of the spinal cord. Its
+      successor, [Pleurobot](https://doi.org/10.1098/rsif.2015.1089), copies
+      the bones and joints from X-ray films of a living salamander, and swims
+      in a fitted dry suit.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      These robots were built mainly to test ideas about animals. Copying a
+      skeleton takes many motors, which adds weight, cost and parts to break.
+      Pleurobot needs its suit to stay dry. The rhythm alone also cannot
+      handle rough ground well; that needs feeling in the feet and skin.
+    exampleSystems:
+      - name: "Salamandra robotica"
+        org: "EPFL"
+        year: 2007
+        ref:
+          title: "From Swimming to Walking with a Salamander Robot Driven by a Spinal Cord Model"
+          authors: "Ijspeert, Crespi, Ryczko, Cabelguen"
+          year: 2007
+          doi: "10.1126/science.1138353"
+      - name: "Pleurobot"
+        org: "EPFL"
+        year: 2016
+        ref:
+          title: "From cineradiography to biorobots: an approach for designing robots to emulate and study animal locomotion"
+          authors: "Karakasiliotis, Thandiackal, Melo, Horvat, Mahabadi, Tsitkov, Cabelguen, Ijspeert"
+          year: 2016
+          doi: "10.1098/rsif.2015.1089"
+media:
+  - src: "/media/salamander-swim-walk-switch/ribbed-newt.webp"
+    alt: "A thick-skinned, grey-green salamander standing on a sloping rock with its front leg stretched forward"
+    caption: "The Iberian ribbed newt, the salamander that Pleurobot was modelled on."
+    kind: "photo"
+    width: 1280
+    height: 960
+    credit: "No machine-readable author provided. Pengo assumed (based on copyright claims)"
+    license: "CC-BY-SA-2.5"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Pleorodeles_waltl.jpg"
+  - src: "/media/salamander-swim-walk-switch/one-signal-two-gaits.svg"
+    alt: "Two panels seen from above: a walking salamander with legs out and a gently bent body, and a swimming one with legs folded back and a wavy body"
+    caption: "The same body with a gentle signal and a strong one. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 300
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "jMWMJ1wv9w4"
+    title: "A new robot mimics vertebrate motion"
+    caption: "EPFL introduces Pleurobot."
+    credit: "EPFL"
+  - youtube: "YVU8M_xcZec"
+    title: "Salamandra robotica II transitions from walking to swimming"
+    caption: "Salamandra robotica II going from walking to swimming."
+    credit: "IEEE Spectrum"
+references:
+  - title: "From Swimming to Walking with a Salamander Robot Driven by a Spinal Cord Model"
+    authors: "Ijspeert, Crespi, Ryczko, Cabelguen"
+    year: 2007
+    doi: "10.1126/science.1138353"
+  - title: "From cineradiography to biorobots: an approach for designing robots to emulate and study animal locomotion"
+    authors: "Karakasiliotis, Thandiackal, Melo, Horvat, Mahabadi, Tsitkov, Cabelguen, Ijspeert"
+    year: 2016
+    doi: "10.1098/rsif.2015.1089"
+tags: [amphibious, spinal-cord, rhythm, gait]
+relatedSlugs:
+  - lamprey-cpg-swimming
+  - mudskipper-tail-push
+referencesVerified: true
+reviewed: false
+---
