@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Wind shakes a clump of grass, the shaking spreads through the sand, and a mole with its head in the sand feels it">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="320" fill="#fff"/>
+<path fill="#eee" d="M0 190L640 190L640 320L0 320Z"/><path class="l" d="M0 190L640 190"/>
+<path class="l" d="M466 190Q469.4 134.8 483 98"/><path class="l" d="M478 190Q482.6 126.4 501 84"/><path class="l" d="M490 190Q495.8 118 519 70"/><path class="l" d="M502 190Q509 134.8 537 98"/><path class="l" d="M514 190Q522.2 126.4 555 84"/><path class="l" d="M526 190Q535.4 118 573 70"/>
+<path class="l a" d="M330 60L410 60"/><path class="l a" d="M350 86L430 86"/><text class="t" x="318" y="66" text-anchor="end">wind</text>
+<text class="t" x="560" y="150">grass</text><text class="t" x="560" y="173">shakes</text>
+<path class="g" d="M440 196A60 33 0 0 0 456.8 215.8"/><path class="g" d="M400 196A100 55.00000000000001 0 0 0 428 229"/><path class="g" d="M360 196A140 77 0 0 0 399.2 242.2"/><path class="h" d="M320 196A180 99.00000000000001 0 0 0 370.4 255.4"/><path class="h" d="M280 196A220 121.00000000000001 0 0 0 341.6 268.6"/>
+<path class="p" d="M58 190C58 136 122 118 164 146C190 164 204 190 206 214C190 220 172 208 162 190Z"/>
+<text class="t" x="40" y="110">mole dips its head</text>
+<text class="t" x="330" y="306" text-anchor="middle">faint shaking spreads through the sand</text>
+</svg>
