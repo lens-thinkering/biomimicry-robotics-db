@@ -1,0 +1,84 @@
+---
+schemaVersion: 2
+slug: flying-snake-gliding
+commonName: Paradise tree snake
+scientificName: Chrysopelea paradisi
+organism: animal
+summary: "This snake flattens its body into a wing and slithers through the air to glide from tree to tree without tumbling."
+explanation: >
+  A paradise tree snake launches itself from a branch and spreads its ribs,
+  which turns its round body into a wide, flat shape. [Tests on a model of
+  that shape](https://doi.org/10.1242/jeb.090902) found that it gives a lot of
+  lift, and keeps working even when tilted steeply. The snake also makes big
+  side-to-side waves as it falls. [Researchers filmed real glides and built a
+  computer model](https://doi.org/10.1038/s41567-020-0935-4) from them.
+  Without the waves, the model snake tipped over and fell. With them, it
+  stayed steady and went further.
+mechanisms: 
+  - undulation
+  - morphological-computation
+insights:
+  - subfield: locomotion
+    principle: "A long body with no wings can glide if it flattens out and keeps moving in waves to stay balanced."
+    roboticApplication: >
+      A snake-shaped search robot could climb a tree or a building, then glide
+      down to the next spot instead of crawling. [One computer
+      study](https://doi.org/10.1088/1748-3190/aa8c2f) treated the snake as a
+      chain of small wings and found that the waves make the steering job
+      simpler, though some active control is still needed.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      We found models but no robot that glides this way. Snake robots are
+      usually heavy because every joint has a motor, and gliding needs a very
+      light body. The robot would also have to change from round to flat and
+      back, and survive the landing. The snake drops steeply too, so it needs
+      height to start.
+media:
+  - src: "/media/flying-snake-gliding/tree-snake.webp"
+    alt: "A slim green and black patterned snake coiled around thin branches"
+    caption: "A paradise tree snake at Singapore Zoo."
+    kind: "photo"
+    width: 1280
+    height: 960
+    credit: "Alan Couch from Australia"
+    license: "CC-BY-2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Chrysopelea_paradisi_(6032067972).jpg"
+  - src: "/media/flying-snake-gliding/flat-and-waving.svg"
+    alt: "Two panels: the snake's round body spreading into a wide curved shape with air pushing up on it, and the snake from above in big waves"
+    caption: "What the snake changes in the air. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 290
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "gpW5aWMxrEw"
+    title: "How flying snakes glide: Swimming through the air"
+    caption: "The researchers explain how the waves keep the snake steady."
+    credit: "nature video"
+  - youtube: "sYiHbQvJZi4"
+    title: "Flying snake gliding 4"
+    caption: "A flying snake gliding, filmed by the lab that studied it."
+    credit: "SochaLab"
+    aspect: "4:3"
+references:
+  - title: "Undulation enables gliding in flying snakes"
+    authors: "Yeaton, Ross, Baumgardner, Socha"
+    year: 2020
+    doi: "10.1038/s41567-020-0935-4"
+  - title: "Aerodynamics of the flying snake Chrysopelea paradisi: how a bluff body cross-sectional shape contributes to gliding performance"
+    authors: "Holden, Socha, Cardwell, Vlachos"
+    year: 2014
+    doi: "10.1242/jeb.090902"
+  - title: "Control of gliding in a flying snake-inspired n -chain model"
+    authors: "Jafari, Tahmasian, Ross, Socha"
+    year: 2017
+    doi: "10.1088/1748-3190/aa8c2f"
+tags: [gliding, snake-robot, balance]
+relatedSlugs:
+  - flat-tailed-gecko-crash-landing
+  - brown-treesnake-lasso-climb
+referencesVerified: true
+reviewed: false
+---

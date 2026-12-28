@@ -52,4 +52,4 @@ The index search did not find the main paper: net-winged midge larva (suction in
 
 ## Well-known animals still to add
 
-These have already inspired robots or products but have no entry yet: inchworm, stick insect, squid, dragonfly, flying squirrel, flying snake, sea turtle, boxfish, flea, fog-collecting desert beetle, cicada, archerfish, kingfisher and the owl (quiet flight).
+These have already inspired robots or products but have no entry yet: flying squirrel, sea turtle, boxfish, flea, cicada, archerfish and kingfisher.

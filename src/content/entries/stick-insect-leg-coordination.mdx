@@ -1,0 +1,98 @@
+---
+schemaVersion: 2
+slug: stick-insect-leg-coordination
+commonName: Indian stick insect
+scientificName: Carausius morosus
+organism: animal
+summary: "Each leg of a stick insect mostly runs itself, and a few simple signals between neighboring legs are enough to make it walk."
+explanation: >
+  A stick insect climbs through twigs where every step is different. No single
+  center in its body plans all six legs. [Each leg has its own
+  controller](https://doi.org/10.1007/s00422-013-0563-5) that decides when to
+  push and when to swing, using what that leg feels. Neighboring legs pass on
+  [a few simple influences](https://doi.org/10.1016/0166-2236%2890%2990057-h),
+  such as holding back a step while the leg behind is still in the air.
+  Regular walking patterns appear by themselves, and they change smoothly as
+  the insect speeds up.
+mechanisms: 
+  - decentralized-control
+insights:
+  - subfield: control
+    principle: "Let each leg run itself and share only simple signals with its neighbors, and steady walking appears without a master plan."
+    roboticApplication: >
+      Robots with many legs could walk on rough ground with little computing,
+      and keep going when a part fails. In 1993 [a six-legged
+      robot](https://doi.org/10.1177/105971239300100404) at Case Western
+      Reserve University used three of the insect's rules. One number set its
+      speed, and it kept walking even when parts of its controller were cut.
+      [HECTOR](https://doi.org/10.1007/978-3-319-09435-9_51) at Bielefeld
+      University has springy joints and is laid out like a stick insect.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Real stick insects feel load and bending all over their legs, while
+      robots have far fewer sensors. Local rules handle the next step well but
+      do not plan a route or spot a dead end, so a robot still needs something
+      above them. Stick insects also move slowly, and the rules may not suit
+      fast running.
+    exampleSystems:
+      - name: "Stick insect rules on a six-legged robot"
+        org: "Case Western Reserve University"
+        year: 1993
+        ref:
+          title: "Leg Coordination Mechanisms in the Stick Insect Applied to Hexapod Robot Locomotion"
+          authors: "Espenschied, Chiel, Quinn, Beer"
+          year: 1993
+          doi: "10.1177/105971239300100404"
+      - name: "HECTOR"
+        org: "Bielefeld University"
+        year: 2014
+        ref:
+          title: "HECTOR, A Bio-Inspired and Compliant Hexapod Robot"
+          authors: "Schneider, Paskarbeit, Schilling, Schmitz"
+          year: 2014
+          doi: "10.1007/978-3-319-09435-9_51"
+media:
+  - src: "/media/stick-insect-leg-coordination/stick-insect.webp"
+    alt: "A long thin brown insect with six spread legs, seen from above"
+    caption: "An Indian stick insect in the Berlin natural history museum."
+    kind: "photo"
+    width: 1280
+    height: 1207
+    credit: "Anagoria"
+    license: "CC-BY-3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:2013-03-09_Indische_Stabschrecke_carausius_morosus_anagoria.JPG"
+  - src: "/media/stick-insect-leg-coordination/legs-run-themselves.svg"
+    alt: "A stick insect from above with a circle at the base of each of its six legs and short arrows between neighboring legs"
+    caption: "How the legs share the work. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 330
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "24P0NzJdBig"
+    title: "How a Stick Insect Walks | ScienceTake"
+    caption: "How researchers tracked the steps of a walking stick insect."
+    credit: "The New York Times"
+  - youtube: "sRB6G1OlXJI"
+    title: "HECTOR, the novel hexapod robot from Bielefeld"
+    caption: "The HECTOR robot at Bielefeld University."
+    credit: "CITEC Bielefeld"
+references:
+  - title: "Walknet, a bio-inspired controller for hexapod walking"
+    authors: "Schilling, Hoinville, Schmitz, Cruse"
+    year: 2013
+    doi: "10.1007/s00422-013-0563-5"
+  - title: "What mechanisms coordinate leg movement in walking arthropods?"
+    authors: "Cruse"
+    year: 1990
+    doi: "10.1016/0166-2236(90)90057-h"
+tags: [walking, six-legs, rough-terrain, insect]
+relatedSlugs:
+  - cockroach-running
+  - octopus-arm
+  - salamander-swim-walk-switch
+referencesVerified: true
+reviewed: false
+---
