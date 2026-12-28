@@ -1,0 +1,77 @@
+---
+schemaVersion: 2
+slug: caecilian-hydraulic-burrowing
+commonName: Caecilian
+scientificName: Dermophis mexicanus
+organism: animal
+summary: "This legless amphibian turns its whole body into a hydraulic ram and pushes through soil about twice as hard as a snake its size."
+explanation: >
+  Caecilians look like large worms but are related to frogs. Their backbone
+  can move separately from the skin around it. Tendons wrap the body in two
+  crossing spirals. When muscles in the body wall squeeze, the pressure inside
+  rises and the body gets longer and thinner, which drives the head into the
+  soil. [In tests](https://doi.org/10.1038/386269a0), a Central American
+  caecilian could push forward with about twice the force of burrowing snakes
+  of a similar size.
+mechanisms: []
+insights:
+  - subfield: locomotion
+    principle: "Squeezing a fluid-filled body wrapped in crossed fibres turns muscle all around the trunk into forward push."
+    roboticApplication: >
+      A burrowing robot could use pressure to ram its head forward while its
+      stiff inner spine keeps it straight. We found no robot that does this
+      from a caecilian. [One ten-segment
+      robot](https://doi.org/10.1109/tencon.2017.8228257) from De La Salle
+      University is named after caecilians, but it moves like a snake. It
+      carries a camera and is meant for searching rubble.
+    maturity: concept
+    lineage: inspired
+    transferGap: >
+      The named robot copies the shape, not the hydraulic push. Building the
+      real thing needs a skin that holds pressure while scraping through soil,
+      and a spine that slides inside it. The body must also grip the tunnel
+      walls, or the push will only move it backwards.
+    exampleSystems:
+      - name: "Caecilian-based multilink robot"
+        org: "De La Salle University"
+        year: 2017
+        ref:
+          title: "Development of a biomorphic and hyper-redundant caecilian based robots"
+          authors: "Fabico, Hernandez, Plata, Puzon, Sipin, Bandala"
+          year: 2017
+          doi: "10.1109/tencon.2017.8228257"
+media:
+  - src: "/media/caecilian-hydraulic-burrowing/coiled-on-leaf.webp"
+    alt: "A smooth, grey-purple, ringed animal like a very large worm, coiled on a green leaf"
+    caption: "A Mexican burrowing caecilian. It is an amphibian, not a worm or a snake."
+    kind: "photo"
+    width: 1280
+    height: 960
+    credit: "John G. Phillips"
+    license: "CC-BY-4.0"
+    sourceUrl: "https://www.inaturalist.org/observations/15232905"
+  - src: "/media/caecilian-hydraulic-burrowing/squeeze-to-push.svg"
+    alt: "Two panels: a wide body wrapped in crossed lines, then the same body squeezed thinner and longer with its head driven into soil"
+    caption: "Squeezing makes the body thinner and longer, which pushes the head into the soil. Not to scale."
+    kind: "diagram"
+    width: 640
+    height: 320
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "uilYnQYUr3Q"
+    title: "Caecilian digging"
+    caption: "A caecilian digs its way into loose soil."
+    credit: "Thomas Kleinteich"
+    aspect: "4:3"
+references:
+  - title: "Hydrostatic locomotion in a limbless tetrapod"
+    authors: "O'Reilly, Ritter, Carrier"
+    year: 1997
+    doi: "10.1038/386269a0"
+tags: [burrowing, hydrostatic, soil, amphibian]
+relatedSlugs:
+  - razor-clam-quicksand-digging
+referencesVerified: true
+reviewed: false
+---

@@ -1,0 +1,83 @@
+---
+schemaVersion: 2
+slug: moray-eel-second-jaws
+commonName: Moray eel
+scientificName: Muraena retifera
+organism: animal
+summary: "A second set of jaws shoots forward from this eel's throat, grabs the prey from the front jaws and pulls it down."
+explanation: >
+  Most fish swallow by sucking in water, and the food comes with it. Moray
+  eels are poor at suction. Instead, the front jaws bite and hold the prey
+  while a second pair of toothed jaws springs forward from the throat into the
+  mouth. These grab the animal and drag it back to be swallowed. [The 2007
+  study](https://doi.org/10.1038/nature06062) that filmed this used the
+  reticulated moray. [Snowflake
+  morays](https://news.ucsc.edu/2021/06/moray-feeding/) use the same trick to
+  swallow food on land.
+mechanisms: 
+  - gripping-grasping
+insights:
+  - subfield: manipulation
+    principle: "Two grippers in a line can pass an object inward without ever letting go of it."
+    roboticApplication: >
+      One robot hand can hold a part with its outer fingers while an inner
+      pair moves up to take it. [The Double Jaw
+      Hand](https://doi.org/10.1109/robio.2018.8665315), developed with Osaka
+      University, puts one two-finger gripper inside another on a sliding
+      joint. It handed objects from one to the other and put together and took
+      apart industrial parts.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Two grippers and a slide make a hand longer and heavier, and the inner
+      one has to fit between the outer fingers. The robot hand works with
+      stiff, known parts. The eel does it with slippery prey that fights back,
+      using curved teeth and a soft throat.
+    exampleSystems:
+      - name: "Double Jaw Hand"
+        org: "Osaka University"
+        year: 2018
+        ref:
+          title: "A Double-jaw Hand that Mimics A Mouth of the Moray Eel"
+          authors: "Triyonoputro, Wan, Akanesuvan, Harada"
+          year: 2018
+          doi: "10.1109/robio.2018.8665315"
+media:
+  - src: "/media/moray-eel-second-jaws/in-the-rocks.webp"
+    alt: "A dark, spotted moray eel with its mouth open, looking out from under a rocky ledge"
+    caption: "A reticulated moray, the species in the 2007 study. The second jaws are out of sight in its throat."
+    kind: "photo"
+    width: 1280
+    height: 853
+    credit: "R Vasconcellos"
+    license: "CC-BY-4.0"
+    sourceUrl: "https://www.inaturalist.org/observations/420170912"
+  - src: "/media/moray-eel-second-jaws/two-sets-of-jaws.svg"
+    alt: "Two panels: an eel holding a fish in its front jaws with small jaws waiting in the throat, then the small jaws gripping the fish and pulling it back"
+    caption: "How the two sets of jaws take turns. Not to scale."
+    kind: "diagram"
+    width: 640
+    height: 300
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "mC1UM6eE6eU"
+    title: "What's inside a moray eel's mouth? | Surprising Science"
+    caption: "A Natural History Museum scientist explains the second set of jaws."
+    credit: "Natural History Museum"
+references:
+  - title: "Raptorial jaws in the throat help moray eels swallow large prey"
+    authors: "Mehta, Wainwright"
+    year: 2007
+    doi: "10.1038/nature06062"
+  - title: "Functional morphology of the pharyngeal jaw apparatus in moray eels"
+    authors: "Mehta, Wainwright"
+    year: 2008
+    doi: "10.1002/jmor.10612"
+tags: [jaws, handover, assembly, gripper]
+relatedSlugs:
+  - chameleon-tongue
+  - octopus-arm
+referencesVerified: true
+reviewed: false
+---
