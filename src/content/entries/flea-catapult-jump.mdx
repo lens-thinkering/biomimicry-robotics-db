@@ -1,0 +1,110 @@
+---
+schemaVersion: 2
+slug: flea-catapult-jump
+commonName: Flea
+scientificName: Siphonaptera
+organism: animal
+summary: "A flea slowly squeezes a rubbery spring in its body, then lets go all at once to jump many times its own length."
+explanation: >
+  A flea takes off in about a thousandth of a second. No muscle can work that
+  fast. So the flea [charges a spring
+  first](https://doi.org/10.1242/jeb.47.1.59). A big muscle slowly squeezes a
+  pad of rubbery material called resilin, while the leg stays locked because
+  the muscle pulls along a line that cannot turn it. Then a small second
+  muscle shifts that line, and the big pull suddenly swings the leg down.
+  [High-speed films](https://doi.org/10.1242/jeb.052399) later settled an old
+  argument by showing that fleas push off with their feet, not their knees.
+mechanisms: 
+  - jumping
+  - elastic-energy-storage
+  - latching
+insights:
+  - subfield: actuation
+    principle: "Load a spring slowly, then use a tiny sideways pull to flip a big force from holding still to jumping."
+    roboticApplication: >
+      Tiny robots have weak motors, so storing energy first is one of the best
+      ways to jump. [A robot from Seoul National
+      University](https://doi.org/10.1109/tro.2012.2198510) weighs 1.1 grams
+      and copies the flea's trick with metal springs that tighten when warmed.
+      It can jump up to 30 times its body size. [A simpler
+      version](https://doi.org/10.1109/icra.2013.6630552) jumped 1.2 meters.
+      The team says the same quick release could power other small, fast
+      movements.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Metal springs that work by heat waste a lot of energy and have to cool
+      down between jumps. A robot this small has little room for a battery or
+      a computer. Aiming and landing the right way up are also hard.
+    exampleSystems:
+      - name: "Flea-inspired jumping robot"
+        org: "Seoul National University"
+        year: 2012
+        ref:
+          title: "Flea-Inspired Catapult Mechanism for Miniature Jumping Robots"
+          authors: "Noh, Kim, An, Koh, Cho"
+          year: 2012
+          doi: "10.1109/tro.2012.2198510"
+      - name: "Simplified flea catapult"
+        org: "Seoul National University"
+        year: 2013
+        ref:
+          title: "Flea inspired catapult mechanism with active energy storage and release for small scale jumping robot"
+          authors: "Koh, Jung, Noh, Kim, Cho"
+          year: 2013
+          doi: "10.1109/icra.2013.6630552"
+media:
+  - src: "/media/flea-catapult-jump/flea.webp"
+    alt: "Side view of an orange-brown flea with a narrow body and long, folded, spiny back legs"
+    caption: "A human flea. The long back legs do the jumping."
+    kind: "photo"
+    width: 1280
+    height: 1235
+    credit: "carnifex"
+    license: "CC-BY-4.0"
+    sourceUrl: "https://www.inaturalist.org/observations/22628360"
+  - src: "/media/flea-catapult-jump/squeeze-flip-jump.svg"
+    alt: "Three panels: a flea body with a squeezed pad above a bent leg, a small arrow pushing at the joint, and the flea rising as the leg straightens"
+    caption: "The three stages of a flea's jump. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 310
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+  - src: "/media/flea-catapult-jump/flea-closeup.webp"
+    alt: "A flea under an electron microscope, colored pink on a gold background, with rows of spines on its legs"
+    caption: "A flea under an electron microscope, with color added."
+    kind: "micrograph"
+    width: 992
+    height: 1280
+    credit: "CDC/Janice Haney Carr"
+    license: "Public domain"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Flea_Scanning_Electron_Micrograph_False_Color.jpg"
+videos:
+  - youtube: "mcnoL1kJ4so"
+    title: "Mystery of how fleas jump resolved"
+    caption: "High-speed films from the University of Cambridge."
+    credit: "Cambridge University"
+  - youtube: "PJ9RXp5ML6U"
+    title: "Flea-inspired jumping robot slow motion"
+    caption: "A flea-inspired robot from Seoul National University jumping in slow motion."
+    credit: "SNU BioRobotics Lab"
+    aspect: "4:3"
+references:
+  - title: "The Jump of the Flea: A Study of the Energetics and a Model of the Mechanism"
+    authors: "Bennet-Clark, Lucey"
+    year: 1967
+    doi: "10.1242/jeb.47.1.59"
+  - title: "Biomechanics of jumping in the flea"
+    authors: "Sutton, Burrows"
+    year: 2011
+    doi: "10.1242/jeb.052399"
+tags: [jumping, spring, tiny-robot, insect]
+relatedSlugs:
+  - click-beetle-snap-jump
+  - trap-jaw-ant-jaw-jump
+  - gall-midge-larva-jump
+  - kangaroo-tendon-hopping
+referencesVerified: true
+reviewed: false
+---

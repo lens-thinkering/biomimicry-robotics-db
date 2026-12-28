@@ -1,0 +1,124 @@
+---
+schemaVersion: 2
+slug: boxfish-rigid-body-turning
+commonName: Yellow boxfish
+scientificName: Ostracion cubicus
+organism: animal
+summary: "A boxfish has a stiff, boxy shell instead of a bendy body, yet it can turn tightly among the corals."
+explanation: >
+  Most fish bend to swim. A boxfish cannot, because it lives inside a hard
+  shell made of [joined bony
+  plates](https://doi.org/10.1016/j.actbio.2015.05.024). It swims by beating
+  several small fins. Early tests on a related fish suggested that [the shell
+  keeps it on course by itself](https://doi.org/10.1242/jeb.00137). [A later
+  study](https://doi.org/10.1098/rsif.2014.1146) found the opposite. Flowing
+  water tends to turn the shell further off course, which helps the fish spin
+  quickly. The same study found that the shape is not especially slippery for
+  a fish. The ridges do seem useful for [stopping it from rolling
+  over](https://doi.org/10.1098/rsif.2021.0942).
+mechanisms: 
+  - interlocking-armor
+  - hydrofoil-propulsion
+insights:
+  - subfield: locomotion
+    principle: "A stiff body that is a little unstable turns easily, as long as active fins keep it steady the rest of the time."
+    roboticApplication: >
+      A stiff body is easy to build and leaves dry space for batteries and
+      cameras, while small fins do the steering. [A boxfish-like
+      robot](https://doi.org/10.3390/biomimetics8040380) from Beihang
+      University in China swims forward and backward and tilts up or down just
+      by changing how its fins beat. The best-known copy is a car. In 2005
+      [Mercedes-Benz showed a boxfish-shaped
+      concept](https://news.mongabay.com/2005/07/design-of-new-mercedes-benz-bionic-car-inspired-by-fish-body-shape/)
+      with very low air drag.
+    maturity: lab-demo
+    lineage: inspired
+    transferGap: >
+      The car is a warning about copying an animal too quickly. It did have
+      low drag, but later work showed that low drag is not what the real fish
+      is good at. A robot with this shape should not count on it to stay
+      straight. It needs quick fins and sensors to correct itself all the
+      time, which costs power.
+    exampleSystems:
+      - name: "Boxfish-like robot"
+        org: "Beihang University"
+        year: 2023
+        ref:
+          title: "Central Pattern Generator (CPG)-Based Locomotion Control and Hydrodynamic Experiments of Synergistical Interaction between Pectoral Fins and Caudal Fin for Boxfish-like Robot"
+          authors: "Chen, Cai, Bi"
+          year: 2023
+          doi: "10.3390/biomimetics8040380"
+      - name: "Mercedes-Benz Bionic concept car"
+        org: "DaimlerChrysler"
+        year: 2005
+        ref:
+          title: "Design of new Mercedes-Benz bionic car inspired by fish body shape"
+          authors: "Mongabay (DaimlerChrysler release)"
+          year: 2005
+          url: "https://news.mongabay.com/2005/07/design-of-new-mercedes-benz-bionic-car-inspired-by-fish-body-shape/"
+media:
+  - src: "/media/boxfish-rigid-body-turning/yellow-boxfish.webp"
+    alt: "A boxy yellow-green fish covered in pale blue spots, with small yellow fins, in front of coral"
+    caption: "A yellow boxfish in a German aquarium."
+    kind: "photo"
+    width: 1280
+    height: 906
+    credit: "Juergen goevert"
+    license: "CC-BY-SA-3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Kofferfisch.JPG"
+  - src: "/media/boxfish-rigid-body-turning/shell-turns-fins-steady.svg"
+    alt: "Two panels seen from above: a tilted boxfish shell being turned by flowing water, and a level boxfish with its side fins out"
+    caption: "The shell turns easily, and the fins keep it steady. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 300
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+  - src: "/media/boxfish-rigid-body-turning/robot.webp"
+    alt: "Front and side views of a black fish-shaped robot with side fins, a fan-shaped tail and an antenna, with its size marked"
+    caption: "The boxfish-like robot from Beihang University, 53.5 centimeters long."
+    kind: "photo"
+    width: 731
+    height: 239
+    credit: "Chen L et al., 2023 (Figure 2)"
+    license: "CC-BY-4.0"
+    sourceUrl: "https://doi.org/10.3390/biomimetics8040380"
+  - src: "/media/boxfish-rigid-body-turning/concept-car.webp"
+    alt: "A shiny green-gold car with a rounded, boxy shape on show in a museum"
+    caption: "The Mercedes-Benz concept car in a museum in Germany."
+    kind: "photo"
+    width: 1280
+    height: 848
+    credit: "NatiSythen"
+    license: "CC-BY-SA-3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bioniccar_11.jpg"
+videos:
+  - youtube: "sU5thyESXXs"
+    title: "Juvenile yellow boxfish (Ostracion cubicum) swimming movements close-up"
+    caption: "A young yellow boxfish moving its fins."
+    credit: "charlesleflamand"
+references:
+  - title: "Boxfish swimming paradox resolved: forces by the flow of water around the body promote manoeuvrability"
+    authors: "Van Wassenbergh, van Manen, Marcroft, Alfaro, Stamhuis"
+    year: 2015
+    doi: "10.1098/rsif.2014.1146"
+  - title: "Keels of boxfish carapaces strongly improve stabilization against roll"
+    authors: "Van Gorp, Goyens, Alfaro, Van Wassenbergh"
+    year: 2022
+    doi: "10.1098/rsif.2021.0942"
+  - title: "The armored carapace of the boxfish"
+    authors: "Yang, Naleway, Porter, Meyers, McKittrick"
+    year: 2015
+    doi: "10.1016/j.actbio.2015.05.024"
+  - title: "Hydrodynamic stability of swimming in ostraciid fishes: role of the carapace in the smooth trunkfishLactophrys triqueter(Teleostei:Ostraciidae)"
+    authors: "Bartol, Gharib, Weihs, Webb, Hove, Gordon"
+    year: 2003
+    doi: "10.1242/jeb.00137"
+tags: [swimming, fins, car, armor]
+relatedSlugs:
+  - tuna-thunniform-swimming
+  - trout-vortex-slalom
+  - pangolin-overlapping-scales
+referencesVerified: true
+reviewed: false
+---

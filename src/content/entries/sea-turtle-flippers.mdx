@@ -1,0 +1,119 @@
+---
+schemaVersion: 2
+slug: sea-turtle-flippers
+commonName: Loggerhead sea turtle
+scientificName: Caretta caretta
+organism: animal
+summary: "The same flippers that row a sea turtle through the ocean also carry it across loose sand without slipping."
+explanation: >
+  A baby loggerhead has to cross a beach as fast as it can to reach the sea.
+  Loose sand usually gives way underfoot. [Tests on a real
+  beach](https://doi.org/10.1098/rsbl.2009.1041) found that hatchlings move
+  about as well on sand as on hard ground. Each flipper pushes the sand
+  together until it acts like a solid block, and the turtle pushes off from
+  that. In the water, the front flippers work like slow, strong wings instead.
+mechanisms: 
+  - hydrofoil-propulsion
+  - compliance
+insights:
+  - subfield: locomotion
+    principle: "Push gently enough that loose sand packs into a solid step, and let the wrist bend so the flipper does not dig out."
+    roboticApplication: >
+      Flippers let a robot swim without stirring up mud, and work on a beach
+      too. [U-CAT](https://doi.org/10.1109/oceans.2014.7003126) from Tallinn
+      University of Technology swims with four flippers, and was designed to
+      look inside shipwrecks. On sand,
+      [FlipperBot](https://doi.org/10.1088/1748-3182/8/2/026007) showed that a
+      wrist that bends freely gets stuck less often than a stiff one. [A Yale
+      robot](https://doi.org/10.1038/s41586-022-05188-w) goes further and
+      changes the shape of its limbs, from flippers for swimming to legs for
+      walking.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Flippers are slower than propellers and need more moving parts. Using
+      all four is not always better either. [One swimming
+      robot](https://doi.org/10.1088/1748-3182/1/1/003) used twice the power
+      with four flippers as with two, and had the same top speed. On sand, a
+      flipper that lands where the ground is already disturbed can slip and
+      leave the robot stuck.
+    exampleSystems:
+      - name: "U-CAT"
+        org: "Tallinn University of Technology"
+        year: 2014
+        ref:
+          title: "Design principle of a biomimetic underwater robot U-CAT"
+          authors: "Salumae, Raag, Rebane, Ernits, Toming, Ratas, Kruusmaa"
+          year: 2014
+          doi: "10.1109/oceans.2014.7003126"
+      - name: "Amphibious Robotic Turtle"
+        org: "Yale University"
+        year: 2022
+        ref:
+          title: "Multi-environment robotic transitions through adaptive morphogenesis"
+          authors: "Baines, Patiballa, Booth, Ramirez, Sipple, Garcia, Fish, Kramer-Bottiglio"
+          year: 2022
+          doi: "10.1038/s41586-022-05188-w"
+      - name: "FlipperBot"
+        org: "Georgia Institute of Technology"
+        year: 2013
+        ref:
+          title: "Flipper-driven terrestrial locomotion of a sea turtle-inspired robot"
+          authors: "Mazouchova, Umbanhowar, Goldman"
+          year: 2013
+          doi: "10.1088/1748-3182/8/2/026007"
+media:
+  - src: "/media/sea-turtle-flippers/hatchlings.webp"
+    alt: "Several small dark turtle hatchlings crawling over a sandy beach toward the sea"
+    caption: "Loggerhead hatchlings heading for the sea in Israel."
+    kind: "photo"
+    width: 1224
+    height: 729
+    credit: "Hila Shaked"
+    license: "CC-BY-SA-3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Hatchling_Loggerhead_Sea_Turtles_near_Atlit_Israel.jpg"
+  - src: "/media/sea-turtle-flippers/sand-turns-solid.svg"
+    alt: "Two panels: a turtle flipper with a block of packed sand behind it, and a stiff flipper digging a hole and throwing sand out"
+    caption: "How a flipper gets a grip on sand. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 300
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+  - src: "/media/sea-turtle-flippers/swimming.webp"
+    alt: "A loggerhead sea turtle swimming underwater with its long front flippers spread"
+    caption: "A loggerhead swimming at an aquarium in France."
+    kind: "photo"
+    width: 1280
+    height: 853
+    credit: "Strobilomyces"
+    license: "CC-BY-SA-3.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Caretta_caretta_060417w2.jpg"
+videos:
+  - youtube: "9CqUcVfN95M"
+    title: "UCAT biomimetic turtle-like AUV"
+    caption: "The U-CAT robot being tested."
+    credit: "Ahmed CHEMORI"
+  - youtube: "rDk9Ob_fTvg"
+    title: "Decreasing the Cost of Morphing in Adaptive Morphogenetic Robots"
+    caption: "Yale's shape-changing turtle robot."
+    credit: "The Faboratory at Yale University"
+    aspect: "9:16"
+references:
+  - title: "Utilization of granular solidification during terrestrial locomotion of hatchling sea turtles"
+    authors: "Mazouchova, Gravish, Savu, Goldman"
+    year: 2010
+    doi: "10.1098/rsbl.2009.1041"
+  - title: "Four flippers or two? Tetrapodal swimming with an aquatic robot"
+    authors: "Long, Schumacher, Livingston, Kemp"
+    year: 2006
+    doi: "10.1088/1748-3182/1/1/003"
+tags: [swimming, sand, underwater, amphibious]
+relatedSlugs:
+  - penguin-flipper-swimming
+  - sidewinder-sand-locomotion
+  - salamander-swim-walk-switch
+  - mudskipper-tail-push
+referencesVerified: true
+reviewed: false
+---
