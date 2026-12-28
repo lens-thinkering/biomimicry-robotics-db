@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 296" role="img" aria-label="Heat from a fire makes fluid in a tiny dome swell and press on a nerve">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="296" fill="#fff"/>
+<path class="h" d="M320 20L320 250"/>
+<text class="t k" x="24" y="34">No fire</text>
+<text class="t k" x="344" y="34">Fire nearby</text>
+<path class="l" d="M0 190H88.4A52 52 0 1 1 171.6 190H260"/>
+<circle class="p" cx="130" cy="157.8" r="32.2"/>
+<path class="l" d="M130 184.8V206" style="stroke-width:7"/>
+<path class="l" d="M130 206L130 240"/>
+<path class="l" d="M320 190H402A60 60 0 1 1 498 190H580"/>
+<circle class="mid" cx="450" cy="152.8" r="37.2"/>
+<path class="l" d="M450 184V212" style="stroke-width:7"/>
+<path class="l" d="M450 206L450 240"/>
+<path class="g a" d="M390 52L414 84"/>
+<path class="g a" d="M430 52L438 84"/>
+<path class="g a" d="M470 52L462 84"/>
+<path class="g a" d="M510 52L486 84"/>
+<text class="t" x="196" y="120">fluid in</text><text class="t" x="196" y="143">a dome</text>
+<path class="g" d="M192 122L150 152"/>
+<text class="t" x="152" y="232">nerve</text>
+<text class="t" x="520" y="120">warm fluid</text><text class="t" x="520" y="143">swells</text>
+<path class="g" d="M516 122L478 146"/>
+<text class="t" x="474" y="232">gets pressed</text>
+<text class="t q" x="24" y="280">One of many tiny domes in the beetle's heat-sensing pit. Simplified.</text>
+</svg>

@@ -32,8 +32,8 @@ entries. Slug = `<organism>-<strategy or specialised structure>`:
    - `exampleSystems` — real, named robots or products, each with a `ref`
      (paper with DOI) for the **robotics** claim. Don't list algorithms or
      non-robot products as systems.
-5. `references`: the biology sources. Prefer DOIs. Every media item needs
-   `credit` + `license`.
+5. `references`: the biology sources. Prefer DOIs. Pictures are
+   covered below.
 6. Leave `reviewed: false` — Landon flips it (with `reviewedBy`/`reviewedAt`)
    after reading the entry.
 7. Run `npm run validate` (must pass) and `npm run check:dois` (no broken DOIs,
@@ -44,7 +44,54 @@ entries. Slug = `<organism>-<strategy or specialised structure>`:
 - Cite primary research, not blog posts, where possible.
 - Never invent a DOI. If you can't find a citation, leave `ref` out — the
   validator will warn, and the entry can't be marked reviewed until it's filled.
-- No image whose license you can't name. Use credit-only/hotlink if unsure and flag it.
+
+## Pictures
+Every entry needs at least one. Lead with a clear photo of the organism, ideally
+doing the thing the entry is about. Add a robot photo, a close-up or a diagram
+only if it helps explain the idea.
+
+- **License:** public domain, CC0, CC BY or CC BY-SA. Not NC or ND. If a robot
+  has no open photo, set `photoUrl` on its `exampleSystems` item to a lab or
+  company page that shows it. Never copy or hotlink the picture itself.
+- **Place:** the first item in the entry's `media` leads the page and the rest
+  follow the text. Pictures of a robot application go in that insight's `media`.
+- **Caption:** one or two plain sentences saying what to notice. Claim only what
+  the picture shows or a source says. Name the real species if it is a relative.
+- **Alt text:** what is visible, for someone who can't see it.
+- **Paper figures:** only from CC BY papers, and never a figure its caption says
+  was reproduced, adapted or modified from elsewhere. Avoid graphs and dense
+  multi-panel figures.
+- **Our diagrams:** SVG in `public/media/<slug>/`, in the style set out in
+  [DESIGN.md](DESIGN.md). Draw one when a photo can't show how something works.
+
+To find pictures: `npx tsx scripts/media/find.ts <work folder> <slug>` lays out
+candidates on a numbered contact sheet, and `brief.ts` (same arguments) writes a
+short text version of the entry and the list. Write your choices to
+`<work folder>/picks/<slug>.json` (format in `scripts/media/_work.ts`), then run
+`npx tsx scripts/media/apply.ts <work folder> <slug>`. It saves the files and
+fills in size, credit, license and source, so don't type those by hand.
+
+## Videos
+Aim for at least one on every entry: the
+organism itself, ideally doing the thing, or the named robot working. A good talk
+or explainer is fine if that is all there is. One per place is usually
+enough.
+
+- **Source:** YouTube, posted by the people who made it (a lab, university,
+  journal, museum, company, news agency or the person who filmed it). Not
+  re-uploads or compilations. The video is embedded, never copied.
+- **Look first:** check its still frames
+  (`https://i.ytimg.com/vi/<id>/hq1.jpg`, `hq2`, `hq3`). Skip videos that are
+  mostly people talking. Prefer short ones; use `start` to skip an introduction.
+- **Place:** the entry's `videos` for the organism, an insight's `videos` for a
+  robot.
+- **Caption:** same rules as pictures.
+
+Write choices to `<work folder>/picks/<slug>.json`, then run
+`npx tsx scripts/media/apply-videos.ts <work folder> <slug>`. It fills in title,
+channel and shape from YouTube. Add `seconds` (the length) to the choice yourself
+if you know it. `npm run check:videos` reports any that
+have been taken down.
 
 ## Batching
 Work one subfield at a time (all `manipulation` entries, then `locomotion`, ...),

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 376" role="img" aria-label="An echo from a near object returns sooner than one from a far object">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="376" fill="#fff"/>
+<text class="t k" x="24" y="34">Near</text>
+<g transform="translate(76 100) rotate(0) scale(1)"><path class="fill" d="M0 -8Q-14 -30 -52 -26Q-40 -14 -44 2Q-28 -4 -18 10Q-8 4 0 14Q8 4 18 10Q28 -4 44 2Q40 -14 52 -26Q14 -30 0 -8Z"/><path class="fill" d="M-7 -9L-9 -24L-1 -13L1 -13L9 -24L7 -9Z"/></g>
+<rect class="mid" x="250" y="60" width="14" height="70"/>
+<path class="l a" d="M140 82L242 82"/>
+<path class="g a" d="M242 108L140 108"/>
+<text class="t" x="190" y="70" text-anchor="middle">call</text>
+<text class="t q" x="190" y="132" text-anchor="middle">echo</text>
+<path class="h" d="M140 160L616 160"/>
+<rect class="fill" x="140" y="140" width="10" height="20"/>
+<rect class="mid" x="238" y="148" width="10" height="12"/>
+<text class="t" x="24" y="160">bat hears</text>
+<text class="t k" x="24" y="194">Far</text>
+<g transform="translate(76 260) rotate(0) scale(1)"><path class="fill" d="M0 -8Q-14 -30 -52 -26Q-40 -14 -44 2Q-28 -4 -18 10Q-8 4 0 14Q8 4 18 10Q28 -4 44 2Q40 -14 52 -26Q14 -30 0 -8Z"/><path class="fill" d="M-7 -9L-9 -24L-1 -13L1 -13L9 -24L7 -9Z"/></g>
+<rect class="mid" x="520" y="220" width="14" height="70"/>
+<path class="l a" d="M140 242L512 242"/>
+<path class="g a" d="M512 268L140 268"/>
+<path class="h" d="M140 320L616 320"/>
+<rect class="fill" x="140" y="300" width="10" height="20"/>
+<rect class="mid" x="454" y="308" width="10" height="12"/>
+<text class="t" x="24" y="320">bat hears</text>
+<text class="t" x="24" y="358">The longer the gap before the echo, the farther the object.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Narrow slits in a stiff plate widen when it is stretched">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="300" fill="#fff"/>
+<text class="t k" x="24" y="34">At rest</text>
+<text class="t k" x="344" y="34">Leg bends or shakes</text>
+<path class="h" d="M320 20L320 270"/>
+<rect class="p" x="30" y="80" width="260" height="100"/>
+<ellipse class="l" cx="106" cy="130" rx="2" ry="30"/>
+<ellipse class="l" cx="142" cy="130" rx="2" ry="36"/>
+<ellipse class="l" cx="178" cy="130" rx="2" ry="33"/>
+<ellipse class="l" cx="214" cy="130" rx="2" ry="25"/>
+<rect class="p" x="354" y="80" width="260" height="100"/>
+<ellipse class="fill" cx="430" cy="130" rx="6" ry="30"/>
+<ellipse class="fill" cx="466" cy="130" rx="6" ry="36"/>
+<ellipse class="fill" cx="502" cy="130" rx="6" ry="33"/>
+<ellipse class="fill" cx="538" cy="130" rx="6" ry="25"/>
+<path class="l a" d="M350 60L330 60"/>
+<path class="l a" d="M618 60L634 60"/>
+<text class="t" x="484" y="66" text-anchor="middle">stretched</text>
+<text class="t" x="160" y="210" text-anchor="middle">narrow slits in stiff skin</text>
+<text class="t" x="484" y="210" text-anchor="middle">slits open by a tiny amount,</text><text class="t" x="484" y="233" text-anchor="middle">and nerve endings notice</text>
+<text class="t q" x="24" y="284">Not to scale. The real change is far too small to see.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 414" role="img" aria-label="Light from a near target makes a larger blurred spot on the upper light-sensing layer">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="414" fill="#fff"/>
+<text class="t k" x="24" y="54">Far target</text>
+<path class="p" d="M150 66Q176 110 150 154Q124 110 150 66Z"/>
+<path class="g" d="M24 72L150 72"/>
+<path class="g" d="M150 72L424 110"/>
+<path class="g" d="M24 110L150 110"/>
+<path class="g" d="M150 110L438 110"/>
+<path class="g" d="M24 148L150 148"/>
+<path class="g" d="M150 148L424 110"/>
+<path class="l b" d="M372 62L372 158"/>
+<path class="l b" d="M424 62L424 158"/>
+<circle class="mid" cx="540" cy="110" r="7"/>
+<text class="t k" x="24" y="214">Near target</text>
+<path class="p" d="M150 226Q176 270 150 314Q124 270 150 226Z"/>
+<path class="g" d="M24 258L150 232"/>
+<path class="g" d="M150 232L448 270"/>
+<path class="g" d="M24 270L150 270"/>
+<path class="g" d="M150 270L462 270"/>
+<path class="g" d="M24 282L150 308"/>
+<path class="g" d="M150 308L448 270"/>
+<path class="l b" d="M372 222L372 318"/>
+<path class="l b" d="M424 222L424 318"/>
+<circle class="mid" cx="540" cy="270" r="17"/>
+<text class="t" x="150" y="344" text-anchor="middle">lens</text>
+<text class="t" x="364" y="344" text-anchor="middle">upper</text><text class="t" x="364" y="367" text-anchor="middle">layer</text>
+<text class="t" x="436" y="344" text-anchor="middle">deep</text><text class="t" x="436" y="367" text-anchor="middle">layer</text>
+<text class="t" x="480" y="40">blur seen by</text><text class="t" x="480" y="63">the upper layer</text>
+<text class="t q" x="24" y="398">More blur means a closer target. Not to scale.</text>
+</svg>

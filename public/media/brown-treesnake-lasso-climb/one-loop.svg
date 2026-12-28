@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="A snake gripping a pole in two places, and a snake using one big loop closed by its tail on a wider pole">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="330" fill="#fff"/>
+<path class="h" d="M320 20L320 314"/>
+<text class="t k" x="24" y="34">Usual climb</text>
+<text class="t k" x="344" y="34">Lasso climb</text>
+<rect class="p" x="114" y="56" width="52" height="224"/>
+
+<path class="l" d="M107 110Q140 128 173 90" style="stroke-width:13"/>
+<path class="l" d="M107 132Q140 150 173 112" style="stroke-width:13"/>
+<path class="l" d="M107 216Q140 234 173 196" style="stroke-width:13"/>
+<path class="l" d="M107 238Q140 256 173 218" style="stroke-width:13"/>
+<path class="l" d="M107 132C84 150 84 180 107 200" style="stroke-width:13"/>
+<path class="l" d="M173 88Q186 70 168 62" style="stroke-width:13"/>
+<text class="t" x="204" y="116">grip 1</text>
+<text class="t" x="204" y="224">grip 2</text>
+<text class="t" x="160" y="308" text-anchor="middle">uses a lot of body length</text>
+<rect class="p" x="414" y="56" width="112" height="224"/>
+
+<path class="l" d="M407 214Q470 236 533 176" style="stroke-width:13"/>
+<path class="l" d="M533 176C552 156 540 140 520 134Q470 118 452 96Q440 78 462 66" style="stroke-width:13"/>
+<path class="l" d="M407 214C388 208 396 188 414 196Q424 204 412 224Q402 238 390 232" style="stroke-width:9"/>
+<text class="t" x="552" y="240">one</text><text class="t" x="552" y="263">loop</text>
+<path class="g" d="M556 222L526 190"/>
+<text class="t" x="344" y="142">tail</text><text class="t" x="344" y="165">hooks</text><text class="t" x="344" y="188">shut</text>
+<path class="g" d="M376 196L396 206"/>
+<text class="t" x="480" y="308" text-anchor="middle">fits poles about twice as wide</text>
+</svg>

@@ -5,13 +5,14 @@
 // - Warn (not fail) on mechanism terms outside taxonomy.ts
 // - Warn on slugs that name only the organism, and on uncited robot systems
 // Exits non-zero on any hard failure.
-import { existsSync } from "node:fs";
+import { existsSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { entrySchema } from "../schema/entry.schema";
+import { entrySchema, allMedia } from "../schema/entry.schema";
 import { MECHANISMS } from "../schema/taxonomy";
 import { readAllEntries, PUBLIC_DIR, type RawEntry } from "./_entries";
 
 const KNOWN_MECHANISMS = new Set<string>(MECHANISMS);
+const MAX_IMAGE_KB = 400;
 
 const errors: string[] = [];
 const warnings: string[] = [];
@@ -63,16 +64,20 @@ for (const { entry, data } of parsed) {
     }
   }
 
-  for (const m of data.media) {
-    // Only check local assets (leading slash). External URLs are trusted here.
-    if (m.src.startsWith("/")) {
-      const local = join(PUBLIC_DIR, m.src.replace(/^\//, ""));
-      if (!existsSync(local)) {
-        err(entry.fileName, `media.src "${m.src}" not found under public/`);
-      }
+  const pictures = allMedia(data);
+  if (pictures.length === 0) err(entry.fileName, "no pictures: every entry needs at least one");
+  for (const m of pictures) {
+    const local = join(PUBLIC_DIR, m.src);
+    if (!m.src.startsWith(`/media/${data.slug}/`)) {
+      err(entry.fileName, `media "${m.src}" must be in /media/${data.slug}/`);
     }
-    if (/TODO/i.test(m.credit) || /TODO/i.test(m.license)) {
-      warn(entry.fileName, `media "${m.src}" has TODO credit/license`);
+    if (!existsSync(local)) {
+      err(entry.fileName, `media "${m.src}" not found under public/`);
+    } else if (statSync(local).size > MAX_IMAGE_KB * 1024) {
+      err(entry.fileName, `media "${m.src}" is over ${MAX_IMAGE_KB} KB`);
+    }
+    if (!m.sourceUrl && !m.src.endsWith(".svg")) {
+      err(entry.fileName, `media "${m.src}" needs a sourceUrl`);
     }
   }
 

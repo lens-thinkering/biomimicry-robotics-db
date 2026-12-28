@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { SUBFIELDS, MATURITY, LINEAGE, ORGANISMS, type Subfield } from "./taxonomy";
+import { OPEN_LICENSE } from "./licenses";
 
 // ─── SOURCE OF TRUTH for every entry ────────────────────────────────
 // Used by Astro content collection (build-time) AND scripts/validate.ts.
@@ -8,13 +9,30 @@ import { SUBFIELDS, MATURITY, LINEAGE, ORGANISMS, type Subfield } from "./taxono
 // Every entry is schema v2 and says so with `schemaVersion: 2`. The field is
 // kept so that a future v3 can be told apart while entries are converted.
 
+// Images are stored in the repo, never hotlinked.
 const media = z.object({
-  src: z.string(),                     // /public path or external URL
-  alt: z.string(),
-  kind: z.enum(["photo", "diagram", "micrograph", "video"]),
-  credit: z.string(),                  // REQUIRED — who made it
-  license: z.string(),                 // e.g. "CC-BY-4.0", "©, hotlink only"
-  sourceUrl: z.string().url().optional(),
+  src: z.string().regex(/^\/media\/[a-z0-9-]+\/[a-z0-9-]+\.(webp|svg)$/, "must be /media/<slug>/<name>.webp or .svg"),
+  alt: z.string().regex(/\S/, "must not be empty"),      // what the picture shows, for people who can't see it
+  caption: z.string().regex(/\S/, "must not be empty"),  // what the reader should notice
+  kind: z.enum(["photo", "diagram", "micrograph"]),
+  width: z.number().int().positive(),
+  height: z.number().int().positive(),
+  credit: z.string().regex(/\S/, "must not be empty"),   // who made it
+  license: z.string().regex(OPEN_LICENSE, "must be public domain, CC0, CC BY or CC BY-SA, e.g. CC-BY-4.0"),
+  changes: z.string().optional(),      // what we altered, e.g. "cropped" (CC BY asks for this)
+  sourceUrl: z.string().url().optional(), // page the image came from; only our own diagrams omit it
+});
+
+// A YouTube video played in the page. Nothing is copied: the maker's own upload
+// is embedded, and only once a reader presses play.
+const video = z.object({
+  youtube: z.string().regex(/^[\w-]{11}$/, "must be the 11-character YouTube id"),
+  title: z.string().regex(/\S/, "must not be empty"),    // as posted
+  caption: z.string().regex(/\S/, "must not be empty"),  // what the reader should notice
+  credit: z.string().regex(/\S/, "must not be empty"),   // the channel that posted it
+  seconds: z.number().int().positive().optional(),       // length, when known
+  start: z.number().int().positive().optional(),         // skip ahead to the useful part
+  aspect: z.enum(["16:9", "4:3", "9:16"]).default("16:9"),
 });
 
 const reference = z.object({
@@ -31,6 +49,7 @@ const exampleSystem = z.object({
   org: z.string().optional(),          // lab or company
   year: z.number().int().optional(),   // year of the cited demo / product
   ref: reference.optional(),           // required for `deployed` and once reviewed
+  photoUrl: z.string().url().optional(), // lab or company page with a photo we can't reuse
 });
 
 // The differentiating field: structured, roboticist-facing insight.
@@ -42,6 +61,8 @@ const engineeringInsight = z.object({
   lineage: z.enum(LINEAGE),            // how directly the tech descends from this organism
   transferGap: z.string().regex(/\S/, "must not be empty"), // why it hasn't (fully) transferred
   exampleSystems: z.array(exampleSystem).default([]),
+  media: z.array(media).default([]),   // pictures of this application, shown beside it
+  videos: z.array(video).default([]),  // videos of this application
 });
 
 export const entryObject = z.object({
@@ -61,7 +82,8 @@ export const entryObject = z.object({
   mechanisms: z.array(z.string()).default([]),
   insights: z.array(engineeringInsight).min(1),
 
-  media: z.array(media).default([]),
+  media: z.array(media).default([]),   // first one leads the page; the rest follow the text
+  videos: z.array(video).default([]),  // videos of the organism, after its pictures
   references: z.array(reference).default([]),
 
   tags: z.array(z.string()).default([]),       // free tags (search only, uncontrolled)
@@ -131,3 +153,15 @@ export type Entry = z.output<typeof entrySchema>;
 export type Insight = Entry["insights"][number];
 export type ExampleSystem = z.output<typeof exampleSystem>;
 export type Reference = z.output<typeof reference>;
+export type Media = z.output<typeof media>;
+export type Video = z.output<typeof video>;
+
+/** Every picture in an entry, in page order. */
+export function allMedia(e: { media: Media[]; insights: { media: Media[] }[] }): Media[] {
+  return [...e.media, ...e.insights.flatMap((i) => i.media)];
+}
+
+/** Every video in an entry, in page order. */
+export function allVideos(e: { videos: Video[]; insights: { videos: Video[] }[] }): Video[] {
+  return [...e.videos, ...e.insights.flatMap((i) => i.videos)];
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 278" role="img" aria-label="Fibres in loose filling slide; when the filling grips them the skin turns stiff">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="278" fill="#fff"/>
+<path class="h" d="M320 20L320 240"/>
+<text class="t k" x="24" y="34">Soft skin</text>
+<text class="t k" x="344" y="34">Stiff skin</text>
+<rect class="w" x="24" y="60" width="272" height="130"/>
+<path class="l b" d="M38 82L148 82"/>
+<path class="l b" d="M160 78L280 78"/>
+<path class="l b" d="M64 106L184 106"/>
+<path class="l b" d="M196 112L286 112"/>
+<path class="l b" d="M34 134L134 134"/>
+<path class="l b" d="M146 142L274 142"/>
+<path class="l b" d="M70 168L200 168"/>
+<path class="l b" d="M214 170L284 170"/>
+<rect class="w" x="344" y="60" width="272" height="130"/>
+<path class="l b" d="M358 82L468 82"/>
+<path class="l b" d="M480 78L600 78"/>
+<path class="l b" d="M384 106L504 106"/>
+<path class="l b" d="M516 112L606 112"/>
+<path class="l b" d="M354 134L454 134"/>
+<path class="l b" d="M466 142L594 142"/>
+<path class="l b" d="M390 168L520 168"/>
+<path class="l b" d="M534 170L604 170"/>
+<path class="g" d="M404 82L404 106"/>
+<path class="g" d="M454 82L454 106"/>
+<path class="g" d="M494 78L494 106"/>
+<path class="g" d="M534 78L534 112"/>
+<path class="g" d="M584 78L584 112"/>
+<path class="g" d="M404 106L404 134"/>
+<path class="g" d="M444 106L444 134"/>
+<path class="g" d="M484 106L484 142"/>
+<path class="g" d="M534 112L534 142"/>
+<path class="g" d="M584 112L584 142"/>
+<path class="g" d="M374 134L374 168"/>
+<path class="g" d="M424 134L424 168"/>
+<path class="g" d="M484 142L484 168"/>
+<path class="g" d="M554 142L554 170"/>
+<path class="g" d="M584 142L584 170"/>
+<text class="t" x="160" y="220" text-anchor="middle">fibres slide past each other</text>
+<text class="t" x="480" y="220" text-anchor="middle">filling grips the fibres</text>
+<text class="t q" x="24" y="262">The fibres themselves stay the same. Only the filling changes.</text>
+</svg>

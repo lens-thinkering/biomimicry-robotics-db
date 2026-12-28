@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 284" role="img" aria-label="Three frogs call one after another, all pause, then start again">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="284" fill="#fff"/>
+<text class="t k" x="24" y="34">When each frog calls</text>
+<text class="t q" x="616" y="34" text-anchor="end">time runs left to right</text>
+<g transform="translate(50 88) rotate(0) scale(1)"><ellipse class="p" cx="0" cy="2" rx="16" ry="11"/><circle class="w" cx="-8" cy="-8" r="5"/><circle class="w" cx="8" cy="-8" r="5"/><circle class="fill" cx="-8" cy="-8" r="1.6"/><circle class="fill" cx="8" cy="-8" r="1.6"/><path class="l" d="M-7 4Q0 9 7 4"/></g>
+<path class="h" d="M90 102L616 102"/>
+<rect class="fill" x="100" y="76" width="13" height="26"/>
+<rect class="fill" x="148" y="76" width="13" height="26"/>
+<rect class="fill" x="196" y="76" width="13" height="26"/>
+<rect class="fill" x="244" y="76" width="13" height="26"/>
+<rect class="fill" x="440" y="76" width="13" height="26"/>
+<rect class="fill" x="488" y="76" width="13" height="26"/>
+<rect class="fill" x="536" y="76" width="13" height="26"/>
+<rect class="fill" x="584" y="76" width="13" height="26"/>
+<g transform="translate(50 148) rotate(0) scale(1)"><ellipse class="p" cx="0" cy="2" rx="16" ry="11"/><circle class="w" cx="-8" cy="-8" r="5"/><circle class="w" cx="8" cy="-8" r="5"/><circle class="fill" cx="-8" cy="-8" r="1.6"/><circle class="fill" cx="8" cy="-8" r="1.6"/><path class="l" d="M-7 4Q0 9 7 4"/></g>
+<path class="h" d="M90 162L616 162"/>
+<rect class="fill" x="116" y="136" width="13" height="26"/>
+<rect class="fill" x="164" y="136" width="13" height="26"/>
+<rect class="fill" x="212" y="136" width="13" height="26"/>
+<rect class="fill" x="260" y="136" width="13" height="26"/>
+<rect class="fill" x="456" y="136" width="13" height="26"/>
+<rect class="fill" x="504" y="136" width="13" height="26"/>
+<rect class="fill" x="552" y="136" width="13" height="26"/>
+<rect class="fill" x="600" y="136" width="13" height="26"/>
+<g transform="translate(50 208) rotate(0) scale(1)"><ellipse class="p" cx="0" cy="2" rx="16" ry="11"/><circle class="w" cx="-8" cy="-8" r="5"/><circle class="w" cx="8" cy="-8" r="5"/><circle class="fill" cx="-8" cy="-8" r="1.6"/><circle class="fill" cx="8" cy="-8" r="1.6"/><path class="l" d="M-7 4Q0 9 7 4"/></g>
+<path class="h" d="M90 222L616 222"/>
+<rect class="fill" x="132" y="196" width="13" height="26"/>
+<rect class="fill" x="180" y="196" width="13" height="26"/>
+<rect class="fill" x="228" y="196" width="13" height="26"/>
+<rect class="fill" x="276" y="196" width="13" height="26"/>
+<rect class="fill" x="472" y="196" width="13" height="26"/>
+<rect class="fill" x="520" y="196" width="13" height="26"/>
+<rect class="fill" x="568" y="196" width="13" height="26"/>
+<path class="h d" d="M304 60L304 232"/>
+<path class="h d" d="M424 60L424 232"/>
+<text class="t o" x="364" y="150" text-anchor="middle">all rest</text>
+<text class="t" x="200" y="262" text-anchor="middle">calls take turns</text>
+<text class="t q" x="364" y="262" text-anchor="middle">then a pause</text>
+<text class="t" x="530" y="262" text-anchor="middle">and again</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" role="img" aria-label="One electric cell gives a small voltage; thousands in a row add up to a powerful shock">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="236" fill="#fff"/>
+<text class="t k" x="24" y="34">One cell</text>
+<text class="t k" x="200" y="34">Thousands in a row</text>
+<path class="h" d="M172 20L172 220"/>
+<rect class="p" x="74" y="80" width="20" height="80"/>
+<text class="t" x="48" y="126" text-anchor="middle">−</text>
+<text class="t" x="116" y="126" text-anchor="middle">+</text>
+<text class="t" x="84" y="192" text-anchor="middle">a small voltage</text>
+<rect class="p" x="214" y="80" width="14" height="80"/>
+<rect class="p" x="239" y="80" width="14" height="80"/>
+<rect class="p" x="264" y="80" width="14" height="80"/>
+<rect class="p" x="289" y="80" width="14" height="80"/>
+<rect class="p" x="314" y="80" width="14" height="80"/>
+<rect class="p" x="339" y="80" width="14" height="80"/>
+<rect class="p" x="364" y="80" width="14" height="80"/>
+<rect class="p" x="389" y="80" width="14" height="80"/>
+<rect class="p" x="414" y="80" width="14" height="80"/>
+<rect class="p" x="439" y="80" width="14" height="80"/>
+<rect class="p" x="464" y="80" width="14" height="80"/>
+<rect class="p" x="489" y="80" width="14" height="80"/>
+<rect class="p" x="514" y="80" width="14" height="80"/>
+<rect class="p" x="539" y="80" width="14" height="80"/>
+<path class="l b a" d="M214 60L572 60"/>
+<text class="t" x="200" y="192">each small voltage adds to the next,</text>
+<text class="t" x="200" y="215">like batteries in a torch</text>
+<text class="t" x="600" y="126" text-anchor="middle">+</text>
+</svg>

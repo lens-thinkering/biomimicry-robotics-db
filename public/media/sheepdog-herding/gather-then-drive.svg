@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="A dog circles to bring in a stray when the flock is spread, and drives from behind when it is tight">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="340" fill="#fff"/>
+<path class="h" d="M320 20L320 290"/>
+<text class="t k" x="24" y="34">Flock spread out: gather</text>
+<text class="t k" x="344" y="34">Flock tight: drive</text>
+<ellipse class="w" cx="150" cy="130" rx="13" ry="9"/>
+<circle class="fill" cx="163" cy="130" r="4"/>
+<ellipse class="w" cx="178" cy="112" rx="13" ry="9"/>
+<circle class="fill" cx="191" cy="112" r="4"/>
+<ellipse class="w" cx="186" cy="146" rx="13" ry="9"/>
+<circle class="fill" cx="199" cy="146" r="4"/>
+<ellipse class="w" cx="214" cy="128" rx="13" ry="9"/>
+<circle class="fill" cx="227" cy="128" r="4"/>
+<ellipse class="w" cx="158" cy="162" rx="13" ry="9"/>
+<circle class="fill" cx="171" cy="162" r="4"/>
+<ellipse class="w" cx="210" cy="164" rx="13" ry="9"/>
+<circle class="fill" cx="223" cy="164" r="4"/>
+<ellipse class="w" cx="66" cy="196" rx="13" ry="9"/>
+<circle class="fill" cx="79" cy="196" r="4"/>
+<path class="g a" d="M92 184L132 164"/>
+<path class="l d a" d="M196 244C140 272 50 276 34 222"/>
+<g transform="translate(218 238) rotate(160) scale(1)"><ellipse class="fill" cx="0" cy="0" rx="16" ry="6"/><circle class="fill" cx="18" cy="0" r="5"/></g>
+<text class="t o" x="46" y="170">stray</text>
+<ellipse class="w" cx="500" cy="108" rx="13" ry="9"/>
+<circle class="fill" cx="513" cy="108" r="4"/>
+<ellipse class="w" cx="526" cy="96" rx="13" ry="9"/>
+<circle class="fill" cx="539" cy="96" r="4"/>
+<ellipse class="w" cx="528" cy="122" rx="13" ry="9"/>
+<circle class="fill" cx="541" cy="122" r="4"/>
+<ellipse class="w" cx="552" cy="110" rx="13" ry="9"/>
+<circle class="fill" cx="565" cy="110" r="4"/>
+<ellipse class="w" cx="506" cy="134" rx="13" ry="9"/>
+<circle class="fill" cx="519" cy="134" r="4"/>
+<ellipse class="w" cx="534" cy="146" rx="13" ry="9"/>
+<circle class="fill" cx="547" cy="146" r="4"/>
+<ellipse class="w" cx="556" cy="134" rx="13" ry="9"/>
+<circle class="fill" cx="569" cy="134" r="4"/>
+<g transform="translate(412 186) rotate(-28) scale(1)"><ellipse class="fill" cx="0" cy="0" rx="16" ry="6"/><circle class="fill" cx="18" cy="0" r="5"/></g>
+<path class="l a" d="M438 172L482 150"/>
+<path class="l b a" d="M572 96L606 78"/>
+<text class="t" x="160" y="300" text-anchor="middle">dog circles behind the</text><text class="t" x="160" y="323" text-anchor="middle">furthest sheep</text>
+<text class="t" x="480" y="300" text-anchor="middle">dog pushes from behind</text>
+</svg>

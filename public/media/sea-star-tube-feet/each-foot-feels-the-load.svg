@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Tube feet under a sea star arm, some gripping the ground and some lifted, together moving the arm">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="280" fill="#fff"/>
+<path class="p" d="M24 56Q320 30 616 64L616 104H24Z"/>
+<path class="l" d="M24 206L616 206"/>
+<text class="t" x="320" y="84" text-anchor="middle">arm</text>
+<path class="l b a" d="M420 30L500 30"/>
+<text class="t" x="512" y="36">moves</text>
+<path class="l" d="M70 104Q67.4 152 96 200" style="stroke-width:9"/>
+<ellipse class="fill" cx="96" cy="201" rx="13" ry="5"/>
+<path class="l" d="M140 104Q141 152 130 200" style="stroke-width:9"/>
+<ellipse class="fill" cx="130" cy="201" rx="13" ry="5"/>
+<path class="l" d="M210 104Q212.6 152 184 200" style="stroke-width:9"/>
+<ellipse class="fill" cx="184" cy="201" rx="13" ry="5"/>
+<path class="l" d="M280 104Q282 136 260 168" style="stroke-width:9"/>
+<ellipse class="fill" cx="260" cy="169" rx="13" ry="5"/>
+<path class="l" d="M350 104Q347.8 136 372 168" style="stroke-width:9"/>
+<ellipse class="fill" cx="372" cy="169" rx="13" ry="5"/>
+<path class="l" d="M420 104Q417.6 152 444 200" style="stroke-width:9"/>
+<ellipse class="fill" cx="444" cy="201" rx="13" ry="5"/>
+<path class="l" d="M490 104Q490.4 152 486 200" style="stroke-width:9"/>
+<ellipse class="fill" cx="486" cy="201" rx="13" ry="5"/>
+<path class="l" d="M560 104Q562.4 152 536 200" style="stroke-width:9"/>
+<ellipse class="fill" cx="536" cy="201" rx="13" ry="5"/>
+<text class="t" x="24" y="240">Each foot holds, pushes or lets go by the load it feels. They share one</text><text class="t" x="24" y="263">body, so a push by one is felt by the rest.</text>
+</svg>

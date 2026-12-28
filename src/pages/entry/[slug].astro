@@ -1,9 +1,11 @@
 ---
 import { getCollection } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
+import Figure from "../../components/Figure.astro";
+import Video from "../../components/Video.astro";
 import InsightTag from "../../components/InsightTag.astro";
 import { SUBFIELD_META } from "../../../schema/taxonomy";
-import { url, heroMedia, relatedEntries } from "../../lib/site";
+import { url, relatedEntries } from "../../lib/site";
 
 export async function getStaticPaths() {
   const entries = await getCollection("entries");
@@ -16,7 +18,7 @@ export async function getStaticPaths() {
 const { entry, related } = Astro.props;
 const d = entry.data;
 const { Content } = await entry.render();
-const hero = heroMedia(d.media);
+const [lead, ...more] = d.media;
 const readable = (term: string) => term.replaceAll("-", " ");
 ---
 
@@ -26,20 +28,15 @@ const readable = (term: string) => term.replaceAll("-", " ");
     {d.scientificName && <p class="entry__latin">{d.scientificName}</p>}
     <p class="entry__summary">{d.summary}</p>
 
-    {hero && (
-      <figure>
-        <img src={url(hero.src)} alt={hero.alt} />
-        <figcaption>
-          {hero.credit}, {hero.license}
-          {hero.sourceUrl && <>, <a href={hero.sourceUrl}>source</a></>}
-        </figcaption>
-      </figure>
-    )}
+    {lead && <Figure media={lead} lead />}
 
     <div class="prose">
       <p>{d.explanation}</p>
       <Content />
     </div>
+
+    {more.map((m) => <Figure media={m} />)}
+    {d.videos.map((v) => <Video video={v} />)}
 
     <section>
       <h2>What robots can borrow</h2>

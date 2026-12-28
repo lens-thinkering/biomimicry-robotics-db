@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 346" role="img" aria-label="The cell responds most to a dark shape growing larger as it approaches">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="346" fill="#fff"/>
+<text class="t k" x="24" y="86">Coming closer</text>
+<circle class="pale" cx="200" cy="80" r="8"/>
+<circle class="pale" cx="229" cy="80" r="15"/>
+<circle class="pale" cx="276" cy="80" r="26"/>
+<circle class="fill" cx="350" cy="80" r="42"/>
+<rect class="mid" x="420" y="67" width="190" height="26"/>
+<text class="t q" x="420" y="118">strong alarm</text>
+<text class="t k" x="24" y="192">Passing by</text>
+<circle class="pale" cx="212" cy="186" r="20"/>
+<circle class="pale" cx="258" cy="186" r="20"/>
+<circle class="pale" cx="304" cy="186" r="20"/>
+<circle class="fill" cx="350" cy="186" r="20"/>
+<rect class="mid" x="420" y="173" width="80" height="26"/>
+<text class="t q" x="420" y="224">weaker</text>
+<text class="t k" x="24" y="298">Moving away</text>
+<circle class="pale" cx="216" cy="292" r="42"/>
+<circle class="pale" cx="290" cy="292" r="26"/>
+<circle class="pale" cx="337" cy="292" r="15"/>
+<circle class="fill" cx="366" cy="292" r="8"/>
+<rect class="mid" x="420" y="279" width="30" height="26"/>
+<text class="t q" x="420" y="330">weakest</text>
+<text class="t q" x="24" y="30">What the eye sees (black: now)</text>
+<text class="t q" x="420" y="30">How hard the cell fires</text>
+</svg>

@@ -18,11 +18,6 @@ export function url(path = ""): string {
   return BASE + path.replace(/^\//, "");
 }
 
-interface MediaLike {
-  kind: string;
-  src: string;
-}
-
 interface RelatableEntry {
   slug: string;
   data: {
@@ -83,9 +78,4 @@ export function relatedEntries<E extends RelatableEntry>(
     out.push({ entry: c.e, curated: false, shared: [...c.m, ...c.s] });
   }
   return out;
-}
-
-/** The media item used as an entry's thumbnail / hero image (stills only). */
-export function heroMedia<M extends MediaLike>(media: M[]): M | undefined {
-  return media.find((m) => ["photo", "micrograph", "diagram"].includes(m.kind));
 }

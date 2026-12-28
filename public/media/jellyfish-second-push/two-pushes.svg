@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="A jellyfish squeezes to push forward, then gets a second push from swirling water as its bell opens">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="340" fill="#fff"/>
+<path class="h" d="M320 20L320 330"/>
+<text class="t k" x="24" y="34">1. Squeeze</text>
+<text class="t k" x="344" y="34">2. Relax</text>
+<path class="p" d="M112 180C112 60.39999999999999 208 60.39999999999999 208 180Q160 138.6 112 180Z"/>
+<path class="g" d="M131.2 174C132 177.7 136.9 189 136.2 196C135.5 203 128.7 212.7 127.2 216"/>
+<path class="g" d="M150.4 174C151.2 177.7 156.1 189 155.4 196C154.7 203 147.9 212.7 146.4 216"/>
+<path class="g" d="M169.6 174C170.4 177.7 175.3 189 174.6 196C173.9 203 167.1 212.7 165.6 216"/>
+<path class="g" d="M188.8 174C189.6 177.7 194.5 189 193.8 196C193.1 203 186.3 212.7 184.8 216"/>
+<path class="l a" d="M76 150L104 150"/>
+<path class="l a" d="M244 150L216 150"/>
+<path class="l b a" d="M160 84L160 54"/>
+<path class="g a" d="M144 226L144 262"/>
+<path class="g a" d="M176 226L176 262"/>
+<text class="t" x="160" y="296" text-anchor="middle">muscles push water out</text>
+<path class="p" d="M394 176C394 79.8 566 79.8 566 176Q480 142.7 394 176Z"/>
+<path class="g" d="M428.4 170C429.2 173.7 434.1 185 433.4 192C432.7 199 425.9 208.7 424.4 212"/>
+<path class="g" d="M462.8 170C463.6 173.7 468.5 185 467.8 192C467.1 199 460.3 208.7 458.8 212"/>
+<path class="g" d="M497.2 170C498 173.7 502.9 185 502.2 192C501.5 199 494.7 208.7 493.2 212"/>
+<path class="g" d="M531.6 170C532.4 173.7 537.3 185 536.6 192C535.9 199 529.1 208.7 527.6 212"/>
+<path class="l b a" d="M480 92L480 62"/>
+<path class="g a" d="M428.9 204C429 204.2 429.4 204.9 429.4 205.4C429.5 205.9 429.4 206.6 429.2 207.1C429 207.7 428.6 208.4 428.1 208.9C427.6 209.4 426.9 209.9 426.1 210.1C425.4 210.4 424.4 210.6 423.5 210.5C422.6 210.4 421.6 210.2 420.7 209.7C419.8 209.2 418.9 208.5 418.2 207.6C417.6 206.7 416.9 205.6 416.6 204.5C416.3 203.3 416.2 201.9 416.4 200.6C416.6 199.3 417 197.9 417.8 196.7C418.5 195.5 419.5 194.3 420.8 193.4C422 192.5 423.5 191.8 425.1 191.4C426.7 191 428.5 190.9 430.2 191.2C431.8 191.5 433.7 192.1 435.2 193.1C436.7 194.1 438.2 195.4 439.3 197C440.4 198.6 441.4 200.5 441.8 202.5C442.2 204.4 442.4 206.7 442 208.8C441.6 210.9 440.8 213.1 439.6 215C438.5 216.8 436.8 218.7 434.9 220C433 221.3 430.7 222.4 428.3 223C425.9 223.5 423.2 223.7 420.8 223.2C418.3 222.8 415.6 221.9 413.4 220.5C411.2 219.1 409 217.1 407.4 214.9C405.8 212.7 404.5 210 403.9 207.2C403.2 204.5 403 201.3 403.5 198.5C403.9 195.6 406.1 191.3 406.6 189.9"/>
+<path class="g a" d="M531.1 204C531 204.2 530.6 204.9 530.6 205.4C530.5 205.9 530.6 206.6 530.8 207.1C531 207.7 531.4 208.4 531.9 208.9C532.4 209.4 533.1 209.9 533.9 210.1C534.6 210.4 535.6 210.6 536.5 210.5C537.4 210.4 538.4 210.2 539.3 209.7C540.2 209.2 541.1 208.5 541.8 207.6C542.4 206.7 543.1 205.6 543.4 204.5C543.7 203.3 543.8 201.9 543.6 200.6C543.4 199.3 543 197.9 542.2 196.7C541.5 195.5 540.5 194.3 539.2 193.4C538 192.5 536.5 191.8 534.9 191.4C533.3 191 531.5 190.9 529.8 191.2C528.2 191.5 526.3 192.1 524.8 193.1C523.3 194.1 521.8 195.4 520.7 197C519.6 198.6 518.6 200.5 518.2 202.5C517.8 204.4 517.6 206.7 518 208.8C518.4 210.9 519.2 213.1 520.4 215C521.5 216.8 523.2 218.7 525.1 220C527 221.3 529.3 222.4 531.7 223C534.1 223.5 536.8 223.7 539.2 223.2C541.7 222.8 544.4 221.9 546.6 220.5C548.8 219.1 551 217.1 552.6 214.9C554.2 212.7 555.5 210 556.1 207.2C556.8 204.5 557 201.3 556.5 198.5C556.1 195.6 553.9 191.3 553.4 189.9"/>
+<text class="t o" x="480" y="268" text-anchor="middle">bell springs open; swirling</text><text class="t o" x="480" y="291" text-anchor="middle">water presses it upward</text>
+</svg>

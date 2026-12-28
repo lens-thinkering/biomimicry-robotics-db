@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" role="img" aria-label="A wasp's wing tip folds at a springy joint when it hits a stem, then springs back">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="256" fill="#fff"/>
+<path class="p" d="M24 130Q84 78 144 84L150 146Q84 160 24 130Z"/>
+<g transform="translate(146 114) rotate(0) scale(1)"><path class="p" d="M0 -30Q50 -26 62 6Q44 34 4 32Z"/></g>
+<circle class="fill" cx="145" cy="86" r="7"/>
+<path class="p" d="M230 130Q290 78 350 84L356 146Q290 160 230 130Z"/>
+<g transform="translate(352 114) rotate(58) scale(1)"><path class="p" d="M0 -30Q50 -26 62 6Q44 34 4 32Z"/></g>
+<circle class="fill" cx="351" cy="86" r="7"/>
+<path class="p" d="M436 130Q496 78 556 84L562 146Q496 160 436 130Z"/>
+<g transform="translate(558 114) rotate(0) scale(1)"><path class="p" d="M0 -30Q50 -26 62 6Q44 34 4 32Z"/></g>
+<circle class="fill" cx="557" cy="86" r="7"/>
+<path class="l" d="M392 52Q430 110 384 184" style="stroke-width:7;stroke:#777"/>
+<text class="t" x="406" y="48">stem</text>
+<text class="t" x="120" y="44">springy joint</text>
+<path class="g" d="M152 52L146 78"/>
+<text class="t" x="116" y="216" text-anchor="middle">1. Stiff enough</text><text class="t" x="116" y="239" text-anchor="middle">to fly</text>
+<text class="t" x="320" y="216" text-anchor="middle">2. Tip folds when</text><text class="t" x="320" y="239" text-anchor="middle">it hits a stem</text>
+<text class="t" x="530" y="216" text-anchor="middle">3. Springs back</text>
+</svg>

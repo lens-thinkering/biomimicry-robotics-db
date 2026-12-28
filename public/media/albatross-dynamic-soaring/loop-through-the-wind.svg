@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" role="img" aria-label="A bird climbs into the wind, turns high up, then dives with the wind">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="356" fill="#fff"/>
+<text class="t k" x="24" y="34">Wind</text>
+<path class="g a" d="M24 60L174 60"/>
+<path class="g a" d="M24 104L146 104"/>
+<path class="g a" d="M24 148L116 148"/>
+<path class="g a" d="M24 192L86 192"/>
+<path class="g a" d="M24 236L58 236"/>
+<text class="t q" x="24" y="276">slower near the sea</text>
+<path class="l" d="M0 296C3.8 296.6 15 299.5 22.5 299.9C30 300.2 37.5 299.2 45 298.1C52.5 297 60 294.2 67.5 293.2C75 292.3 82.5 291.9 90 292.5C97.5 293.1 105 295.6 112.5 296.9C120 298.1 127.5 299.9 135 300C142.5 300.1 150 298.5 157.5 297.3C165 296.1 172.5 293.4 180 292.7C187.5 292 195 292.1 202.5 293C210 293.8 217.5 296.5 225 297.7C232.5 298.8 240 300.2 247.5 299.9C255 299.7 262.5 297.7 270 296.4C277.5 295.2 285 292.8 292.5 292.3C300 291.8 307.5 292.6 315 293.6C322.5 294.6 330 297.4 337.5 298.4C345 299.4 352.5 300.2 360 299.7C367.5 299.2 375 296.8 382.5 295.6C390 294.3 397.5 292.3 405 292.1C412.5 291.8 420 293.2 427.5 294.3C435 295.5 442.5 298.2 450 299.1C457.5 299.9 465 300 472.5 299.3C480 298.6 487.5 295.9 495 294.7C502.5 293.5 510 291.9 517.5 292C525 292.1 532.5 293.9 540 295.1C547.5 296.4 555 298.9 562.5 299.5C570 300.1 577.5 299.7 585 298.7C592.5 297.8 600 295 607.5 293.9C615 292.8 622.5 291.8 630 292.1C637.5 292.5 648.8 295.4 652.5 296"/>
+<path class="l a" d="M470 262C390 230 300 170 318 104C330 60 400 52 440 96C480 150 520 226 600 256"/>
+<g transform="translate(352 196) rotate(48) scale(1)"><path class="fill" d="M-34 -8Q-16 -12 0 0Q16 -12 34 -8Q14 -4 0 7Q-14 -4 -34 -8Z"/></g>
+<g transform="translate(372 68) rotate(-8) scale(1)"><path class="fill" d="M-34 -8Q-16 -12 0 0Q16 -12 34 -8Q14 -4 0 7Q-14 -4 -34 -8Z"/></g>
+<g transform="translate(507 196) rotate(55) scale(1)"><path class="fill" d="M-34 -8Q-16 -12 0 0Q16 -12 34 -8Q14 -4 0 7Q-14 -4 -34 -8Z"/></g>
+<text class="t o" x="226" y="226">1. climb into</text><text class="t o" x="226" y="249">the wind</text>
+<text class="t" x="372" y="38" text-anchor="middle">2. turn</text>
+<text class="t o" x="530" y="170">3. dive</text><text class="t o" x="530" y="193">with it</text>
+<text class="t" x="24" y="336">Most of the energy is gained high in the loop, around the turn.</text>
+</svg>

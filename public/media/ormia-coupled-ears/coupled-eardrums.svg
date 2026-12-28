@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 446" role="img" aria-label="Two eardrums joined by a rocking bridge">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="446" fill="#fff"/>
+<text class="t k" x="24" y="34">Sound arrives from the left</text>
+<path class="g" d="M40 78Q66 130 40 182"/>
+<path class="g" d="M60 75Q86 130 60 185"/>
+<path class="g" d="M80 72Q106 130 80 188"/>
+<path class="g" d="M100 69Q126 130 100 191"/>
+<path class="h d" d="M180 140L500 140"/>
+<path class="l b" d="M190 176C203.3 172.2 245 159 270 153C295 147 316.7 143.3 340 140C363.3 136.7 385 135 410 133C435 131 476.7 128.8 490 128"/>
+<path class="fill" d="M340 143L324 178L356 178Z"/>
+<ellipse class="p" cx="190" cy="176" rx="40" ry="9" transform="rotate(-15 190 176)"/>
+<ellipse class="p" cx="490" cy="128" rx="40" ry="9" transform="rotate(-4 490 128)"/>
+<path class="l a" d="M136 136L136 184"/>
+<path class="l a" d="M548 142L548 120"/>
+<text class="t" x="194" y="212" text-anchor="middle">near eardrum</text><text class="t" x="194" y="235" text-anchor="middle">moves more</text>
+<text class="t" x="496" y="170" text-anchor="middle">far eardrum</text><text class="t" x="496" y="193" text-anchor="middle">moves less</text>
+<text class="t" x="340" y="116" text-anchor="middle">stiff bridge</text>
+<text class="t q" x="340" y="200" text-anchor="middle">pivot</text>
+<path class="h" d="M24 246L616 246"/>
+<text class="t k" x="24" y="274">What each ear does over time</text>
+<path class="h" d="M190 318L600 318"/>
+<path class="l" d="M190 318L194.4 317.2L198.9 315.1L203.3 311.7L207.8 307.4L212.2 302.7L216.7 298.1L221.1 294.2L225.6 291.4L230 290.3L234.4 291.2L238.9 296.5L243.3 302.9L247.8 310L252.2 317.5L256.7 325.1L261.1 332.3L265.6 338.7L270 344.2L274.4 348.3L278.9 351L283.3 352L287.8 351.3L292.2 349L296.7 345.1L301.1 339.9L305.6 333.5L310 326.5L314.4 318.9L318.9 311.4L323.3 304.2L327.8 297.6L332.2 292.1L336.7 287.9L341.1 285.1L345.6 284L350 284.6L354.4 286.8L358.9 290.6L363.3 295.8L367.8 302L372.2 309.1L376.7 316.6L381.1 324.1L385.6 331.4L390 338L394.4 343.6L398.9 347.9L403.3 350.7L407.8 352L412.2 351.5L416.7 349.3L421.1 345.6L425.6 340.6L430 334.4L434.4 327.4L438.9 319.9L443.3 312.3L447.8 305L452.2 298.4L456.7 292.7L461.1 288.3L465.6 285.4L470 284.1L474.4 284.4L478.9 286.5L483.3 290.1L487.8 295.1L492.2 301.2L496.7 308.2L501.1 315.6L505.6 323.2L510 330.5L514.4 337.2L518.9 342.9L523.3 347.4L527.8 350.5L532.2 351.9L536.7 351.6L541.1 349.7L545.6 346.2L550 341.3L554.4 335.2L558.9 328.3L563.3 320.8L567.8 313.3L572.2 305.9L576.7 299.2L581.1 293.4L585.6 288.8L590 285.7"/>
+<text class="t" x="24" y="324">near ear</text>
+<path class="h" d="M190 392L600 392"/>
+<path class="l" d="M190 392L194.4 392L198.9 392L203.3 392L207.8 392L212.2 392L216.7 392L221.1 392L225.6 392L230 391.5L234.4 390.5L238.9 389L243.3 387.3L247.8 385.5L252.2 383.8L256.7 382.5L261.1 381.6L265.6 381.4L270 382.4L274.4 384.6L278.9 387.1L283.3 389.9L287.8 392.8L292.2 395.7L296.7 398.4L301.1 400.7L305.6 402.6L310 404L314.4 404.8L318.9 405L323.3 404.5L327.8 403.4L332.2 401.7L336.7 399.6L341.1 397L345.6 394.2L350 391.3L354.4 388.5L358.9 385.8L363.3 383.4L367.8 381.5L372.2 380L376.7 379.2L381.1 379L385.6 379.5L390 380.5L394.4 382.2L398.9 384.3L403.3 386.8L407.8 389.6L412.2 392.5L416.7 395.3L421.1 398L425.6 400.4L430 402.4L434.4 403.9L438.9 404.8L443.3 405L447.8 404.6L452.2 403.6L456.7 401.9L461.1 399.8L465.6 397.4L470 394.6L474.4 391.7L478.9 388.8L483.3 386.1L487.8 383.7L492.2 381.7L496.7 380.2L501.1 379.3L505.6 379L510 379.4L514.4 380.4L518.9 381.9L523.3 384L527.8 386.5L532.2 389.2L536.7 392.1L541.1 395L545.6 397.7L550 400.2L554.4 402.2L558.9 403.7L563.3 404.7L567.8 405L572.2 404.7L576.7 403.7L581.1 402.2L585.6 400.1L590 397.7"/>
+<text class="t" x="24" y="398">far ear</text>
+<path class="g d" d="M190 284L190 416"/>
+<path class="g d" d="M224 284L224 416"/>
+<text class="t q" x="232" y="430">starts later, and smaller</text>
+</svg>

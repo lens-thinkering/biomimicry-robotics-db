@@ -2,6 +2,8 @@
 import { SUBFIELD_META, LINEAGE_META, MATURITY_META } from "../../schema/taxonomy";
 import type { Insight } from "../../schema/entry.schema";
 import { url } from "../lib/site";
+import Figure from "./Figure.astro";
+import Video from "./Video.astro";
 
 const { insight } = Astro.props as { insight: Insight };
 
@@ -10,6 +12,7 @@ const lineage = LINEAGE_META[insight.lineage];
 const systems = insight.exampleSystems.map((s) => ({
   name: s.name,
   detail: [s.org, s.year].filter(Boolean).join(", "),
+  photoUrl: s.photoUrl,
   href: s.ref?.doi ? `https://doi.org/${s.ref.doi}` : s.ref?.url,
 }));
 ---
@@ -17,6 +20,9 @@ const systems = insight.exampleSystems.map((s) => ({
 <article class="insight">
   <h3>{insight.principle}</h3>
   <p>{insight.roboticApplication}</p>
+
+  {insight.media.map((m) => <Figure media={m} />)}
+  {insight.videos.map((v) => <Video video={v} />)}
 
   <dl>
     <dt>Subfield</dt>
@@ -40,6 +46,7 @@ const systems = insight.exampleSystems.map((s) => ({
               <li>
                 {s.href ? <a href={s.href}>{s.name}</a> : s.name}
                 {s.detail && <span class="quiet"> {s.detail}</span>}
+                {s.photoUrl && <> (<a href={s.photoUrl}>photos</a>)</>}
               </li>
             ))}
           </ul>

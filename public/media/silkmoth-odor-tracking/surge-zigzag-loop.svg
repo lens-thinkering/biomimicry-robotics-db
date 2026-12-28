@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 284" role="img" aria-label="A moth surges ahead at each scent puff, zigzags when it loses the scent, then loops">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="284" fill="#fff"/>
+<text class="t q" x="24" y="34">Seen from above</text>
+<ellipse class="p" cx="70" cy="150" rx="20" ry="13"/>
+<ellipse class="p" cx="96" cy="128" rx="24" ry="13"/>
+<ellipse class="p" cx="104" cy="168" rx="28" ry="13"/>
+<ellipse class="p" cx="300" cy="120" rx="20" ry="13"/>
+<ellipse class="p" cx="322" cy="150" rx="24" ry="13"/>
+<ellipse class="p" cx="296" cy="166" rx="28" ry="13"/>
+<path class="l b" d="M40 150H176"/>
+<path class="l" d="M176 150C196 96 206 96 212 150C218 204 230 204 236 150"/>
+<path class="l a" d="M236 150C240 118 262 118 264 146"/>
+<path class="l b" d="M322 150H420"/>
+<path class="l" d="M420 150C434 92 446 92 452 150C458 208 470 208 476 150C482 92 494 92 500 150"/>
+<path class="l a" d="M500 150C500 214 592 214 592 150C592 92 520 92 520 148"/>
+<text class="t" x="84" y="212" text-anchor="middle">scent puff:</text><text class="t" x="84" y="235" text-anchor="middle">surge ahead</text>
+<text class="t" x="210" y="232" text-anchor="middle">no scent:</text><text class="t" x="210" y="255" text-anchor="middle">zigzag</text>
+<text class="t" x="330" y="212" text-anchor="middle">puff:</text><text class="t" x="330" y="235" text-anchor="middle">surge</text>
+<text class="t" x="452" y="232" text-anchor="middle">zigzag</text>
+<text class="t" x="556" y="240" text-anchor="middle">still none:</text><text class="t" x="556" y="263" text-anchor="middle">loop</text>
+</svg>

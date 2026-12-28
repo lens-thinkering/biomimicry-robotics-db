@@ -7,11 +7,13 @@ organism: plant
 summary: "A Venus flytrap shuts in about a tenth of a second without muscles: the curved leaf stores strain, then flips. A real flytrap has even been used as a robot's gripper."
 explanation: >
   The trap's two lobes are curved and under strain, like a jar lid ready to pop.
-  When an insect touches the trigger hairs twice in quick succession, the plant
-  shifts water between layers of the leaf. That pushes the lobes past a tipping
-  point, and they flip to the opposite curve in about a tenth of a second. The
-  plant must be well watered for this to work. The rule of two touches helps it
-  ignore raindrops and other false alarms.
+  When an insect touches the trigger hairs twice in quick succession, the cell
+  walls on the outside of the leaf soften within about a second. The stored
+  strain then carries the lobes past a tipping point, and they flip to the
+  opposite curve in a fraction of a second. Water shifting through the leaf was
+  long thought to set this off, but a 2026 study found it is far too slow. What
+  makes the walls soften is still unknown. The rule of two touches helps the
+  plant ignore raindrops and other false alarms.
 mechanisms:
   - snap-buckling
   - elastic-energy-storage
@@ -45,6 +47,7 @@ insights:
       does not wait for a second signal before closing.
     exampleSystems:
       - name: Light-driven artificial flytrap
+        photoUrl: "https://techxplore.com/news/2017-05-artificial-venus-flytrap.html"
         org: Tampere University of Technology
         year: 2017
         ref:
@@ -70,7 +73,35 @@ insights:
           authors: Li, Matsuhisa, Liu, Wang, Luo, Cai, Chen, Zhang, Li, Liu, Lv, Zhang, Chen
           year: 2021
           doi: 10.1038/s41928-020-00530-4
+media:
+  - src: "/media/venus-flytrap-snap-trap/open-trap-with-beetle.webp"
+    alt: "An open green trap with long teeth along both edges and a small dark beetle inside."
+    caption: "A Venus flytrap (Dionaea muscipula) with a beetle inside. The two lobes flip shape to snap shut."
+    kind: "photo"
+    width: 1280
+    height: 1078
+    credit: "Beatriz Moisset"
+    license: "CC-BY-SA-4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dionaea_Paria_beetle.jpg"
+  - src: "/media/venus-flytrap-snap-trap/lobes-flip.svg"
+    alt: "Two curved lobes that bulge inward when the trap is open and outward when it is shut."
+    caption: "The lobes snap from one curve to the other, like a jar lid popping."
+    kind: "diagram"
+    width: 640
+    height: 352
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "s6GcBhS1zZ0"
+    title: "Venus Flytrap Bites"
+    caption: "A trap closing, then the same moment slowed down. Watch the lobes flip from one curve to the other."
+    credit: "Gardening at 58 North"
+    seconds: 23
 references:
+  - title: Fast cell wall softening causes Venus flytrap closure
+    authors: Ryu, Colombani, Mollier, Marthelot, Forterre
+    year: 2026
+    doi: 10.1126/science.aed5051
   - title: How the Venus flytrap snaps
     authors: Forterre, Skotheim, Dumais, Mahadevan
     year: 2005

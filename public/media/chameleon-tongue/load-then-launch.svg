@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" role="img" aria-label="A muscle slowly stretches elastic sheaths over a bone, then they snap back and launch the tongue">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="356" fill="#fff"/>
+<text class="t k" x="24" y="48">Loading</text>
+<path class="w" d="M24 95H190Q200 100 190 105H24Z"/>
+<rect class="mid" x="60" y="66" width="130" height="20" rx="6"/>
+<rect class="mid" x="60" y="114" width="130" height="20" rx="6"/>
+<path class="l" d="M66 83.5L77.8 95.5L89.6 83.5L101.4 95.5L113.2 83.5L125 95.5L136.8 83.5L148.6 95.5L160.4 83.5L172.2 95.5L184 83.5"/>
+<path class="l" d="M66 104.5L77.8 116.5L89.6 104.5L101.4 116.5L113.2 104.5L125 116.5L136.8 104.5L148.6 116.5L160.4 104.5L172.2 116.5L184 104.5"/>
+<path class="p" d="M190 66Q236 70 236 100Q236 130 190 134Z"/>
+<path class="l a" d="M150 40L150 62"/>
+<path class="l a" d="M150 160L150 138"/>
+<text class="t" x="270" y="74">muscle squeezes slowly</text>
+<path class="l" d="M264 70L194 74"/>
+<text class="t" x="270" y="106">elastic sheaths stretch over the bone</text>
+<path class="l" d="M264 100L190 104"/>
+<text class="t k" x="24" y="224">Launch</text>
+<path class="w" d="M24 271H190Q200 276 190 281H24Z"/>
+<path class="l" d="M190 276H470" style="stroke-width:9;stroke:#bbb"/>
+<rect class="mid" x="430" y="250" width="80" height="16" rx="6"/>
+<rect class="mid" x="430" y="286" width="80" height="16" rx="6"/>
+<path class="p" d="M510 248Q556 252 556 276Q556 300 510 304Z"/>
+<path class="l b a" d="M566 276L614 276"/>
+<text class="t" x="330" y="232" text-anchor="middle">sheaths snap back and fling the tongue out</text>
+<text class="t q" x="24" y="340">Simplified cut through the tongue.</text>
+</svg>

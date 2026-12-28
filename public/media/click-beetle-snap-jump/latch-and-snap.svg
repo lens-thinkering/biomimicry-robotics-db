@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 284" role="img" aria-label="A beetle on its back arches, a latch holds the bend while muscles load, then it snaps straight and jumps">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="284" fill="#fff"/>
+<path class="l" d="M24 170L190 170"/>
+<path class="l" d="M236 170L404 170"/>
+<path class="l" d="M446 170L616 170"/>
+<g transform="translate(106 130) rotate(16) scale(1)"><ellipse class="p" cx="48" cy="0" rx="48" ry="17"/></g>
+<g transform="translate(106 130) rotate(-16) scale(1)"><ellipse class="p" cx="-30" cy="0" rx="30" ry="15"/><ellipse class="fill" cx="-64" cy="0" rx="9" ry="8"/></g>
+<circle class="fill" cx="106" cy="130" r="5"/>
+<g transform="translate(316 130) rotate(16) scale(1)"><ellipse class="p" cx="48" cy="0" rx="48" ry="17"/></g>
+<g transform="translate(316 130) rotate(-16) scale(1)"><ellipse class="p" cx="-30" cy="0" rx="30" ry="15"/><ellipse class="fill" cx="-64" cy="0" rx="9" ry="8"/></g>
+<circle class="fill" cx="316" cy="130" r="5"/>
+<g transform="translate(512 96) rotate(-4) scale(1)"><ellipse class="p" cx="48" cy="0" rx="48" ry="17"/></g>
+<g transform="translate(512 96) rotate(4) scale(1)"><ellipse class="p" cx="-30" cy="0" rx="30" ry="15"/><ellipse class="fill" cx="-64" cy="0" rx="9" ry="8"/></g>
+<circle class="fill" cx="512" cy="96" r="5"/>
+<path class="l b a" d="M512 62L512 24"/>
+<path class="g" d="M316 122L316 92"/>
+<text class="t" x="316" y="80" text-anchor="middle">latch holds</text>
+<text class="t" x="106" y="80" text-anchor="middle">hinge</text>
+<path class="g" d="M106 88L106 122"/>
+<text class="t" x="110" y="206" text-anchor="middle">1. Arches</text><text class="t" x="110" y="229" text-anchor="middle">its back</text>
+<text class="t" x="320" y="206" text-anchor="middle">2. Muscles load</text><text class="t" x="320" y="229" text-anchor="middle">the soft hinge</text>
+<text class="t" x="530" y="206" text-anchor="middle">3. Latch slips, body</text><text class="t" x="530" y="229" text-anchor="middle">snaps straight</text>
+<text class="t q" x="24" y="268">The beetle is lying on its back, head to the left.</text>
+</svg>

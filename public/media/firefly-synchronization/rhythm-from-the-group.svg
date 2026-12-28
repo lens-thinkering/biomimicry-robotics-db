@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" role="img" aria-label="One firefly flashes irregularly; a group flashes in regular waves">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="390" fill="#fff"/>
+<text class="t k" x="24" y="34">One firefly alone</text>
+<text class="t k" x="24" y="152">Many together</text>
+<path class="h" d="M24 94L616 94"/>
+<rect class="fill" x="60" y="68" width="8" height="26"/>
+<rect class="fill" x="98" y="68" width="8" height="26"/>
+<rect class="fill" x="250" y="68" width="8" height="26"/>
+<rect class="fill" x="300" y="68" width="8" height="26"/>
+<rect class="fill" x="452" y="68" width="8" height="26"/>
+<rect class="fill" x="590" y="68" width="8" height="26"/>
+<path class="h" d="M24 196L616 196"/>
+<rect class="fill" x="70" y="176" width="8" height="20"/>
+<rect class="fill" x="172" y="176" width="8" height="20"/>
+<rect class="fill" x="274" y="176" width="8" height="20"/>
+<rect class="fill" x="371" y="176" width="8" height="20"/>
+<rect class="fill" x="473" y="176" width="8" height="20"/>
+<rect class="fill" x="570" y="176" width="8" height="20"/>
+<path class="h" d="M24 226L616 226"/>
+<rect class="fill" x="74" y="206" width="8" height="20"/>
+<rect class="fill" x="176" y="206" width="8" height="20"/>
+<rect class="fill" x="278" y="206" width="8" height="20"/>
+<rect class="fill" x="375" y="206" width="8" height="20"/>
+<rect class="fill" x="477" y="206" width="8" height="20"/>
+<rect class="fill" x="574" y="206" width="8" height="20"/>
+<path class="h" d="M24 256L616 256"/>
+<rect class="fill" x="78" y="236" width="8" height="20"/>
+<rect class="fill" x="180" y="236" width="8" height="20"/>
+<rect class="fill" x="282" y="236" width="8" height="20"/>
+<rect class="fill" x="379" y="236" width="8" height="20"/>
+<rect class="fill" x="481" y="236" width="8" height="20"/>
+<rect class="fill" x="578" y="236" width="8" height="20"/>
+<path class="h" d="M24 286L616 286"/>
+<rect class="fill" x="82" y="266" width="8" height="20"/>
+<rect class="fill" x="184" y="266" width="8" height="20"/>
+<rect class="fill" x="286" y="266" width="8" height="20"/>
+<rect class="fill" x="383" y="266" width="8" height="20"/>
+<rect class="fill" x="485" y="266" width="8" height="20"/>
+<rect class="fill" x="582" y="266" width="8" height="20"/>
+<path class="h" d="M24 316L616 316"/>
+<rect class="fill" x="86" y="296" width="8" height="20"/>
+<rect class="fill" x="188" y="296" width="8" height="20"/>
+<rect class="fill" x="290" y="296" width="8" height="20"/>
+<rect class="fill" x="387" y="296" width="8" height="20"/>
+<rect class="fill" x="489" y="296" width="8" height="20"/>
+<rect class="fill" x="586" y="296" width="8" height="20"/>
+<text class="t q" x="616" y="120" text-anchor="end">no steady beat</text>
+<text class="t" x="24" y="350">Each bar is a burst of flashes. The first firefly to</text><text class="t" x="24" y="373">flash sets off the others, a moment later.</text>
+<text class="t q" x="616" y="152" text-anchor="end">time runs left to right</text>
+</svg>

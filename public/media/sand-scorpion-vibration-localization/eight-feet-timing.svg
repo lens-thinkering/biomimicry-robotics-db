@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 364" role="img" aria-label="Ripples reach the scorpion's near feet before its far feet">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="364" fill="#fff"/>
+<text class="t k" x="24" y="34">Seen from above</text>
+<path class="g" d="M467 178.7A110 110 0 0 1 450.1 116.7"/>
+<path class="g" d="M399.3 221.4A190 190 0 0 1 370.1 114.2"/>
+<path class="g" d="M331.7 264.1A270 270 0 0 1 290.1 111.8"/>
+<circle class="fill" cx="560" cy="120" r="9"/>
+<text class="t" x="554" y="92" text-anchor="middle">insect moves</text>
+<path class="l" d="M255.5 218.4L315 245.2"/>
+<path class="l" d="M240.6 230.4L265.2 295"/>
+<path class="l" d="M219.4 230.4L194.8 295"/>
+<path class="l" d="M204.5 218.4L145 245.2"/>
+<path class="l" d="M204.5 201.6L145 174.8"/>
+<path class="l" d="M219.4 189.6L194.8 125"/>
+<path class="l" d="M240.6 189.6L265.2 125"/>
+<path class="l" d="M255.5 201.6L315 174.8"/>
+<ellipse class="p" cx="230" cy="210" rx="34" ry="22"/>
+<circle class="fill" cx="315" cy="245.2" r="13"/>
+<circle class="mid" cx="265.2" cy="295" r="13"/>
+<circle class="w" cx="194.8" cy="295" r="13"/>
+<circle class="w" cx="145" cy="245.2" r="13"/>
+<circle class="w" cx="145" cy="174.8" r="13"/>
+<circle class="mid" cx="194.8" cy="125" r="13"/>
+<circle class="fill" cx="265.2" cy="125" r="13"/>
+<circle class="fill" cx="315" cy="174.8" r="13"/>
+<text class="t q" x="24" y="346">black feet feel the ripple first, white feet last</text>
+<text class="t" x="392" y="262">ripples travel along</text><text class="t" x="392" y="285">the sand surface</text>
+</svg>

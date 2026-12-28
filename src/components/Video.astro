@@ -1,0 +1,42 @@
+---
+import type { Video } from "../../schema/entry.schema";
+
+const { video: v } = Astro.props as { video: Video };
+const start = v.start ? `&t=${v.start}s` : "";
+const page = `https://www.youtube.com/watch?v=${v.youtube}${start}`;
+const length = v.seconds ? ` (${Math.floor(v.seconds / 60)}:${String(v.seconds % 60).padStart(2, "0")})` : "";
+---
+
+<figure>
+  {/* A plain link until it is pressed, so nothing loads from YouTube before then. */}
+  <a class="play" href={page} data-video={v.youtube} data-start={v.start} data-aspect={v.aspect} data-title={v.title}>
+    Play video: {v.title}{length}
+  </a>
+  <figcaption>
+    {v.caption}
+    <span class="credit"><a href={page}>{v.credit} on YouTube</a></span>
+  </figcaption>
+</figure>
+
+<script>
+  document.addEventListener("click", (event) => {
+    const link = (event.target as Element).closest<HTMLAnchorElement>("a.play");
+    // Leave "open in a new tab" clicks alone.
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+
+    const { video, start, aspect = "16:9", title = "" } = link.dataset;
+    const query = new URLSearchParams({ autoplay: "1", playsinline: "1", rel: "0" });
+    if (start) query.set("start", start);
+
+    const player = document.createElement("iframe");
+    player.className = aspect === "9:16" ? "player tall" : "player";
+    player.style.aspectRatio = aspect.replace(":", " / ");
+    player.src = `https://www.youtube-nocookie.com/embed/${video}?${query}`;
+    player.title = title;
+    player.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+    player.referrerPolicy = "strict-origin-when-cross-origin";
+    link.replaceWith(player);
+    player.focus();
+  });
+</script>

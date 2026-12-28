@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="A root pushing straight stops at a stone; a swirling root finds a gap between stones">
+<style>.l,.g,.h{fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.g{stroke:#777}.h{stroke:#bbb}.b{stroke-width:4}.d{stroke-dasharray:6 6}.fill{fill:#000}.mid{fill:#777}.pale{fill:#ddd}.w{fill:#fff;stroke:#000;stroke-width:2;stroke-linejoin:round}.p{fill:#ddd;stroke:#000;stroke-width:2;stroke-linejoin:round}.a{marker-end:url(#a)}.g.a{marker-end:url(#ag)}.t{font:19px Inter,"Segoe UI",Helvetica,Arial,sans-serif;fill:#000}.o{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.k{font-weight:700}.q{fill:#555}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#777"/></marker></defs>
+<rect width="640" height="310" fill="#fff"/>
+<path class="h" d="M320 20L320 300"/>
+<text class="t k" x="24" y="34">Pushing straight</text>
+<text class="t k" x="344" y="34">Swirling</text>
+<ellipse class="p" cx="54" cy="150" rx="26" ry="21.3"/>
+<ellipse class="p" cx="104" cy="160" rx="28" ry="23"/>
+<ellipse class="p" cx="183" cy="172" rx="34" ry="27.9"/>
+<ellipse class="p" cx="240" cy="156" rx="28" ry="23"/>
+<ellipse class="p" cx="290" cy="164" rx="24" ry="19.7"/>
+<ellipse class="p" cx="70" cy="214" rx="30" ry="24.6"/>
+<ellipse class="p" cx="136" cy="226" rx="28" ry="23"/>
+<ellipse class="p" cx="210" cy="232" rx="32" ry="26.2"/>
+<ellipse class="p" cx="276" cy="222" rx="28" ry="23"/>
+<ellipse class="p" cx="374" cy="150" rx="26" ry="21.3"/>
+<ellipse class="p" cx="424" cy="160" rx="28" ry="23"/>
+<ellipse class="p" cx="503" cy="172" rx="34" ry="27.9"/>
+<ellipse class="p" cx="560" cy="156" rx="28" ry="23"/>
+<ellipse class="p" cx="610" cy="164" rx="24" ry="19.7"/>
+<ellipse class="p" cx="390" cy="214" rx="30" ry="24.6"/>
+<ellipse class="p" cx="456" cy="226" rx="28" ry="23"/>
+<ellipse class="p" cx="530" cy="232" rx="32" ry="26.2"/>
+<ellipse class="p" cx="596" cy="222" rx="28" ry="23"/>
+<path class="l" d="M183 60V138" style="stroke-width:12;stroke-linecap:round"/>
+<text class="t" x="206" y="92">tip gets</text><text class="t" x="206" y="115">stuck</text>
+<path class="l" d="M494 60Q500 84 484 100T464 134Q456 160 462 180Q488 204 491 256" style="stroke-width:12;stroke-linecap:round"/>
+<path class="g a" d="M448 122C448 104 512 104 512 122C512 136 470 140 456 132"/>
+<text class="t" x="530" y="104">tip probes</text><text class="t" x="530" y="127">in circles</text>
+<text class="t" x="160" y="290" text-anchor="middle">hits a stone head-on</text>
+<text class="t" x="484" y="290" text-anchor="middle">finds a gap between stones</text>
+</svg>
