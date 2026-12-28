@@ -247,8 +247,7 @@
                     "youtube",
                     "title",
                     "caption",
-                    "credit",
-                    "seconds"
+                    "credit"
                   ],
                   "additionalProperties": false
                 },
@@ -373,8 +372,7 @@
               "youtube",
               "title",
               "caption",
-              "credit",
-              "seconds"
+              "credit"
             ],
             "additionalProperties": false
           },

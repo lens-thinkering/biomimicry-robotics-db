@@ -4,13 +4,13 @@ import type { Video } from "../../schema/entry.schema";
 const { video: v } = Astro.props as { video: Video };
 const start = v.start ? `&t=${v.start}s` : "";
 const page = `https://www.youtube.com/watch?v=${v.youtube}${start}`;
-const length = `${Math.floor(v.seconds / 60)}:${String(v.seconds % 60).padStart(2, "0")}`;
+const length = v.seconds ? ` (${Math.floor(v.seconds / 60)}:${String(v.seconds % 60).padStart(2, "0")})` : "";
 ---
 
 <figure>
   {/* A plain link until it is pressed, so nothing loads from YouTube before then. */}
   <a class="play" href={page} data-video={v.youtube} data-start={v.start} data-aspect={v.aspect} data-title={v.title}>
-    Play video: {v.title} ({length})
+    Play video: {v.title}{length}
   </a>
   <figcaption>
     {v.caption}

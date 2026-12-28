@@ -2,9 +2,10 @@
 //
 // Run: npx tsx scripts/media/apply-videos.ts <work folder> [slug ...]
 // Reads <work folder>/picks/<slug>.json:
-//   { "slug": "...", "videos": [{ "youtube": "<id>", "place": "entry" | "insight:0", "caption": "...", "start": 12 }] }
-// Title, channel, length and shape come from YouTube, not the picks. Running it
-// again replaces an entry's videos.
+//   { "slug": "...", "videos": [{ "youtube": "<id>", "place": "entry" | "insight:0", "caption": "...", "start": 12, "seconds": 95 }] }
+// "start" (skip to this second) and "seconds" (length) are optional. Title,
+// channel and shape come from YouTube, not the picks. Running it again replaces
+// an entry's videos.
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import matter from "gray-matter";
@@ -12,7 +13,7 @@ import { entrySchema } from "../../schema/entry.schema";
 import { ENTRIES_DIR } from "../_entries";
 import { youtubeInfo } from "./_youtube";
 
-interface Pick { youtube: string; place: string; caption: string; start?: number }
+interface Pick { youtube: string; place: string; caption: string; start?: number; seconds?: number }
 type Item = Record<string, string | number | undefined>;
 
 const [work, ...wanted] = process.argv.slice(2);
@@ -22,11 +23,11 @@ const slugs = wanted.length ? wanted : readdirSync(picksDir).map((f) => f.replac
 
 async function toItem(pick: Pick): Promise<Item> {
   const v = await youtubeInfo(pick.youtube);
-  if (!v.ok || !v.seconds) throw new Error(`${pick.youtube} is not available for embedding`);
-  if (pick.start && pick.start >= v.seconds) throw new Error(`${pick.youtube} starts after it ends`);
+  if (!v.ok) throw new Error(`${pick.youtube} is not available for embedding`);
+  if (pick.start && pick.seconds && pick.start >= pick.seconds) throw new Error(`${pick.youtube} starts after it ends`);
   return {
     youtube: v.id, title: v.title.trim(), caption: pick.caption, credit: v.channel.trim(),
-    seconds: v.seconds, start: pick.start, aspect: v.aspect === "16:9" ? undefined : v.aspect,
+    seconds: pick.seconds, start: pick.start, aspect: v.aspect === "16:9" ? undefined : v.aspect,
   };
 }
 

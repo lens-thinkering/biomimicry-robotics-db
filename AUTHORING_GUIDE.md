@@ -89,7 +89,8 @@ enough.
 
 Write choices to `<work folder>/picks/<slug>.json`, then run
 `npx tsx scripts/media/apply-videos.ts <work folder> <slug>`. It fills in title,
-channel, length and shape from YouTube. `npm run check:videos` reports any that
+channel and shape from YouTube. Add `seconds` (the length) to the choice yourself
+if you know it. `npm run check:videos` reports any that
 have been taken down.
 
 ## Batching

@@ -30,7 +30,7 @@ const video = z.object({
   title: z.string().regex(/\S/, "must not be empty"),    // as posted
   caption: z.string().regex(/\S/, "must not be empty"),  // what the reader should notice
   credit: z.string().regex(/\S/, "must not be empty"),   // the channel that posted it
-  seconds: z.number().int().positive(),
+  seconds: z.number().int().positive().optional(),       // length, when known
   start: z.number().int().positive().optional(),         // skip ahead to the useful part
   aspect: z.enum(["16:9", "4:3", "9:16"]).default("16:9"),
 });

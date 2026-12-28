@@ -22,7 +22,7 @@ Tokens are the custom properties at the top of
   Never show a placeholder for a missing image.
 - **Pictures:** full column width with a 1px black border, caption
   below, then credit in grey. Pictures appear on entry pages, not in lists.
-- **Videos:** a bordered line with the title and length. Pressing it swaps in the
+- **Videos:** a bordered line with the title, and the length when known. Pressing it swaps in the
   player; nothing loads from YouTube before that.
 - **Diagrams:** 640 wide on white. Black 2px lines, two greys for secondary
   parts, 19px labels so they survive a phone. Few words, no decoration. Say so if
