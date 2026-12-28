@@ -1,0 +1,7 @@
+---
+import { textParts } from "../../schema/links";
+
+const { text } = Astro.props as { text: string };
+---
+
+{textParts(text).map((p) => (p.url ? <a href={p.url}>{p.text}</a> : p.text))}

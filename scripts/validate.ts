@@ -9,6 +9,7 @@ import { existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { entrySchema, allMedia } from "../schema/entry.schema";
 import { MECHANISMS } from "../schema/taxonomy";
+import { LINKED_FIELDS, hasBrokenLink, textParts } from "../schema/links";
 import { readAllEntries, PUBLIC_DIR, type RawEntry } from "./_entries";
 
 const KNOWN_MECHANISMS = new Set<string>(MECHANISMS);
@@ -22,6 +23,20 @@ function err(file: string, msg: string) {
 }
 function warn(file: string, msg: string) {
   warnings.push(`  ⚠ ${file}: ${msg}`);
+}
+
+/** Links only work in some fields, and a typo would show readers the brackets. */
+function checkLinks(file: string, value: unknown, path: string[] = []) {
+  if (typeof value === "string") {
+    const key = path.at(-1)!;
+    if (LINKED_FIELDS.includes(key)) {
+      if (hasBrokenLink(value)) err(file, `${path.join(".")}: broken link, write it as [words](https://…)`);
+    } else if (textParts(value).some((p) => p.url)) {
+      err(file, `${path.join(".")}: links only work in ${LINKED_FIELDS.join(", ")}`);
+    }
+  } else if (value && typeof value === "object") {
+    for (const [k, v] of Object.entries(value)) checkLinks(file, v, [...path, k]);
+  }
 }
 
 const raw = readAllEntries();
@@ -52,6 +67,7 @@ for (const entry of raw) {
     err(entry.fileName, `slug "${data.slug}" does not match filename "${expected}"`);
   }
 
+  checkLinks(entry.fileName, data);
   validSlugs.add(data.slug);
   parsed.push({ entry, data });
 }

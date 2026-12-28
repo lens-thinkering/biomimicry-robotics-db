@@ -20,18 +20,22 @@ insights:
     principle: A single outside agent can steer a large group by alternating between collecting outliers and pushing from behind.
     roboticApplication: >
       One robot or drone can guide many animals or simple robots without
-      controlling each one. A ground robot has herded ducks to a goal in an
-      arena, and in field tests a drone made wild bird flocks change course.
+      controlling each one. [A ground
+      robot](https://www.cs.ox.ac.uk/people/stephen.cameron/sheepdog) has herded
+      ducks to a goal in an arena, and in field tests a drone [made wild bird
+      flocks change
+      course](https://www.imperial.ac.uk/news/187630/sheepdog-robot-herds-birds-away-from/).
       Steering a whole flock away from an airport was shown only in simulation.
     maturity: lab-demo
     lineage: direct
     transferGap: >
       The method depends on how the animals react, which changes with species,
-      mood and habit. In one trial twelve sheep quickly accepted being moved by
-      a drone, but we do not know if that lasts for months or works for other
-      species. The robot needs a reliable view of the whole flock, which the
-      duck experiment got from an overhead camera. Pushing too hard makes
-      animals panic, so animal welfare limits what can be tried.
+      mood and habit. In [one trial](https://doi.org/10.1038/s41598-021-87453-y)
+      twelve sheep quickly accepted being moved by a drone, but we do not know
+      if that lasts for months or works for other species. The robot needs a
+      reliable view of the whole flock, which the duck experiment got from an
+      overhead camera. Pushing too hard makes animals panic, so animal welfare
+      limits what can be tried.
     exampleSystems:
       - name: Robot Sheepdog
         photoUrl: "https://www.cs.ox.ac.uk/people/stephen.cameron/sheepdog"
@@ -60,12 +64,13 @@ insights:
   - subfield: control
     principle: Randomly switching attention between a leader and a neighbour can make a group easier to steer than averaging every signal.
     roboticApplication: >
-      In simulation, some robots followed one signal at a time and kept
-      switching. They stayed on a set path with a much weaker steering signal
-      than robots that averaged everything around them. We found no physical
-      test of the random switching itself. In a related test, based on fish,
-      five robots each followed only their most influential neighbour and moved
-      much like real fish.
+      [In simulation](https://doi.org/10.1126/sciadv.adx6791), some robots
+      followed one signal at a time and kept switching. They stayed on a set
+      path with a much weaker steering signal than robots that averaged
+      everything around them. We found no physical test of the random switching
+      itself. In [a related test](https://doi.org/10.1371/journal.pcbi.1007194),
+      based on fish, five robots each followed only their most influential
+      neighbour and moved much like real fish.
     maturity: concept
     lineage: direct
     transferGap: >

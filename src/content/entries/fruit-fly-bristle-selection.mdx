@@ -22,19 +22,21 @@ insights:
       Large groups of simple robots or field sensors could choose local leaders,
       such as group heads or charging spots, using only one-word messages and no
       count of their neighbours. No two leaders are neighbours, so a relay
-      network would need extra robots to link them. The method was published as
-      a general algorithm for networks, with wireless sensors as one suggested
+      network would need extra robots to link them. [The
+      method](https://doi.org/10.1126/science.1193210) was published as a
+      general algorithm for networks, with wireless sensors as one suggested
       use. Using it on robots is our suggestion.
     maturity: concept
     lineage: direct
     transferGap: >
       The original method assumes that messages arrive, everyone acts in step,
       each member knows roughly how large the group could be, and each can hear
-      others while sending. Many cheap radios cannot do the last one. Later
-      versions relax some of these rules. Moving robots also lose messages and
-      change neighbours, so the choice would have to be repeated. Being chosen
-      drains a battery faster, and the basic rule does not share that burden. We
-      found no test on physical robots.
+      others while sending. Many cheap radios cannot do the last one. [Later
+      versions](https://doi.org/10.1007/s00446-012-0175-7) relax some of these
+      rules. Moving robots also lose messages and change neighbours, so the
+      choice would have to be repeated. Being chosen drains a battery faster,
+      and the basic rule does not share that burden. We found no test on
+      physical robots.
 media:
   - src: "/media/fruit-fly-bristle-selection/fruit-fly-standing-side-view.webp"
     alt: "A fruit fly with transparent wings standing on a pale surface, seen from the side, beside a 1 mm scale bar"

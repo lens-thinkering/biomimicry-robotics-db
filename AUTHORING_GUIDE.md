@@ -45,6 +45,19 @@ entries. Slug = `<organism>-<strategy or specialised structure>`:
 - Never invent a DOI. If you can't find a citation, leave `ref` out — the
   validator will warn, and the entry can't be marked reviewed until it's filled.
 
+## Links in the text
+When `explanation`, `roboticApplication` or `transferGap` mentions one particular
+company, product, robot, project or study, link the words that name it, even if
+they are vague: `A [French company](https://elwave.fr/) now sells sensors`.
+
+- Go to the maker's own page first, then a lab or university page or an article
+  with pictures, then the paper's DOI.
+- Open the page and check that it is about the thing you mention.
+- Link the first mention only, and don't link general words such as "small drones".
+- In a DOI, write `(` as `%28` and `)` as `%29`.
+- Other fields stay plain text; the validator rejects links there.
+  `npm run check:links` finds dead ones.
+
 ## Pictures
 Every entry needs at least one. Lead with a clear photo of the organism, ideally
 doing the thing the entry is about. Add a robot photo, a close-up or a diagram

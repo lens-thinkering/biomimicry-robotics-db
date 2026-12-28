@@ -18,19 +18,21 @@ insights:
   - subfield: sensing
     principle: Comparing two images of the same scene with different focus gives distance from one eye with very little computation.
     roboticApplication: >
-      A tiny camera with a patterned flat lens can form two differently focused
-      images side by side in one shot. Turning them into a depth map takes
-      little computing, which suits robots too small for stereo cameras or laser
-      scanners.
+      [A tiny camera with a patterned flat
+      lens](https://doi.org/10.1073/pnas.1912154116) can form two differently
+      focused images side by side in one shot. Turning them into a depth map
+      takes little computing, which suits robots too small for stereo cameras or
+      laser scanners.
     maturity: lab-demo
     lineage: direct
     transferGap: >
       The flat-lens prototype covered only about 10 centimetres and worked in a
       narrow band of green light, so most of the available light was thrown
-      away. A 2026 camera using the same idea covers about half a metre on under
-      1 watt, but uses ordinary lenses and is still power hungry for an
-      insect-sized robot. Blur needs visible texture to compare, so blank walls
-      give no reading. We found no test on a moving robot.
+      away. [A 2026 camera](https://doi.org/10.1109/cvpr54509.2026.03887) using
+      the same idea covers about half a metre on under 1 watt, but uses ordinary
+      lenses and is still power hungry for an insect-sized robot. Blur needs
+      visible texture to compare, so blank walls give no reading. We found no
+      test on a moving robot.
     exampleSystems:
       - name: Metalens depth sensor
         org: Harvard University

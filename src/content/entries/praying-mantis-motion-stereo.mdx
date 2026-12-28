@@ -18,8 +18,10 @@ insights:
     principle: Two wide-view compound eyes that work together can track a moving object in three dimensions with little processing.
     roboticApplication: >
       Small drones could carry a pair of curved artificial compound eyes to
-      follow moving objects cheaply. A 2024 prototype copied the paired layout
-      of mantis eyes and tracked objects in 3D to within a few millimetres.
+      follow moving objects cheaply. [A 2024
+      prototype](https://www.eurekalert.org/news-releases/1052503) copied the
+      paired layout of mantis eyes and tracked objects in 3D to within a few
+      millimetres.
     maturity: lab-demo
     lineage: direct
     transferGap: >
@@ -43,18 +45,19 @@ insights:
     roboticApplication: >
       Small robots can find the distance of moving things without building a
       full depth map. Event cameras, which report only changes in brightness,
-      already do something similar and have been paired for fast stereo depth.
+      already do something similar and have been [paired for fast stereo
+      depth](https://doi.org/10.1007/978-3-030-01231-1_27).
     maturity: lab-demo
     lineage: analogous
     transferGap: >
       Event-camera stereo was developed from ideas about the eye's retina, not
       from mantises. The mantis's own method seems to answer one question,
       whether something is within reach, so it cannot replace a depth map for
-      navigation. On a moving robot everything in view changes at once. Drones
-      with event cameras can already separate moving objects from their own
-      motion, but that takes extra processing the mantis's simple method does
-      not include. The example system was tested on recordings from a flying
-      drone, not run live on one.
+      navigation. On a moving robot everything in view changes at once. [Drones
+      with event cameras](https://doi.org/10.1126/scirobotics.aaz9712) can
+      already separate moving objects from their own motion, but that takes
+      extra processing the mantis's simple method does not include. The example
+      system was tested on recordings from a flying drone, not run live on one.
     exampleSystems:
       - name: Real-time event-camera stereo
         org: University of Pennsylvania

@@ -21,6 +21,7 @@ npm install
 npm run dev          # local dev server
 npm run validate     # gate: schema + cross-refs on every entry (CI)
 npm run check:dois   # resolve every DOI via Crossref (network; set CROSSREF_MAILTO)
+npm run check:links  # find dead links in the entries' text (network)
 npm run check:videos # ask YouTube whether every video can still be played (network)
 npm run index        # emit public/entries.json data export
 npm run schema:json  # regenerate schema/entry.schema.json from the Zod schema
