@@ -1,0 +1,90 @@
+---
+schemaVersion: 2
+slug: dragonfly-four-wing-flight
+commonName: Dragonfly
+scientificName: Anisoptera
+organism: animal
+summary: "A dragonfly controls each of its four wings on its own, so it can hover, fly backwards and cut off its prey in mid-air."
+explanation: >
+  Most flying insects have one working pair of wings, or two pairs hooked
+  together. Dragonflies have kept four separate wings for over 300 million
+  years. [A test with a mechanical
+  model](https://doi.org/10.1098/rsif.2008.0124) showed one reason why. The
+  front wings leave the air swirling, and the back wings can win some of that
+  wasted energy back if they beat at the right moment. This gave no extra
+  lift, but it cut the power needed by up to 22 percent. When hunting, a
+  dragonfly also [predicts where its prey is
+  going](https://doi.org/10.1038/nature14045) instead of just reacting.
+mechanisms: 
+  - flapping-flight
+insights:
+  - subfield: locomotion
+    principle: "Two sets of wings, beating at the right moment, can save power by reusing each other's swirling air."
+    roboticApplication: >
+      Small drones with four separate wings could switch between hovering,
+      gliding and quick sideways moves.
+      [BionicOpter](https://media.festo.com/media/113658_documentation.pdf),
+      built by the German company Festo, weighs 175 grams and adjusts each
+      wing on its own. The energy saving could also help [other small winged
+      drones](https://doi.org/10.3389/fbioe.2022.787220), and aiming ahead
+      would help any robot that has to catch something moving.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The timing that saves the most power may not give the most lift or the
+      best control, so a robot has to keep changing it. Moving four wings
+      separately takes many small motors, which are heavy and leave little
+      room for a battery. Thin wings also tear easily. BionicOpter was built
+      as a showpiece, not a product.
+    exampleSystems:
+      - name: "BionicOpter"
+        org: "Festo"
+        year: 2013
+        ref:
+          title: "BionicOpter: Inspired by dragonfly flight"
+          authors: "Festo"
+          year: 2013
+          url: "https://media.festo.com/media/113658_documentation.pdf"
+media:
+  - src: "/media/dragonfly-four-wing-flight/in-flight.webp"
+    alt: "A blue and brown striped dragonfly hovering, its front and back wings at different angles"
+    caption: "A migrant hawker dragonfly in flight. The front and back wings are at different points in their stroke."
+    kind: "photo"
+    width: 1280
+    height: 853
+    credit: "Charles J. Sharp"
+    license: "CC-BY-SA-4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Migrant_hawker_dragonfly_(Aeshna_mixta)_male_in_flight.jpg"
+  - src: "/media/dragonfly-four-wing-flight/reusing-swirls.svg"
+    alt: "Two panels: swirls trailing below a dragonfly with front wings only, and mostly straight airflow below one with front and back wings"
+    caption: "How the back wings win energy back. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 300
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "oxrLYv0QXa4"
+    title: "Dragonfly Wings in Slow Motion - Smarter Every Day 91"
+    caption: "Dragonfly wings filmed in slow motion."
+    credit: "SmarterEveryDay"
+  - youtube: "nj1yhz5io20"
+    title: "Festo - BionicOpter"
+    caption: "Festo's BionicOpter in flight."
+    credit: "Festo"
+references:
+  - title: "Phasing of dragonfly wings can improve aerodynamic efficiency by removing swirl"
+    authors: "Usherwood, Lehmann"
+    year: 2008
+    doi: "10.1098/rsif.2008.0124"
+  - title: "Internal models direct dragonfly interception steering"
+    authors: "Mischiati, Lin, Herold, Imler, Olberg, Leonardo"
+    year: 2014
+    doi: "10.1038/nature14045"
+tags: [flight, wings, drone, insect]
+relatedSlugs:
+  - bumblebee-gap-measuring
+  - albatross-dynamic-soaring
+referencesVerified: true
+reviewed: false
+---

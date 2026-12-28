@@ -1,0 +1,105 @@
+---
+schemaVersion: 2
+slug: inchworm-looping-grip
+commonName: Inchworm
+scientificName: Geometridae
+organism: animal
+summary: "An inchworm holds on with one end, moves the other, and repeats, so it never lets go completely."
+explanation: >
+  Inchworms are the caterpillars of geometer moths. They have legs at the
+  front and grippers at the back, with nothing in the middle. The back end
+  grips while the front reaches out. Then the front holds on, and the back is
+  pulled up close behind it, so the body rises into a loop. [A review of how
+  caterpillars move](https://doi.org/10.1111/brv.12073) notes that their
+  strong grip lets them use the twig itself as a kind of skeleton. It also
+  says that this looping walk has been studied far less than ordinary
+  crawling.
+mechanisms: 
+  - gripping-grasping
+  - compliance
+insights:
+  - subfield: locomotion
+    principle: "Two grips and one bending body are enough to climb, as long as one grip always holds."
+    roboticApplication: >
+      This is one of the simplest ways for a robot to climb poles or squeeze
+      through pipes. [A pipe-crawling
+      robot](https://doi.org/10.3389/fbioe.2022.842816) has magnetic feet with
+      soft toes that fit curved metal pipes. Doctors have also used [an
+      inchworm-style robot to look inside the
+      bowel](https://doi.org/10.1002/deo2.70123). In a hospital trial with 93
+      patients in the UK, patients reported far less discomfort than with the
+      usual flexible tube.
+    maturity: deployed
+    lineage: inspired
+    transferGap: >
+      Moving one end at a time is slow. The bowel exam took about 76 minutes
+      on average. Each foot has to hold the whole robot, so one bad grip means
+      a fall, and magnets work only on some metals. Letting go cleanly and
+      quickly is often harder than holding on.
+    exampleSystems:
+      - name: "Pipe crawler with magnetic feet and soft toes"
+        org: "Vidyasirimedhi Institute of Science and Technology (VISTEC)"
+        year: 2022
+        ref:
+          title: "Electromagnetic Feet With Soft Toes for Adaptive, Versatile, and Stable Locomotion of an Inchworm-Inspired Pipe Crawling Robot"
+          authors: "Khan, Chuthong, Homchanthanakul, Manoonpong"
+          year: 2022
+          doi: "10.3389/fbioe.2022.842816"
+      - name: "Robotic inchworm colonoscopy system"
+        org: "UK National Health Service pilot study"
+        year: 2025
+        ref:
+          title: "A UK single‐center pilot experience using a novel robotic inchworm colonoscopy system"
+          authors: "Ahmed, Coda, Premchand, Banerjee, Patel"
+          year: 2025
+          doi: "10.1002/deo2.70123"
+media:
+  - src: "/media/inchworm-looping-grip/looping.webp"
+    alt: "A small pale purple caterpillar on a grass stem, its body raised in a tall loop"
+    caption: "An inchworm in mid-loop, with its front and back ends both on the stem."
+    kind: "photo"
+    width: 538
+    height: 560
+    credit: "WanderingMogwai"
+    license: "CC-BY-SA-4.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Geometrid_Moths_(Geometridae)_caterpillar_-2.jpg"
+  - src: "/media/inchworm-looping-grip/one-end-holds.svg"
+    alt: "Three panels: an inchworm reaching forward, pulled up in a loop, then reaching forward again, with dots showing which end is holding"
+    caption: "One step of the looping walk. A filled dot marks the end that is holding. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 280
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+  - src: "/media/inchworm-looping-grip/pipe-robot.webp"
+    alt: "A labeled figure: an inchworm looping on a branch above, and below it a two-legged robot standing on a metal pipe with a close-up of its soft white foot"
+    caption: "The caterpillar and the pipe robot it inspired, with a close-up of the soft foot."
+    kind: "photo"
+    width: 652
+    height: 614
+    credit: "Khan MB et al., 2022 (FIGURE 1)"
+    license: "CC-BY-4.0"
+    sourceUrl: "https://doi.org/10.3389/fbioe.2022.842816"
+videos:
+  - youtube: "cyasgr9mn3s"
+    title: "Inchworms"
+    caption: "Inchworms walking on a wooden post."
+    credit: "Minnesota Cold"
+    aspect: "4:3"
+  - youtube: "29w9lpCS2dA"
+    title: "Omegabot : Inchworm inspired robot Climbing"
+    caption: "Omegabot, a small inchworm robot from Seoul National University, climbing a pole."
+    credit: "SNU BioRobotics Lab"
+    aspect: "4:3"
+references:
+  - title: "Locomotion in caterpillars"
+    authors: "van Griethuijsen, Trimmer"
+    year: 2014
+    doi: "10.1111/brv.12073"
+tags: [climbing, crawling, pipes, medical]
+relatedSlugs:
+  - caterpillar-wheel-escape
+  - gecko-adhesion
+referencesVerified: true
+reviewed: false
+---
