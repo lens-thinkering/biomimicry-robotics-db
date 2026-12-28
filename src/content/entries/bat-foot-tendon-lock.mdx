@@ -1,0 +1,76 @@
+---
+schemaVersion: 2
+slug: bat-foot-tendon-lock
+commonName: Bat (locking feet)
+scientificName: Chiroptera
+organism: animal
+summary: "A bat can sleep upside down because its toes lock in a curl, so hanging takes hardly any muscle."
+explanation: >
+  In most animals a tendon slides smoothly through its sheath. In many bats,
+  part of the toe tendon is covered in small bumps, and the sheath beside it
+  has ridges. When the toes curl, the bumps catch on the ridges like a
+  ratchet. That holds the toes bent with little effort from the muscles. A
+  [study of 15 bat families](https://doi.org/10.1002/jmor.1052160207) found
+  the lock in most of the species it looked at, though some bats lack it.
+mechanisms: 
+  - latching
+  - gripping-grasping
+insights:
+  - subfield: actuation
+    principle: "A ratchet built into the tendon holds a grip after the muscle stops pulling."
+    roboticApplication: >
+      A gripper with a lock in its cable can hold a load, or hang from a
+      perch, with its motor off. [One docking
+      device](https://doi.org/10.1109/remar61031.2024.10617980) from Beihang
+      University copies the bat's lock with a ratchet and groove, so ground
+      robots can join together and come apart quickly.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      A ratchet holds only at set steps, and its teeth can wear or jam with
+      dirt. It also has to be released while loaded, which a bat does with
+      ease and a small motor may not. The docking device was shown in
+      experiments, not in long use outdoors.
+    exampleSystems:
+      - name: "Bat-inspired docking gripper"
+        org: "Beihang University"
+        year: 2024
+        ref:
+          title: "Bat Feet-Inspired Gripper: Design and Kinematic Analysis of a Metamorphic Docking Mechanism"
+          authors: "Li, Jin, Dong, Xu, Tian, Ding"
+          year: 2024
+          doi: "10.1109/remar61031.2024.10617980"
+media:
+  - src: "/media/bat-foot-tendon-lock/hanging-by-one-branch.webp"
+    alt: "A large dark bat with its wings wrapped around it, hanging upside down by its feet between two pale branches"
+    caption: "A grey-headed flying fox hanging at rest."
+    kind: "photo"
+    width: 1280
+    height: 853
+    credit: "Barb"
+    license: "CC0-1.0"
+    sourceUrl: "https://www.inaturalist.org/observations/175335774"
+  - src: "/media/bat-foot-tendon-lock/tendon-ratchet.svg"
+    alt: "Two panels: a bumpy tendon sliding clear of a ridged sheath, then the bumps meshed with the ridges"
+    caption: "The lock inside a toe, much simplified. The bumps are far smaller in a real bat."
+    kind: "diagram"
+    width: 640
+    height: 300
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "342Y_040f1Y"
+    title: "How Do Bats Land Upside Down? | National Geographic"
+    caption: "How a bat flips over in the air to land feet first on a ceiling."
+    credit: "National Geographic"
+references:
+  - title: "Chiropteran tendon locking mechanism"
+    authors: "Quinn, Baumel"
+    year: 1993
+    doi: "10.1002/jmor.1052160207"
+tags: [ratchet, tendon, perching, docking]
+relatedSlugs:
+  - bat-echolocation
+referencesVerified: true
+reviewed: false
+---

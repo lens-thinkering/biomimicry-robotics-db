@@ -34,17 +34,17 @@ Ranks 1 to 3 now have entries. Ranks 4 and 5: no abstract was available, so chec
 
 ## Already used
 
-Judged from titles.
+All seven now have entries. An idea that already has a robot is still worth an entry: the search above looks for gaps, but the site covers both.
 
-| Animal | Example |
-|---|---|
-| Velvet worm | Stiffness-tunable velvet worm-inspired soft adhesive robot (2024) |
-| Bat foot | Bat Feet-Inspired Gripper (2024) |
-| Gall midge larva | An insect larvae inspired jumping actuator (2022) |
-| Moray eel | A Double-jaw Hand that Mimics A Mouth of the Moray Eel (2018) |
-| Caecilian | Biomorphic and hyper-redundant caecilian based robots (2017) |
-| Skate | Similar idea: canceling self-generated signals in a whisking robot (2010) |
-| Lobster | Using lobster noses to inspire robot sensor design (2002) |
+| Animal | Entry | What we found on reading further |
+|---|---|---|
+| Velvet worm | velvet-worm-slime | Robot copies soft-then-stiff, not the slime |
+| Bat foot | bat-foot-tendon-lock | Docking gripper with a ratchet |
+| Gall midge larva | gall-midge-larva-jump | Two jumping soft robots |
+| Moray eel | moray-eel-second-jaws | Double Jaw Hand |
+| Caecilian | caecilian-hydraulic-burrowing | The named robot moves like a snake; the hydraulic push is unused |
+| Skate | skate-self-noise-cancellation | Same idea on a whiskered robot, developed separately |
+| Lobster | lobster-antennule-sniffing | Only a lab model for studying flow; no sniffing robot found |
 
 ## Not checked
 

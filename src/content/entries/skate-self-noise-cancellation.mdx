@@ -1,0 +1,86 @@
+---
+schemaVersion: 2
+slug: skate-self-noise-cancellation
+commonName: Little skate
+scientificName: Leucoraja erinacea
+organism: animal
+summary: "This flat fish senses faint electric fields, and its brain learns to ignore the ones made by its own breathing and movement."
+explanation: >
+  Skates find hidden prey by the weak electric fields that living things give
+  off. Their own breathing makes electric signals too, and these reach every
+  sensor. The brain cancels them in two ways. It subtracts whatever all the
+  sensors feel at once. It also [learns what usually comes with each
+  movement](https://doi.org/10.1016/0304-3940%2894%2990007-8) and removes
+  that, so what is left is likely to come from something else. Other fish do
+  the same with their sense of water flow.
+mechanisms: []
+insights:
+  - subfield: sensing
+    principle: "A sensor becomes far more useful when the system learns to predict, and subtract, what its own movements will cause."
+    roboticApplication: >
+      Any robot that feels while it moves has this problem. [A whiskered
+      robot](https://doi.org/10.1109/tro.2010.2069990) learned to predict what
+      its whiskers would feel from its own motor commands and took that away.
+      It then made far fewer false reports of touching something. The same
+      idea could help underwater robots whose thrusters drown out their
+      sensors.
+    maturity: lab-demo
+    lineage: analogous
+    transferGap: >
+      The filter has to keep learning, because loads, wear and water
+      conditions change what the robot's own movement feels like. If it learns
+      too fast, it can start to cancel real signals that happen to repeat. We
+      found this shown for whiskers, not for electric sensing on a robot.
+    exampleSystems:
+      - name: "Self-cancelling whisker robot"
+        org: "Bristol Robotics Laboratory and University of Sheffield"
+        year: 2010
+        ref:
+          title: "Adaptive Cancelation of Self-Generated Sensory Signals in a Whisking Robot"
+          authors: "Anderson, Pearson, Pipe, Prescott, Dean, Porrill"
+          year: 2010
+          doi: "10.1109/tro.2010.2069990"
+    videos:
+      - youtube: "GTekO_RQCzE"
+        title: "Bristol Robotics Lab - Scratchbot"
+        caption: "ScratchBot, a whiskered robot from the Bristol Robotics Laboratory. The 2010 study came from the same group of labs."
+        credit: "BristolRoboticsLab"
+        aspect: "4:3"
+media:
+  - src: "/media/skate-self-noise-cancellation/from-above.webp"
+    alt: "A flat, brown, speckled fish with rounded wings and a thin tail, seen from above on a white background"
+    caption: "A little skate seen from above."
+    kind: "photo"
+    width: 1280
+    height: 1262
+    credit: "MDI Biological Laboratory , Maine.. The original uploader was Gzuckier at English Wikipedia "
+    license: "Public domain"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Skate91-300.jpg"
+  - src: "/media/skate-self-noise-cancellation/subtract-yourself.svg"
+    alt: "Three rows of lines: a wave with a bump in it, the same wave without the bump, and the bump alone"
+    caption: "Taking away the expected signal leaves the unexpected one. An illustration, not measured data."
+    kind: "diagram"
+    width: 640
+    height: 320
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "bV27SjfTMGk"
+    title: "Little Skate Locomotion"
+    caption: "A little skate moving along the sea floor."
+    credit: "Eric Heupel"
+references:
+  - title: "An adaptive filter that cancels self-induced noise in the electrosensory and lateral line mechanosensory systems of fish"
+    authors: "Montgomery, Bodznick"
+    year: 1994
+    doi: "10.1016/0304-3940(94)90007-8"
+  - title: "Medullary electrosensory processing in the little skate"
+    authors: "New, Bodznick"
+    year: 1990
+    doi: "10.1007/bf00188121"
+tags: [electrosensing, self-motion, adaptive-filter, noise]
+relatedSlugs:
+  - elephantnose-fish-electric-sense
+referencesVerified: true
+reviewed: false
+---

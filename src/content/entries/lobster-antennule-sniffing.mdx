@@ -1,0 +1,73 @@
+---
+schemaVersion: 2
+slug: lobster-antennule-sniffing
+commonName: Spiny lobster
+scientificName: Panulirus argus
+organism: animal
+summary: "A lobster sniffs by flicking its small antennae, taking a fresh, sharp sample of the smell in the water each time."
+explanation: >
+  Smells in moving water form thin, tangled streaks. The lobster's small
+  antennae carry a brush of smell-sensing hairs. On the fast downstroke, water
+  is forced in between the hairs and carries the pattern of streaks with it.
+  On the slow return the water stays trapped, so the hairs have time to pick
+  up the smell. The next flick washes it out. [Researchers saw
+  this](https://doi.org/10.1126/science.1063724) using a laser and dye.
+mechanisms: 
+  - flow-sensing
+  - chemotaxis
+insights:
+  - subfield: sensing
+    principle: "Moving a sensor quickly, then slowly, lets it catch a sharp sample and hold it still long enough to read."
+    roboticApplication: >
+      An underwater robot that tracks leaks or pollution could flick its
+      chemical sensor instead of holding it in the flow. The team behind the
+      study tested the idea on ["Rasta
+      Lobsta"](https://newsarchive.berkeley.edu/news/media/releases/2001/11/30_lobst.html),
+      a shed lobster shell with a motor-driven antenna. It was built to study
+      the water flow and could not smell. We found no working robot that
+      sniffs this way.
+    maturity: concept
+    lineage: direct
+    transferGap: >
+      The trick depends on the size of the hairs, the gaps between them and
+      the speed, so it cannot simply be made bigger. Most chemical sensors are
+      also slower than a lobster's flick. Fine hairs would clog and collect
+      growth in the sea.
+media:
+  - src: "/media/lobster-antennule-sniffing/on-sand.webp"
+    alt: "A red and brown spiny lobster with long thick antennae walking over pale sand"
+    caption: "A Caribbean spiny lobster. It sniffs with the small forked pair of antennae, not the long, thick pair."
+    kind: "photo"
+    width: 1280
+    height: 1025
+    credit: "Adam"
+    license: "CC-BY-2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Caribbean_Spiny_Lobster_1_-_Blackbird_Caye_-_Belize_2016_(24239777714).jpg"
+  - src: "/media/lobster-antennule-sniffing/fast-down-slow-back.svg"
+    alt: "Two panels: a haired antenna moving down fast into streaks of smell, then moving back slowly with the streaks held between its hairs"
+    caption: "A sniff in two strokes. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 300
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+videos:
+  - youtube: "VM3KKWreTls"
+    title: "Why Are These Lobsters Doing The Conga?"
+    caption: "Spiny lobsters walking in single file across the sea floor."
+    credit: "Nature on PBS"
+references:
+  - title: "Lobster Sniffing: Antennule Design and Hydrodynamic Filtering of Information in an Odor Plume"
+    authors: "Koehl, Koseff, Crimaldi, McCay, Cooper, Wiley, Moore"
+    year: 2001
+    doi: "10.1126/science.1063724"
+  - title: "Using lobster noses to inspire robot sensor design"
+    authors: "Mead"
+    year: 2002
+    doi: "10.1016/s0167-7799(02)01979-0"
+tags: [smell, plume-tracking, underwater, sampling]
+relatedSlugs:
+  - silkmoth-odor-tracking
+referencesVerified: true
+reviewed: false
+---
