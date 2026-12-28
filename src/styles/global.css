@@ -1,15 +1,25 @@
 /* Look and rules: see DESIGN.md. Tokens live here and nowhere else. */
 :root {
-  color-scheme: light;
-  --ink: #000;
-  --paper: #fff;
-  --quiet: #555;
-  --hair: #ccc;
-  --link: #1a56db;
+  /* Follows the device. data-theme is the reader's own choice (ThemeSwitch). */
+  color-scheme: light dark;
+  --ink: light-dark(#000, #eee);
+  --paper: light-dark(#fff, #111);
+  --quiet: light-dark(#555, #aaa);
+  --hair: light-dark(#ccc, #444);
+  --link: light-dark(#1a56db, #8ab4ff);
   --sans: "Inter", system-ui, sans-serif;
   --mono: ui-monospace, "Courier New", monospace;
   --gutter: 24px;
 }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* Our diagrams are black, white and grey, so dark mode can simply flip them. The
+   border flips too, so it starts out dark. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) img[src$=".svg"] { filter: invert(0.93); border-color: var(--paper) !important; }
+}
+:root[data-theme="dark"] img[src$=".svg"] { filter: invert(0.93); border-color: var(--paper) !important; }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -60,6 +70,18 @@ h3 { font-size: 16px; line-height: 1.35; }
   text-decoration: none;
 }
 
+.theme { display: flex; gap: 0 12px; margin-top: 16px; font-size: 13px; }
+.theme button {
+  border: 0;
+  background: none;
+  color: var(--quiet);
+  cursor: pointer;
+  font: inherit;
+  padding: 6px 0;
+}
+.theme button:hover { text-decoration: underline; text-underline-offset: 2px; }
+.theme button[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
+
 .navlist a {
   display: flex;
   justify-content: space-between;
@@ -92,6 +114,7 @@ h3 { font-size: 16px; line-height: 1.35; }
   .facts { border-top: 0; }
   .facts__inner { position: sticky; top: 24px; }
   .wordmark { font-size: 42px; text-align: right; }
+  .theme { justify-content: flex-end; }
 }
 
 /* ── Index ── */
@@ -133,7 +156,7 @@ h3 { font-size: 16px; line-height: 1.35; }
 .entry figcaption { font-size: 14px; line-height: 1.5; margin-top: 8px; }
 .entry .insight figure { margin: 18px 0 0; }
 .play { display: block; border: 1px solid var(--ink); padding: 14px 16px; font-weight: 700; }
-.player { display: block; width: 100%; border: 1px solid var(--ink); background: var(--ink); }
+.player { display: block; width: 100%; border: 1px solid var(--ink); background: #000; }
 .player.tall { width: auto; height: 640px; max-width: 100%; }
 .credit { display: block; color: var(--quiet); font-size: 13px; }
 .prose { margin-top: 28px; }

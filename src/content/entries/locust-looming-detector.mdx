@@ -19,16 +19,17 @@ insights:
     roboticApplication: >
       Small robots and drones can run a locust-style detector on a tiny
       processor and use it as a last-moment collision alarm. It has been run
-      onboard a small quadcopter indoors, where it triggered a dodge before
-      impact.
+      onboard [a small quadcopter](https://doi.org/10.1109/ijcnn.2018.8489298)
+      indoors, where it triggered a dodge before impact.
     maturity: lab-demo
     lineage: direct
     transferGap: >
       The flight tests we found were indoors. When a drone tilts or turns
       quickly, the whole background moves and can set off a false alarm. One
-      detector gives no direction, but a later drone used four, one for each
-      part of its view, to choose which way to dodge. The detector does not say
-      what the object is or how far away it is, so it backs up a navigation
+      detector gives no direction, but [a later
+      drone](https://doi.org/10.1007/978-3-030-19823-7_6) used four, one for
+      each part of its view, to choose which way to dodge. The detector does not
+      say what the object is or how far away it is, so it backs up a navigation
       system and does not replace one.
     exampleSystems:
       - name: Locust-inspired quadcopter collision detector

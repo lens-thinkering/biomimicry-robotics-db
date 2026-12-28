@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import Figure from "../../components/Figure.astro";
 import Video from "../../components/Video.astro";
+import Prose from "../../components/Prose.astro";
 import InsightTag from "../../components/InsightTag.astro";
 import { SUBFIELD_META } from "../../../schema/taxonomy";
 import { url, relatedEntries } from "../../lib/site";
@@ -31,7 +32,7 @@ const readable = (term: string) => term.replaceAll("-", " ");
     {lead && <Figure media={lead} lead />}
 
     <div class="prose">
-      <p>{d.explanation}</p>
+      <p><Prose text={d.explanation} /></p>
       <Content />
     </div>
 
