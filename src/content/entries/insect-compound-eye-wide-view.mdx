@@ -1,0 +1,124 @@
+---
+schemaVersion: 2
+slug: insect-compound-eye-wide-view
+commonName: Fruit fly
+scientificName: Drosophila melanogaster
+organism: animal
+summary: "A fly's eye is a dome of tiny lenses that sees almost everywhere at once and picks up fast movement."
+explanation: >
+  A human eye has one lens and a curved sheet of sensors behind it. A fly's
+  eye turns this inside out. Its surface is a dome covered in hundreds of tiny
+  lenses, each pointing a slightly different way and each with its own light
+  sensors. [This gives a wide view](https://doi.org/10.1073/pnas.1219068110)
+  with little distortion, all from a very small package. The picture is
+  coarse, because each lens adds only about one dot. The eye makes up for that
+  with speed, and is very good at noticing motion. Flies also make tiny eye
+  movements, which may help them find edges [more finely than the spacing of
+  their lenses](https://doi.org/10.1088/1748-3190/10/2/026002) should allow.
+mechanisms: 
+  - morphological-computation
+insights:
+  - subfield: sensing
+    principle: "For steering, a coarse picture that covers every direction and updates fast can beat a sharp picture of one spot."
+    roboticApplication: >
+      Small robots need to see walls coming from any side without carrying
+      heavy cameras. [CurvACE](https://doi.org/10.3390/s141121702) is a curved
+      artificial eye with 630 tiny lenses. It sees half a circle from side to
+      side, reads out 1,950 times a second and weighs 1.75 grams. By shaking
+      the eye slightly, as flies do, researchers let [a small wheeled robot
+      follow a moving target](https://doi.org/10.1088/1748-3190/aaffa4). In
+      the United States, a team built [a rounded
+      camera](https://doi.org/10.1038/nature12083) with 180 lenses and a view
+      of about 160 degrees. A newer version [puts a tiny laser-printed eye onto an
+      ordinary camera chip](https://doi.org/10.1038/s41467-022-33072-8).
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      These eyes cannot read a sign or recognize a face, because they have far
+      too few dots. Camera chips are made flat, so building a curved one takes
+      extra steps, and most are still one-off lab devices. A fly's brain is
+      also tuned to its eye. Most robot vision software expects flat, sharp
+      pictures and has to be rethought.
+    exampleSystems:
+      - name: "CurvACE artificial eye"
+        org: "EPFL and Aix-Marseille University"
+        year: 2013
+        ref:
+          title: "Miniature curved artificial compound eyes"
+          authors: "Floreano, Pericet-Camara, Viollet, Ruffier, Brückner, Leitel, Buss, Menouni, Expert, Juston, Dobrzynski, L’Eplattenier, Recktenwald, Mallot, Franceschini"
+          year: 2013
+          doi: "10.1073/pnas.1219068110"
+      - name: "ACEbot target-following robot"
+        org: "Aix-Marseille University"
+        year: 2019
+        ref:
+          title: "A bio-inspired sighted robot chases like a hoverfly"
+          authors: "Colonnier, Ramirez-Martinez, Viollet, Ruffier"
+          year: 2019
+          doi: "10.1088/1748-3190/aaffa4"
+      - name: "Bug-eye digital camera"
+        org: "University of Illinois Urbana-Champaign"
+        year: 2013
+        ref:
+          title: "Digital cameras with designs inspired by the arthropod eye"
+          authors: "Song, Xie, Malyarchuk, Xiao, Jung, Choi, Liu, Park, Lu, Kim, Li, Crozier, Huang, Rogers"
+          year: 2013
+          doi: "10.1038/nature12083"
+media:
+  - src: "/media/insect-compound-eye-wide-view/fruit-fly.webp"
+    alt: "Side view of a small orange-brown fly with a large, round red eye, standing on a yellow surface above a one millimeter scale bar"
+    caption: "A fruit fly. Its large red eye is made of hundreds of tiny lenses."
+    kind: "photo"
+    width: 1133
+    height: 1100
+    credit: "Jesse Rorabaugh"
+    license: "CC0-1.0"
+    sourceUrl: "https://www.inaturalist.org/observations/17613620"
+  - src: "/media/insect-compound-eye-wide-view/one-lens-many-lenses.svg"
+    alt: "Two panels: a round eye with one lens and a curved back, and a half-dome of nine small lenses with arrows arriving from every side"
+    caption: "A human eye next to a fly's eye. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 310
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+  - src: "/media/insect-compound-eye-wide-view/curvace-eye.webp"
+    alt: "Two views of a small, dark, half-circle sensor band on a green circuit board, one of them beside a one euro coin"
+    caption: "CurvACE, the curved artificial eye, next to a one euro coin."
+    kind: "photo"
+    width: 756
+    height: 283
+    credit: "Viollet S et al., 2014 (Figure 1.)"
+    license: "CC-BY-3.0"
+    sourceUrl: "https://doi.org/10.3390/s141121702"
+videos:
+  - youtube: "xKi5wSpslPE"
+    title: "Miniature curved artificial compound eye (CurvACE)"
+    caption: "The CurvACE team shows how the artificial eye works."
+    credit: "EPFLLIS"
+  - youtube: "5UCQoFO9dIk"
+    title: "I Simulated Insect Vision and It Got WEIRD"
+    caption: "Deep Look on what insects really see."
+    credit: "Deep Look"
+references:
+  - title: "Hardware Architecture and Cutting-Edge Assembly Process of a Tiny Curved Compound Eye"
+    authors: "Viollet, Godiot, Leitel, Buss, Breugnon, Menouni, Juston, Expert, Colonnier, L'Eplattenier, Brückner, Kraze, Mallot, Franceschini, Pericet-Camara, Ruffier, Floreano"
+    year: 2014
+    doi: "10.3390/s141121702"
+  - title: "A small-scale hyperacute compound eye featuring active eye tremor: application to visual stabilization, target tracking, and short-range odometry"
+    authors: "Colonnier, Manecy, Juston, Mallot, Leitel, Floreano, Viollet"
+    year: 2015
+    doi: "10.1088/1748-3190/10/2/026002"
+  - title: "Miniature optoelectronic compound eye camera"
+    authors: "Hu, Zhang, Pan, Dou, Li, Tian, Mao, Chen, Sun"
+    year: 2022
+    doi: "10.1038/s41467-022-33072-8"
+tags: [vision, camera, insect, motion-detection]
+relatedSlugs:
+  - moth-eye-no-glare
+  - locust-looming-detector
+  - praying-mantis-motion-stereo
+  - jumping-spider-defocus-depth
+referencesVerified: true
+reviewed: false
+---
