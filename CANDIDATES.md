@@ -50,10 +50,6 @@ All seven now have entries. An idea that already has a robot is still worth an e
 
 The index search did not find the main paper: net-winged midge larva (suction in fast streams), bobtail squid (glue), cicada (hearing while singing), triggerfish (spine lock), worm lizard (digging), crayfish (balance organ).
 
-## Well-known examples still to add
+## Well-known examples
 
-The first list (dragonfly to kingfisher) is finished, and so are the first seven of the second list (snapping shrimp to hummingbird hovering). These three are left. None has been researched so far:
-
-- Insect compound eye: wide view from many small lenses
-- Mosquito: needle that slides in gently
-- Porcupine quill: goes in easily, hard to pull out
+The two lists of famous examples are finished: dragonfly to kingfisher, and snapping shrimp to porcupine quill. Nothing from either list is left. Other well-known examples may still be missing from the site.

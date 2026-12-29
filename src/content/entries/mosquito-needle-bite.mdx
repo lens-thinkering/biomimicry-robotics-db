@@ -1,0 +1,126 @@
+---
+schemaVersion: 2
+slug: mosquito-needle-bite
+commonName: Yellow fever mosquito
+scientificName: Aedes aegypti
+organism: animal
+summary: "A mosquito gets a needle thinner than a hair through skin by sawing gently and holding it steady with a sheath."
+explanation: >
+  A mosquito's mouth is a bundle of six fine needles inside a soft sheath. If
+  you push something that thin against skin, it should bend. The mosquito has
+  two tricks. First, the sheath stays outside and grips the needles from the
+  sides. [Films and calculations of the
+  bite](https://doi.org/10.1088/1748-3182/3/4/046001) suggest this lets them
+  take about five times more push before they buckle. Second, two of the
+  needles have tiny teeth and [work back and forth like
+  saws](https://doi.org/10.1103/physreve.82.011910), so very little force is
+  needed. The bite often goes unnoticed. [Numbing by the mosquito's
+  saliva](https://doi.org/10.1016/j.jmbbm.2018.05.025) probably helps too.
+mechanisms: 
+  - compliance
+insights:
+  - subfield: manipulation
+    principle: "Hold a thin needle from the sides and move it in small back-and-forth steps, and it can go in without bending or pushing hard."
+    roboticApplication: >
+      Doctors and surgical robots need needles that do not shove soft tissue
+      out of the way. At Case Western Reserve University, [a guide copied from
+      the sheath](https://doi.org/10.1038/s41598-017-18522-4) raised the
+      success rate for placing hair-thin probes in the brain from 37.5 percent
+      to 100 percent. Another team copied the sawing. [Its biopsy needle moves
+      in small alternating steps](https://doi.org/10.1038/s41598-020-68596-w)
+      and shifted a model of the prostate less than a normal needle does. A
+      third design [cut the force needed by up to 39
+      percent](https://doi.org/10.1080/13645706.2022.2051718) in cow liver.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      Medical needles are far thicker than a mosquito's, because they have to
+      carry medicine or tissue quickly. Moving parts also make a needle harder
+      to clean and more expensive. The benefits do not always carry over,
+      either. [Tests of curved
+      needles](https://doi.org/10.1088/2057-1976/aeb381) with mosquito-style
+      barbs found no clear drop in force. Most tests so far used gel or animal
+      tissue rather than patients.
+    exampleSystems:
+      - name: "Brain probe insertion guide"
+        org: "Case Western Reserve University"
+        year: 2018
+        ref:
+          title: "A Mosquito Inspired Strategy to Implant Microprobes into the Brain"
+          authors: "Shoffstall, Srinivasan, Willis, Stiller, Ecker, Voit, Pancrazio, Capadona"
+          year: 2018
+          doi: "10.1038/s41598-017-18522-4"
+      - name: "Mosquito-inspired biopsy needle"
+        org: "University of Michigan"
+        year: 2020
+        ref:
+          title: "Mosquito proboscis-inspired needle insertion to reduce tissue deformation and organ displacement"
+          authors: "Li, Putra, Chen, Montgomery, Shih"
+          year: 2020
+          doi: "10.1038/s41598-020-68596-w"
+media:
+  - src: "/media/mosquito-needle-bite/yellow-fever-mosquito.webp"
+    alt: "A dark mosquito with white bands on its legs, seen from the side against a black background"
+    caption: "A yellow fever mosquito."
+    kind: "photo"
+    width: 1280
+    height: 853
+    credit: "Army Medicine"
+    license: "CC-BY-2.0"
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_(14717750942).jpg"
+  - src: "/media/mosquito-needle-bite/sheath-stops-the-bend.svg"
+    alt: "Two panels: a thin needle bending as it is pushed against skin, and a needle held by a folded sheath with small toothed blades below the skin"
+    caption: "Why the sheath and the saws matter. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 300
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+  - src: "/media/mosquito-needle-bite/bite-to-needle.webp"
+    alt: "A multi-part figure: drawings of a mosquito's toothed mouthparts moving in steps, three medical scans, and drawings and photos of a plain needle and a notched one"
+    caption: "From the mosquito's mouth (top) to the biopsy needle that copies it (bottom)."
+    kind: "diagram"
+    width: 708
+    height: 804
+    credit: "Li ADR et al., 2020 (Figure 1)"
+    license: "CC-BY-4.0"
+    sourceUrl: "https://doi.org/10.1038/s41598-020-68596-w"
+videos:
+  - youtube: "rD8SmacBUcU"
+    title: "How Mosquitoes Use Six Needles to Suck Your Blood  |  Deep Look"
+    caption: "Deep Look on the mosquito's six needles."
+    credit: "Deep Look"
+  - youtube: "MbXSPacvuak"
+    title: "Mosquito finds blood vessel"
+    caption: "A malaria mosquito's mouthparts finding a blood vessel under the skin."
+    credit: "edyong209"
+    aspect: "4:3"
+references:
+  - title: "Mechanics of a mosquito bite with applications to microneedle design"
+    authors: "Ramasubramanian, Barham, Swaminathan"
+    year: 2008
+    doi: "10.1088/1748-3182/3/4/046001"
+  - title: "Mosquito proboscis: An elegant biomicroelectromechanical system"
+    authors: "Kong, Wu"
+    year: 2010
+    doi: "10.1103/physreve.82.011910"
+  - title: "Lessons from mosquitoes’ painless piercing"
+    authors: "Gurera, Bhushan, Kumar"
+    year: 2018
+    doi: "10.1016/j.jmbbm.2018.05.025"
+  - title: "Assessment of tissue damage from mosquito-inspired surgical needle"
+    authors: "Gidde, Acharya, Kandel, Pleshko, Hutapea"
+    year: 2022
+    doi: "10.1080/13645706.2022.2051718"
+  - title: "When bioinspiration does not help: mechanical behavior of bio-inspired curved needles during curvilinear insertion"
+    authors: "Kim, Hutapea"
+    year: 2026
+    doi: "10.1088/2057-1976/aeb381"
+tags: [needle, medical, surgery, insect]
+relatedSlugs:
+  - parasitoid-wasp-ovipositor
+  - porcupine-quill-barbs
+  - mosquito-surface-sensing
+referencesVerified: true
+reviewed: false
+---
