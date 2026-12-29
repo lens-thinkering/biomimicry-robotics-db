@@ -50,6 +50,17 @@ All seven now have entries. An idea that already has a robot is still worth an e
 
 The index search did not find the main paper: net-winged midge larva (suction in fast streams), bobtail squid (glue), cicada (hearing while singing), triggerfish (spine lock), worm lizard (digging), crayfish (balance organ).
 
-## Well-known animals still to add
+## Well-known examples still to add
 
-These have already inspired robots or products but have no entry yet: flying squirrel, sea turtle, boxfish, flea, cicada, archerfish and kingfisher.
+The first list (dragonfly to kingfisher) is finished. These are other well-known examples with no entry yet. None has been researched so far:
+
+- Snapping shrimp: stuns prey with a collapsing bubble
+- Bombardier beetle: hot pulsed spray
+- Pitcher plant: slippery wet rim
+- Sandfish lizard: swims through sand
+- Moth eye: surface that does not reflect light
+- Morpho butterfly: color made by shape, not dye
+- Hummingbird: hovering flight
+- Insect compound eye: wide view from many small lenses
+- Mosquito: needle that slides in gently
+- Porcupine quill: goes in easily, hard to pull out
