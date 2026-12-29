@@ -1,0 +1,118 @@
+---
+schemaVersion: 2
+slug: morpho-butterfly-structural-blue
+commonName: Blue morpho butterfly
+scientificName: Morpho menelaus
+organism: animal
+summary: "A morpho butterfly's bright blue comes from the shape of its wing scales, not from blue dye."
+explanation: >
+  Each wing is covered in thousands of tiny scales, and each scale has rows of
+  ridges. From the side, a ridge looks like a tiny fir tree, with thin
+  branches stacked in layers. Light bounces off every layer. The layers are
+  spaced so that blue waves [line up and get
+  brighter](https://doi.org/10.1098/rspb.1999.0794), while other colors mostly
+  cancel out. A study of 16 kinds of morpho found that [the thin floor of each
+  scale](https://doi.org/10.1242/jeb.148726) adds to the color as well. The
+  structure also reacts to the air. Different vapors [change the color in
+  different ways](https://doi.org/10.1038/nphoton.2007.2).
+mechanisms: []
+insights:
+  - subfield: sensing
+    principle: "If color comes from tiny gaps, then anything that changes the gaps, such as a touch or a gas, changes the color."
+    roboticApplication: >
+      A color that changes can be read by a camera, with no wires in the
+      sensing surface. A team at the [University of Science and Technology of
+      China](https://doi.org/10.1088/1748-3190/ab3014) made a robot touch
+      sensor this way. Pressing its soft, patterned skin shifts the light, and
+      a camera works out where and how hard it was touched, to within about 1
+      millimeter. [General Electric
+      researchers](https://doi.org/10.1038/ncomms8959) built small sensors
+      that tell several vapors apart, even in damp air. In Japan, the idea
+      became [Morphotex](https://doi.org/10.1295/kobunshi.55.951), a shiny
+      fiber that gets its color from thin layers instead of dye.
+    maturity: lab-demo
+    lineage: direct
+    transferGap: >
+      The wing's structure is hard to copy, because it has thin layers and
+      overhanging branches that ordinary chip-making does not handle well.
+      Simpler patterns are easier to make but shift color as you move around
+      them, while a morpho stays blue from many angles. The touch sensor also
+      needs a light and a camera behind the skin, which makes it bulky.
+    exampleSystems:
+      - name: "Color-changing touch sensor"
+        org: "University of Science and Technology of China"
+        year: 2019
+        ref:
+          title: "A new robotic tactile sensor with bio-mimetic structural colour inspired by Morpho butterflies"
+          authors: "Zhu, Hao, Li, Yang, Dong"
+          year: 2019
+          doi: "10.1088/1748-3190/ab3014"
+      - name: "Morpho-inspired vapor sensor"
+        org: "GE Global Research"
+        year: 2015
+        ref:
+          title: "Towards outperforming conventional sensor arrays with fabricated individual photonic vapour sensors inspired by Morpho butterflies"
+          authors: "Potyrailo, Bonam, Hartley, Starkey, Vukusic, Vasudev, Bunning, Naik, Tang, Palacios, Larsen, Le Tarte, Grande, Zhong, Deng"
+          year: 2015
+          doi: "10.1038/ncomms8959"
+      - name: "Morphotex fiber"
+        org: "Teijin Fibers"
+        year: 2006
+        ref:
+          title: "Structural-Colored Fiber (Morphotex®)"
+          authors: "KUMAZAWA"
+          year: 2006
+          doi: "10.1295/kobunshi.55.951"
+media:
+  - src: "/media/morpho-butterfly-structural-blue/blue-morpho.webp"
+    alt: "A large butterfly with open, bright metallic blue wings edged in black, resting on a person's fingers"
+    caption: "A blue morpho with its wings open."
+    kind: "photo"
+    width: 1280
+    height: 960
+    credit: "Lucas Kaminski"
+    license: "CC-BY-4.0"
+    sourceUrl: "https://www.inaturalist.org/observations/102233711"
+  - src: "/media/morpho-butterfly-structural-blue/layers-pick-blue.svg"
+    alt: "Two panels: two tree-shaped ridges with stacked branches and light bouncing off, and wavy lines showing blue waves adding up and red waves canceling"
+    caption: "How stacked layers pick out blue. Simplified; not to scale."
+    kind: "diagram"
+    width: 640
+    height: 310
+    credit: "Original diagram for this site"
+    license: "CC-BY-4.0"
+  - src: "/media/morpho-butterfly-structural-blue/wing-and-copy.webp"
+    alt: "A six-part figure: colored drawings of layered ridges, gray microscope pictures of the real and the copied ridges, a pale blue butterfly, and a chip with small blue and red squares"
+    caption: "The ridges of a related morpho (left) and the copy made for the vapor sensor (right)."
+    kind: "micrograph"
+    width: 788
+    height: 689
+    credit: "Potyrailo RA et al., 2015 (Figure 1)"
+    license: "CC-BY-4.0"
+    sourceUrl: "https://doi.org/10.1038/ncomms8959"
+videos:
+  - youtube: "29Ts7CsJDpg"
+    title: "What Gives the Morpho Butterfly Its Magnificent Blue? | Deep Look"
+    caption: "Deep Look on where the blue comes from."
+    credit: "Deep Look"
+references:
+  - title: "Quantified interference and diffraction in single Morpho butterfly scales"
+    authors: "Vukusic, Sambles, Lawrence, Wootton"
+    year: 1999
+    doi: "10.1098/rspb.1999.0794"
+  - title: "Coloration mechanisms and phylogeny of Morpho butterflies"
+    authors: "Giraldo, Yoshioka, Liu, Stavenga"
+    year: 2016
+    doi: "10.1242/jeb.148726"
+  - title: "Morpho butterfly wing scales demonstrate highly selective vapour response"
+    authors: "Potyrailo, Ghiradella, Vertiatchikh, Dovidenko, Cournoyer, Olson"
+    year: 2007
+    doi: "10.1038/nphoton.2007.2"
+tags: [color, optics, touch-sensor, insect]
+relatedSlugs:
+  - cuttlefish-skin-display
+  - moth-eye-no-glare
+  - mantis-shrimp-polarization-vision
+referencesVerified: true
+reviewed: false
+---

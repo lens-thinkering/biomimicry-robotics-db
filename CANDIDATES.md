@@ -52,15 +52,8 @@ The index search did not find the main paper: net-winged midge larva (suction in
 
 ## Well-known examples still to add
 
-The first list (dragonfly to kingfisher) is finished. These are other well-known examples with no entry yet. None has been researched so far:
+The first list (dragonfly to kingfisher) is finished, and so are the first seven of the second list (snapping shrimp to hummingbird hovering). These three are left. None has been researched so far:
 
-- Snapping shrimp: stuns prey with a collapsing bubble
-- Bombardier beetle: hot pulsed spray
-- Pitcher plant: slippery wet rim
-- Sandfish lizard: swims through sand
-- Moth eye: surface that does not reflect light
-- Morpho butterfly: color made by shape, not dye
-- Hummingbird: hovering flight
 - Insect compound eye: wide view from many small lenses
 - Mosquito: needle that slides in gently
 - Porcupine quill: goes in easily, hard to pull out
